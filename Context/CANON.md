@@ -35,4 +35,4 @@ In the fog, Lessinor points to the circle of ash and can bless an object with wa
 
 ## Choices in this prototype
 
-Seravin takes responsibility for mentoring the new guard. The compact geography, the rewritten page text, and the assignment of intermediate destinations to thresholds in `src/lore.js` are revisable adaptations. The rules above guide development. Consult the README and tests to learn what already works.
+Seravin mentors the new guard. The Unity packages contain original English lines, dialogue choices and provisional character mechanics. Consult the [project guide](../README.md) for the implemented features. The map team decides where characters appear.

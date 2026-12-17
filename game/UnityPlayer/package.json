@@ -1,0 +1,13 @@
+{
+  "name":"com.dreamspace.player",
+  "displayName":"Dreamspace • Guardian",
+  "description":"Create a guardian, explore and talk to the people of Nytherra.",
+  "version":"0.1.0","unity":"6000.0",
+  "dependencies":{
+    "com.unity.ugui":"2.0.0",
+    "com.unity.inputsystem":"1.11.2",
+    "com.unity.modules.physics":"1.0.0",
+    "com.unity.modules.xr":"1.0.0",
+    "com.dreamspace.npcs":"0.1.0"
+  }
+}
