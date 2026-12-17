@@ -1,0 +1,8 @@
+{
+  "name": "com.dreamspace.npcs",
+  "displayName": "Dreamspace • Habitantes de Nytherra",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Habitantes, conversas e memórias de Nytherra. Inclui uma oficina independente de cenas.",
+  "dependencies": { "com.unity.modules.jsonserialize": "1.0.0" }
+}
