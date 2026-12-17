@@ -20,8 +20,8 @@ Each [Unity model](../../UnityNPC/Runtime/Resources/Characters) uses one skinned
 
 | Mode | Triangles | Unity vertices | Color atlas | Desktop BC7 with mipmaps, approximate |
 | --- | ---: | ---: | ---: | ---: |
-| High | 36,632 | 32,367 | 4096 × 4096 | 21.3 MiB |
-| Balanced | 18,366 | 17,359 | 2048 × 2048 | 5.3 MiB |
+| High | 36,632 | 32,368 | 4096 × 4096 | 21.3 MiB |
+| Balanced | 18,366 | 17,358 | 2048 × 2048 | 5.3 MiB |
 | Low | 6,482 | 6,145 | 1024 × 1024 | 1.3 MiB |
 
 **Auto** starts on High within 3.2 m of the upper body, Balanced at intermediate distances and Low from 8 m. While backing away, High holds until 3.8 m. While approaching, Low holds until inside 7 m. This prevents flicker at the boundaries. The desktop selector also allows a fixed level. Loaded variants remain cached for that actor. The memory figures cover a single color atlas. Full-scene performance and headset comfort still need testing on the target hardware.

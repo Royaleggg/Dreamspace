@@ -157,14 +157,14 @@ def camera(path,vertices,faces,side,profile=False):
                 cuff_v=np.interp(t,[.308,.365,.417,.485,.53],[306,354,403,463,490])
                 u+=band*(cuff_u-u)
                 v+=band*(cuff_v-v)
-                # All three illustrations show the same hammer. Wrap just
-                # one across the mantle using its polar angle about the arm.
+                # Place the front insignia on the curve of the mantle. The
+                # rear panel has a matching, independently embroidered seal.
                 theta=np.arctan2(pos[:,0]-.079,z+.071)
                 arc=ramp(theta,.415,.715)*ramp(theta,2.79,2.56)
                 arc*=ramp(t,.167,.205)*ramp(t,.334,.3)*ramp(pos[:,0],.128,.156)
                 region=arc>0
                 angle=theta[region]
-                arc_u=np.interp(angle,[.4,.68,1.25,1.9,2.48,2.75],[158,181,236,279,296,302])
+                arc_u=np.interp(angle,[.4,.68,1.07,1.73,2.48,2.75],[158,191,236,283,296,302])
                 arc_v=204+(t[region]-.235)*943+np.interp(angle,[.4,.68,1.25,1.9,2.48,2.75],
                                                          [10,9,0,13,37,56])
                 arc_color=sample(paint,arc_u,arc_v) if region.any() else None
@@ -175,6 +175,11 @@ def camera(path,vertices,faces,side,profile=False):
             w0=strength[region]*(1-arc[region])
             strength[region]=w0+arc[region]
             color[region]=(color[region]*w0[:,None]+arc_color*arc[region,None])/strength[region,None]
+        if profile and side>0:
+            # Preserve the entire stamped sun on the back-facing cloth.
+            # A projection of the side piping here would erase its center.
+            rear=ramp(-z,.104,.148)*ramp(-normal[:,2],-.18,.21)
+            strength*=1.-rear*ramp(t,.134,.18)*ramp(t,.368,.31)
         return color,strength
     return project
 
