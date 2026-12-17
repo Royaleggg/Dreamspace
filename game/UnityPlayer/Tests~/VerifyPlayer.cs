@@ -5,6 +5,7 @@ using UnityEngine.UI;
 using Dreamspace.Npcs;
 using Dreamspace.Player;
 using Object = UnityEngine.Object;
+using Page = Dreamspace.Player.Grimoire.Page;
 
 // Run Begin in an empty Play Mode scene, then Run on the next editor tick.
 public static class VerifyPlayer
@@ -113,6 +114,97 @@ public static class VerifyPlayer
         finally { camera.position=original; }
     }
 
+    static void Visit(Guardian g, string id, params string[] route)
+    {
+        g.PreviewNpc(NpcRoster.All.ToList().FindIndex(n=>n.Id==id));
+        Check(g.Converse() && g.Conversation.Speaker.Id==id,"Meet "+id);
+        foreach(string node in route)
+        {
+            int index=g.Conversation.Options.ToList().FindIndex(c=>c.Next==node);
+            Check(index>=0,id+" / "+node);
+            g.Answer(index);
+        }
+        Objects<Button>().Single(b=>b.name=="Esc    Leave" || b.name=="B    Leave").onClick.Invoke();
+    }
+
+    static void CheckRecord(Guardian g, bool publish, Action<string> select)
+    {
+        Visit(g,"tess","wire","hagno","voice","copy");
+        Visit(g,"press","hagno","sources",publish?"notice":"sealed");
+        Check(g.Memory.Has("press_hagno_call")==publish && g.Memory.Has("press_hagno_hold")!=publish,"Wren's decision");
+        g.OpenBook();
+        select("Page Record");
+        CheckSeal(Page.Record);
+        Check(g.Book.Knows(Page.Record) && !g.Book.Toggle(Page.Record) &&
+            !Objects<Button>().Any(b=>b.name=="Bind page"),"Read-only testimony");
+        Check(Objects<Text>().Any(t=>t.text.Contains(publish?"Wren printed":"sealed")),"Record of Wren's decision");
+        select("Close book");
+    }
+
+    static void CheckSeal(Page page)
+    {
+        Canvas.ForceUpdateCanvases();
+        var seal=Objects<FolioSeal>().Single();
+        Check(seal.leaf==page && !seal.raycastTarget && seal.TryGetComponent<CanvasRenderer>(out var canvas) &&
+            canvas.materialCount>0, "Missing page illustration for "+page);
+    }
+
+    static void CheckBook(Guardian g)
+    {
+        var book=g.Book;
+        Check(book.Lessons==1 && book.Rank==2 && book.Capacity==2 && book.Used==0,"First lesson expands book");
+        float Walk()
+        {
+            float x=g.transform.position.x;
+            g.Step(Vector2.right,false,false,false,.1f);
+            return g.transform.position.x-x;
+        }
+        float baseline=Walk();
+        Press("Grimoire");
+        Check(g.BookOpen && !g.Converse() && Walk()==0,"Book pauses movement and talk");
+        CheckSeal(Page.Bell);
+        Press("Page Ferry");
+        Check(!book.Toggle(Page.Ferry) && !book.Toggle(Page.Homeward) &&
+            !Objects<Button>().Any(b=>b.name=="Bind page"),"Unknown lessons locked");
+        Press("Page Path");Press("Bind page");Press("Close book");
+        Check(baseline>0 && Mathf.Abs(Walk()/baseline-1.04f)<.001f,"Bound page changes real walk speed");
+        Press("Grimoire");Press("Page Path");Press("Unbind page");Press("Close book");
+        Check(Mathf.Abs(Walk()-baseline)<.001f,"Unbinding restores walk speed");
+
+        CheckRecord(g,true,Press);
+        Visit(g,"lyra","note");
+        Press("Grimoire");Press("Page Bell");Press("Bind page");Press("Page Ferry");Press("Bind page");
+        Press("Page Path");
+        Check(book.Used==2 && book.Sprint>1 && book.Jump>1 && !book.Toggle(Page.Path) &&
+            !Objects<Button>().Any(b=>b.name=="Bind page"),"Full book");
+        Press("Close book");
+        Visit(g,"van","trial");Visit(g,"bor","hilt");Visit(g,"van","answer");
+        Check(book.Lessons==3 && book.Rank==3 && Mathf.Approximately(book.Sprint,1.07f) &&
+            !book.Toggle(Page.Hilt),"Learn at capacity and refresh existing passives");
+        var learned=g.Memory.flags.ToArray();
+        Press("Grimoire");Press("Page Homeward");Press("Weave pages");
+        Check(book.Used==1 && book.Bound(Page.Homeward) && !book.Bound(Page.Bell) && !book.Bound(Page.Ferry)
+            && !book.Toggle(Page.Bell) && !book.Toggle(Page.Ferry),"Weave replaces both effects without stacking");
+        Press("Page Hilt");Press("Bind page");
+        var saved=JsonUtility.FromJson<NpcMemory>(JsonUtility.ToJson(g.Memory));
+        saved.Normalize();
+        var copy=new Grimoire(saved);
+        Check(copy.Used==2 && copy.Bound(Page.Hilt) && copy.Bound(Page.Homeward) &&
+            Mathf.Approximately(copy.Sprint,1.05f) && copy.Sprint==copy.Jump && Mathf.Approximately(copy.Crouch,1.09f)
+            && saved.flags.SequenceEqual(learned),"Story and passive save round trip");
+        Press("Page Hilt");Press("Unbind page");Press("Page Homeward");Press("Unbind page");Press("Close book");
+        Check(book.Used==0 && book.Jump==1 && book.Sprint==1 && book.Crouch==1 &&
+            book.Lessons==3 && g.Memory.flags.SequenceEqual(learned),"Unbinding preserves lessons and testimony");
+
+        var old=JsonUtility.FromJson<NpcMemory>("{\"flags\":[\"bor_bell\"],\"contacts\":[]}");
+        old.Normalize();
+        var restored=new Grimoire(old);
+        Check(restored.Knows(Page.Bell) && restored.Used==0 && restored.Toggle(Page.Bell),"Pre-grimoire save");
+        old.inscriptions.AddRange(new[]{"bell","unknown","ferry","path"});
+        var repaired=new Grimoire(old);
+        Check(repaired.Used==2 && repaired.Bound(Page.Bell) && repaired.Bound(Page.Path),"Ignore duplicate, unknown and locked pages");
+    }
+
     public static string BeginMirror()
     {
         Begin();
@@ -163,9 +255,15 @@ public static class VerifyPlayer
         Check(g.Memory.Trust("sera")==10,"Choice through mirror");
         Select("B    Leave");
         Check(g.Conversation==null,"Close");
+        CheckRecord(g,false,Select);
+        g.OpenBook();
+        Select("Page Path");Select("Bind page");
+        Check(g.Book.Capacity==1 && g.Book.Used==1 && g.Book.Walk>1,"Tracked book binding");
+        Select("Unbind page");Select("Close book");
+        Check(!g.BookOpen && g.Book.Walk==1,"Tracked book close");
         g.Edit();
         Check(g.View.enabled && g.Profile.name=="Ren" && g.Profile.chin>.7f,"Return to mirror");
-        return "OK. Simulated head, hand ray, name pad, continuous slider, embark, talk, select, leave and reopen.";
+        return "OK. Simulated head, hand ray, name pad, slider, dialogue, sealed record, grimoire and mirror.";
     }
 
     public static string Run()
@@ -207,6 +305,8 @@ public static class VerifyPlayer
         Check(!g.InCreator && g.Profile.name=="Robin" && g.Profile.mouth==.65f,"Creator input");
         CheckAttention(g,g.transform.Find("Eye Level"),g.View.transform);
         Check(g.Converse() && g.Conversation.Speaker.Id=="sera" && g.Conversation.Line.Contains("Robin"),"First meeting");
+        g.OpenBook();
+        Check(!g.BookOpen && g.Conversation!=null,"Opening a book cannot interrupt a conversation");
         Check(!g.Converse(),"Overlapping conversations");
         g.Answer(0);
         Check(g.Memory.Trust("sera")==10 && g.Memory.LatestRumor("tess").Contains("Seravin"),"Trust and rumor");
@@ -270,7 +370,8 @@ public static class VerifyPlayer
         }
         Check(g.Memory.Has("bor_bell") && g.Memory.Trust("bor")==15,"Bell unlock");
         Press("Esc    Leave");
+        CheckBook(g);
         g.Edit();
-        return "OK. "+combinations+" class/ancestry meshes, all four tabs, profile round trip, movement, "+seen+" live conversations, directory, Borim mesh switching and blacksmith lesson.";
+        return "OK. "+combinations+" class/ancestry meshes, all four tabs, profile round trip, movement, "+seen+" live conversations, directory, Borim mesh switching, blacksmith lesson, public record, grimoire and saves.";
     }
 }

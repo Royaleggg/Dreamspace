@@ -24,6 +24,7 @@ Changing residents keeps the window’s memory. Watch the trust, visit and rumor
 
 ### More paths to try
 
+- **[Two Voices](../../Context/content/TwoVoices.md).** Ask Seravin about the arch and Tessaly about his tickets. Ask what else came through the box, read the interruption and copy the fragment. Find Wren, ask about Rennard and decide how much of the story to share. Return to Tessaly. The guardian's grimoire keeps the note in either case. The Editor simulation has its own history.
 - **Mara’s medicine shelf.** Ask Pip about the empty jars, speak to Mara, then ask Borim for a rack. Return to Mara and see what appears in *The Dreamspace Chronicle*.
 - **The missing wages.** Ask Orra about the twelve lamps. Show her slate to Saff, verify the mark with Edric, then choose whether Wren prints Orra’s name. Have Kit distribute the edition and return to Orra to hear the outcome.
 - **The night shift’s supper.** Help Fen choose wood, visit Tamsin about the cart and ask Lio for a route. Talk to Nell and Ivo about ingredients before seeing Bea. Take a bowl back to Fen.
@@ -83,4 +84,4 @@ With the package installed and Unity Pipeline running, run this command from you
 unity command script run --file "<checkout>/game/UnityNPC/Tests~/VerifyNpcs.cs" --entry VerifyNpcs.Run
 ```
 
-The current roster has 31 residents, 183 dialogue nodes, 376 choices and 73 decision flags. The checks validate links, prerequisites, exclusive outcomes, stale choices, trust, rumors, calendar dates and Unity JSON serialization. They include both newspaper editions, the supper, the hourglass decision, the royal court, the Forgotten Castle and both recoverable mistakes in Borim’s lesson. Additional checks cover passing remarks, interrupted attention, the shared cooldown and unchanged memory. The checks load no scenes and write no saves.
+The current roster has 31 residents, 193 dialogue nodes, 399 choices and 76 decision flags. The checks validate links, prerequisites, exclusive outcomes, stale choices, trust, rumors, calendar dates and Unity JSON serialization. They include both newspaper editions, the supper, the hourglass decision, the royal court, the Forgotten Castle and both recoverable mistakes in Borim’s lesson. Two Voices checks cover refusing, deferring, publishing and sealing the fragment, including reloads and preservation of older headlines. Additional checks cover passing remarks, interrupted attention, the shared cooldown and unchanged memory. The checks load no scenes and write no saves.

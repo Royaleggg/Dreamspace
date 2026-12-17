@@ -45,7 +45,7 @@ namespace Dreamspace.Player
         void Resize()
         {
             if(!trackedHead)ui.scaleFactor=Mathf.Max(.1f,Mathf.Min(Screen.width/1360f,Screen.height/800f));
-            if(rehearsal && !trackedHead && !InCreator && !directoryOpen) RefreshDetailPanel();
+            if(rehearsal && !trackedHead && !InCreator && !directoryOpen && !BookOpen) RefreshDetailPanel();
         }
         RectTransform Box(string label,Transform parent,float x,float y,float w,float h)
         {
@@ -368,6 +368,7 @@ namespace Dreamspace.Player
 
         void ShowHud()
         {
+            BookOpen=false;
             directoryOpen=false;
             Clear(false);
             var subtitle=Block(300,560,760,64,C(0x081a22,.96f));
@@ -377,6 +378,7 @@ namespace Dreamspace.Player
             subtitle.gameObject.SetActive(false);
             if(trackedHead)
             {
+                Label(freshPage?"X    New page":"X    Grimoire",1020,625,220,50,21,freshPage?Gold:Paper,TextAnchor.MiddleCenter,true).gameObject.AddComponent<Outline>();
                 hint=Label("",340,626,680,54,24,Gold,TextAnchor.MiddleCenter,true);
                 hint.gameObject.AddComponent<Outline>();
                 return;
@@ -386,6 +388,7 @@ namespace Dreamspace.Player
             Label(Profile.name,45,34,330,32,24,Gold,TextAnchor.MiddleLeft,true);
             Label(Traveler.Races[Profile.race]+"   /   "+Traveler.Schools[Profile.school],45,70,327,24,16,Paper);
             Button("C    Edit character",1080,25,254,48,()=>{if(!airborne)Edit();});
+            Button(freshPage?"G    Grimoire  ·  New page":"G    Grimoire",1080,rehearsal?241:79,254,48,OpenBook,freshPage,18);
             if(rehearsal)ResidentShortcuts();
             if(rehearsal)RefreshDetailPanel();
             hint=Label("",340,634,680,64,27,Gold,TextAnchor.MiddleCenter,true);

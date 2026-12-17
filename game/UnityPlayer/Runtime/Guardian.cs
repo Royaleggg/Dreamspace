@@ -14,6 +14,7 @@ namespace Dreamspace.Player
         public bool InCreator { get; private set; }
         public Traveler Profile { get; private set; }
         public NpcMemory Memory { get; private set; }
+        public Grimoire Book { get; private set; }
         public NpcDialogue Conversation => speaker ? speaker.Conversation : null;
         public TravelerRig Model { get; private set; }
         public Camera View { get; private set; }
@@ -71,12 +72,14 @@ namespace Dreamspace.Player
                 Memory=new NpcMemory();
                 Debug.LogWarning("Could not load memories. Saving is disabled to protect the previous file. "+e.Message);
             }
+            Book=new Grimoire(Memory);
             Edit();
         }
 
         public void Edit()
         {
             if(InCreator)return;
+            BookOpen=false;
             directoryOpen=false;
             if(speaker)speaker.Leave();
             string saved=IsSandbox?temporaryProfile:PlayerPrefs.GetString(ProfileKey,"");
@@ -154,9 +157,10 @@ namespace Dreamspace.Player
 
         public bool Converse()
         {
-            if(!near||InCreator||speaker||directoryOpen)return false;
+            if(!near||InCreator||speaker||directoryOpen||BookOpen)return false;
             var talk=near.Talk(Visitor,Profile.name,Memory);
             if(talk==null)return false;
+            knownBeforeTalk=Discoveries();
             speaker=near;
             speaker.Closed+=CloseTalk;
             Model.GetComponent<SkinnedMeshRenderer>().forceRenderingOff=true;
@@ -169,6 +173,7 @@ namespace Dreamspace.Player
         {
             if(speaker)speaker.Closed-=CloseTalk;
             speaker=null;
+            BookmarkLesson();
             if(Model && Model.TryGetComponent<SkinnedMeshRenderer>(out var mesh))mesh.forceRenderingOff=false;
             // The canvas is a separate root and may have been unloaded before
             // NpcActor.OnDisable closes a conversation during scene teardown.
@@ -244,6 +249,7 @@ namespace Dreamspace.Player
                 if(pad!=null&&pad.buttonEast.wasPressedThisFrame)speaker.Leave();
                 return;
             }
+            if(!directoryOpen && ReadBook(keys,pad))return;
             if(rehearsal&&!trackedHead&&ReadDirectory(keys))return;
             if(keys!=null&&keys.cKey.wasPressedThisFrame&&!airborne){Edit();return;}
             if(rehearsal&&keys!=null&&keys.tabKey.wasPressedThisFrame)PreviewNpc(guestIndex+1);
@@ -270,7 +276,7 @@ namespace Dreamspace.Player
 
         public void Step(Vector2 stick,bool sprint,bool crouch,bool jump,float dt)
         {
-            if(!body.enabled||InCreator||speaker||directoryOpen||dt<=0)return;
+            if(!body.enabled||InCreator||speaker||directoryOpen||BookOpen||dt<=0)return;
             var start=transform.position;
             if(!crouch&&duck>0)
             {
@@ -282,10 +288,10 @@ namespace Dreamspace.Player
             duck=Mathf.MoveTowards(duck,crouch?1:0,dt*7);
             if(duck!=prior)SetHeight();
             bool grounded=body.isGrounded||(rehearsal&&start.y<=groundY+.005f);
-            if(grounded&&vertical<=0)vertical=jump&&!crouch?Mathf.Sqrt(2*18*Profile.Jump):-1.5f;
+            if(grounded&&vertical<=0)vertical=jump&&!crouch?Mathf.Sqrt(2*18*Profile.Jump*Book.Jump):-1.5f;
             vertical-=18*dt;
             var vec=Quaternion.Euler(0,yaw,0)*new Vector3(stick.x,0,stick.y);
-            var speed=Profile.Speed*(crouch?.43f:sprint?1.64f:1);
+            var speed=Profile.Speed*(crouch?.43f*Book.Crouch:sprint?1.64f*Book.Sprint:Book.Walk);
             float rise=vertical*dt;
             if(rehearsal)rise=Mathf.Max(rise,groundY-start.y);
             var flags=body.Move(vec*speed*dt+Vector3.up*rise);

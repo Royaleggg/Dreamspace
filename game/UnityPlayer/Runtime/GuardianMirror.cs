@@ -15,7 +15,7 @@ namespace Dreamspace.Player
         RectTransform pointer;
         Selectable[] targets;
         Slider sliding;
-        bool held, lastBack, lastEdit, triggerTalk, restoreLayer;
+        bool held, lastBack, lastEdit, lastBook, triggerTalk, restoreLayer;
         Vector2 handMove;
 
         // Called before Start, or assign both references through the Inspector.
@@ -61,19 +61,29 @@ namespace Dreamspace.Player
             var right=InputDevices.GetDeviceAtXRNode(XRNode.RightHand);
             left.TryGetFeatureValue(CommonUsages.primary2DAxis,out handMove);
             left.TryGetFeatureValue(CommonUsages.secondaryButton,out bool edit);
+            left.TryGetFeatureValue(CommonUsages.primaryButton,out bool book);
             right.TryGetFeatureValue(CommonUsages.secondaryButton,out bool back);
-            if(back&&!lastBack&&speaker)speaker.Leave();
-            if(edit&&!lastEdit&&!speaker&&!airborne)
+            var previousPanel=panel;
+            if(back&&!lastBack && BookOpen)ShowHud();
+            else if(back&&!lastBack&&speaker)speaker.Leave();
+            else if(book&&!lastBook&&!InCreator&&!speaker)
             {
-                if(InCreator)PlaceMirrorAtHead();
+                if(BookOpen)ShowHud();else OpenBook();
+            }
+            else if(edit&&!lastEdit&&!speaker&&!airborne)
+            {
+                if(InCreator||BookOpen)PlaceMirrorAtHead();
                 else Edit();
             }
+            lastBook=book;
             lastBack=back;
             lastEdit=edit;
-            if(!InCreator&&!speaker)PlaceMirrorAtHead();
+            if(!InCreator&&!speaker&&!BookOpen)PlaceMirrorAtHead();
             if(!handAim)return;
             right.TryGetFeatureValue(CommonUsages.triggerButton,out bool down);
-            if(!InCreator&&!speaker)
+            // A squeeze on the frame a menu opens or closes belongs to the old view.
+            if(panel!=previousPanel){held=down;return;}
+            if(!InCreator&&!speaker&&!BookOpen)
             {
                 triggerTalk=down&&!held;
                 held=down;
@@ -98,7 +108,7 @@ namespace Dreamspace.Player
             bool select=pressed&&!held;
             held=pressed;
             if(!pressed)sliding=null;
-            if(!InCreator&&!speaker)return select&&Converse();
+            if(!InCreator&&!speaker&&!BookOpen)return select&&Converse();
             var plane=new Plane(-panel.forward,panel.position);
             if(!plane.Raycast(aim,out var distance)||distance>4f)
             {

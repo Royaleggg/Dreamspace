@@ -19,6 +19,8 @@ namespace Dreamspace.Npcs
 
         public List<string> flags = new List<string>();
         public List<Contact> contacts = new List<Contact>();
+        // Optional for old slots. The player package resolves these keys against learned lessons.
+        public List<string> inscriptions = new List<string>();
 
         public bool Has(string flag)
         {

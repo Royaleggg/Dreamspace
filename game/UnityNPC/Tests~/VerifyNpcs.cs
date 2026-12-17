@@ -265,6 +265,47 @@ public static class VerifyNpcs
         }
     }
 
+    static void CheckHagno()
+    {
+        foreach (bool publish in new[] { true, false })
+        {
+            var m = new NpcMemory();
+            Check(Option(Talk(m, "tess"), "hagno") == null, "Hagno before the receiver");
+            Path(m, "sera", "core", "");
+            Path(m, "tess", "wire", "hagno", "voice", "");
+            Check(!m.Has("tess_hagno") && Option(Talk(m, "press"), "hagno") == null, "Uncopied fragment");
+            Path(m, "tess", "hagno", "voice", "hagno", "voice", "copy", "");
+            Check(m.Has("tess_hagno") && m.Trust("tess") == 17, "Copy both voices once");
+            Check(Option(Path(m, "tess", "hagno", "voice"), "copy") == null, "Duplicate copy");
+            Path(m, "lyra", "note", "");
+            Path(m, "sera", "song", "");
+
+            Path(m, "press", "hagno", "roll", "sources", "");
+            Check(!m.Has("press_hagno_call") && !m.Has("press_hagno_hold"), "Deferred decision");
+            Check(Option(Talk(m, "tess"), "answers") == null && Option(Talk(m, "tess"), "lining") == null,
+                "Early response to the fragment");
+            m.Tell("chronicle", "Ferry call heard at the cove.");
+            string headline = m.LatestRumor("chronicle");
+            string rumor = m.LatestRumor("tess");
+            Path(m, "press", "hagno", "sources", publish ? "notice" : "sealed", "");
+            var saved = JsonUtility.FromJson<NpcMemory>(JsonUtility.ToJson(m));
+            saved.Normalize();
+            Check(saved.Has("tess_hagno") && saved.Has("press_hagno_call") == publish &&
+                saved.Has("press_hagno_hold") != publish, "Hagno decision after reloading");
+            Check((saved.LatestRumor("chronicle") != headline) == publish &&
+                (saved.LatestRumor("tess") != rumor) == publish, "Hagno confidentiality");
+            var again = Path(saved, "press", "hagno", "sources");
+            Check(Option(again, "notice") == null && Option(again, "sealed") == null && saved.Trust("press") == 5,
+                "Reversing or rewarding the Hagno decision twice");
+            var tess = Talk(saved, "tess");
+            Check(tess.Options.Count <= 6 && Option(tess, "love") != null &&
+                Option(tess, publish ? "lining" : "answers") == null, "Hagno and ferry choices");
+            Step(tess, publish ? "answers" : "lining");
+            Path(saved, "press", "source", "");
+            Check(Option(Talk(saved, "press"), "proof") == null, "Hagno unlocked the mine story");
+        }
+    }
+
     static void CheckSupper()
     {
         var m = new NpcMemory();
@@ -383,6 +424,7 @@ public static class VerifyNpcs
         CheckVillage();
         CheckCastle();
         CheckChronicle();
+        CheckHagno();
         CheckSupper();
         CheckHourglass();
         CheckSmith();
