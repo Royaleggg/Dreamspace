@@ -63,6 +63,12 @@ if (talk != null)
 
 Call `actor.Leave()` when the visitor cancels. Save again on leaving to include visits without answers. Read the latest headline with `memory.LatestRumor("chronicle")`. Working hours affect greetings and `OpenAt`. Story conversations remain available after hours. The guardian package handles conversation input and saving when you use it.
 
+### Passing remarks
+
+Borim, Lyra, Mara, Pip, Seravin and Tessaly may address a visitor before the conversation begins. Borim remembers the Ferryman’s Bell, Lyra hears it underwater, and Mara remembers whether the visitor asked for wages. The castle spirits stay quiet. These short English subtitles read existing decisions without recording a visit or changing a save.
+
+The guardian handles timing and display. For a custom player, keep one [NpcRemarks](Runtime/NpcRemarks.cs) instance per visitor. On each interaction scan, check `actor.CanSpeak(eyes)` for distance and obstacles and `actor.HasMutualAttention(eyes, view)` for close range and facing. Pass the eligible ID or `null` to `remarks.Observe(id, memory, localTime, elapsedSeconds)`. Show its nonempty result beside the talk prompt and use `actor.GlanceAt(eyes)` for the gesture. Clear the subtitle and call `actor.GlanceAt(null)` when it ends. Call `remarks.Clear()` when switching modes or opening a menu. A regular conversation always takes priority.
+
 For a repeatable simulation without a GameObject, use `new NpcDialogue(id, visitorName, memory, localTime)` with a fixed local date and time.
 
 These are authored stories with local memory. The package does not run a language model, synthesize speech, handle player input or synchronize multiplayer state.
@@ -77,4 +83,4 @@ With the package installed and Unity Pipeline running, run this command from you
 unity command script run --file "<checkout>/game/UnityNPC/Tests~/VerifyNpcs.cs" --entry VerifyNpcs.Run
 ```
 
-The current roster has 31 residents, 183 dialogue nodes, 376 choices and 73 decision flags. The checks validate links, prerequisites, exclusive outcomes, stale choices, trust, rumors, calendar dates and Unity JSON serialization. They include both newspaper editions, the supper, the hourglass decision, the royal court, the Forgotten Castle and both recoverable mistakes in Borim’s lesson. The checks load no scenes and write no saves.
+The current roster has 31 residents, 183 dialogue nodes, 376 choices and 73 decision flags. The checks validate links, prerequisites, exclusive outcomes, stale choices, trust, rumors, calendar dates and Unity JSON serialization. They include both newspaper editions, the supper, the hourglass decision, the royal court, the Forgotten Castle and both recoverable mistakes in Borim’s lesson. Additional checks cover passing remarks, interrupted attention, the shared cooldown and unchanged memory. The checks load no scenes and write no saves.

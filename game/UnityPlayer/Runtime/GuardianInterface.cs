@@ -98,6 +98,8 @@ namespace Dreamspace.Player
         }
         void Clear(bool full)
         {
+            ClearRemark();
+            remark=null;
             detailPanel=null;
             for(int i=ui.transform.childCount-1;i>=0;i--)
             {
@@ -336,10 +338,43 @@ namespace Dreamspace.Player
             a.size=Roll();a.build=Roll();a.beard=rng.Next(3);
             changed=true;ShowCreator(section);
         }
+        readonly NpcRemarks remarks=new NpcRemarks();
+        NpcActor remarkSpeaker;
+        UText remark;
+
+        void ClearRemark()
+        {
+            remarks.Clear();
+            ShowRemark("");
+        }
+
+        void ShowRemark(string line)
+        {
+            if(remarkSpeaker && (remarkSpeaker!=near || line.Length==0))remarkSpeaker.GlanceAt(null);
+            if(!remark)return;
+            var box=remark.transform.parent.gameObject;
+            if(line.Length==0)
+            {
+                remarkSpeaker=null;
+                if(box.activeSelf)box.SetActive(false);
+                return;
+            }
+            if(remarkSpeaker==near && box.activeSelf)return;
+            remarkSpeaker=near;
+            remarkSpeaker.GlanceAt(Visitor);
+            remark.text=line;
+            box.SetActive(true);
+        }
+
         void ShowHud()
         {
             directoryOpen=false;
             Clear(false);
+            var subtitle=Block(300,560,760,64,C(0x081a22,.96f));
+            subtitle.name="Resident remark";
+            Block(0,0,4,64,Aqua,subtitle);
+            remark=Label("",18,1,724,62,22,Paper,TextAnchor.MiddleCenter,false,subtitle);
+            subtitle.gameObject.SetActive(false);
             if(trackedHead)
             {
                 hint=Label("",340,626,680,54,24,Gold,TextAnchor.MiddleCenter,true);

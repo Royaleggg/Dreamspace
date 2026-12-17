@@ -32,6 +32,36 @@ public static class VerifyPlayer
 
     static void Press(string text) => Objects<Button>().Single(x => x.name.Contains(text)).onClick.Invoke();
 
+    static void CheckAttention(Guardian guardian, Transform eyes, Transform view)
+    {
+        var actor=Objects<NpcActor>().Single(a=>a.Id=="sera");
+        var originalView=view.rotation;
+        var originalPose=actor.transform.rotation;
+        var screen=new GameObject("Temporary sight blocker");
+        try
+        {
+            Check(actor.CanSpeak(eyes) && actor.HasMutualAttention(eyes,view),"Rehearsal attention");
+            view.rotation=Quaternion.LookRotation(view.position-actor.Focus);
+            Check(!actor.HasMutualAttention(eyes,view),"Looking away");
+            view.rotation=originalView;
+            actor.transform.Rotate(0,180,0);
+            Check(!actor.HasMutualAttention(eyes,view),"Resident facing away");
+            actor.transform.rotation=originalPose;
+            screen.transform.position=(eyes.position+actor.Focus)*.5f;
+            screen.AddComponent<BoxCollider>().size=Vector3.one*.3f;
+            Physics.SyncTransforms();
+            Check(!actor.CanSpeak(eyes),"Occluded resident");
+            Check(!actor.Busy && guardian.Memory.Visits("sera")==0,"Being seen counted as a visit");
+        }
+        finally
+        {
+            view.rotation=originalView;
+            actor.transform.rotation=originalPose;
+            screen.SetActive(false);
+            Object.Destroy(screen);
+        }
+    }
+
     static void CheckBorimDetail(Guardian guardian, NpcActor actor, SkinnedMeshRenderer skin)
     {
         var appearance=actor.GetComponentInChildren<NpcAppearance>();
@@ -126,6 +156,7 @@ public static class VerifyPlayer
         Check(g.Profile.chin>.7f,"Slider drag");
         g.PointAtMirror(Aim(r,80),false);
         Select("Enter Nytherra   ›");
+        CheckAttention(g,head,head);
         Check(!g.InCreator && !g.View.enabled && g.Converse(),"Tracked view and dialogue");
         Check(g.Conversation.Line.Contains("Ren"),"Visitor name");
         Select("1     "+g.Conversation.Options[0].Text);
@@ -174,6 +205,7 @@ public static class VerifyPlayer
         Press("04   Outfit");
         Press("Enter Nytherra");
         Check(!g.InCreator && g.Profile.name=="Robin" && g.Profile.mouth==.65f,"Creator input");
+        CheckAttention(g,g.transform.Find("Eye Level"),g.View.transform);
         Check(g.Converse() && g.Conversation.Speaker.Id=="sera" && g.Conversation.Line.Contains("Robin"),"First meeting");
         Check(!g.Converse(),"Overlapping conversations");
         g.Answer(0);

@@ -125,6 +125,7 @@ namespace Dreamspace.Player
         public void PreviewNpc(int index)
         {
             if(!rehearsal || InCreator)return;
+            ClearRemark();
             if(speaker)speaker.Leave();
             if(guest){guest.gameObject.SetActive(false);Destroy(guest.gameObject);}
             guestIndex=(index+NpcRoster.All.Count)%NpcRoster.All.Count;
@@ -209,6 +210,10 @@ namespace Dreamspace.Player
             }
             near=found;
             if(hint)hint.text=near?(trackedHead?"[ Trigger ]   Talk to ":"[ E ]   Talk to ")+near.Definition.Name:"";
+            var view=trackedHead ? trackedHead.transform : View.transform;
+            var attentive=near && near.HasMutualAttention(Visitor,view);
+            var line=remarks.Observe(attentive?near.Id:null,Memory,DateTime.Now,Time.time);
+            ShowRemark(line);
         }
 
         void Update()
@@ -366,6 +371,8 @@ namespace Dreamspace.Player
                 distance=Mathf.Max(.26f,hit.distance-.12f);
             View.transform.SetPositionAndRotation(origin+arm*distance+rot*Vector3.right*.67f,rot);
         }
+
+        void OnDisable() => ClearRemark();
 
         void OnDestroy()
         {

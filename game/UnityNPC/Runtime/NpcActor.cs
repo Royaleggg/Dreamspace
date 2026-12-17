@@ -54,6 +54,23 @@ namespace Dreamspace.Npcs
             return true;
         }
 
+        // Apply after CanSpeak. The third-person camera can look away from the visitor's heading.
+        public bool HasMutualAttention(Transform eyes, Transform view)
+        {
+            if (!eyes || !view || !isActiveAndEnabled || Busy) return false;
+            var face = Focus;
+            var towardsEyes = eyes.position - face;
+            return towardsEyes.sqrMagnitude <= 2.6f * 2.6f
+                && Vector3.Dot(transform.forward, towardsEyes.normalized) >= .55f
+                && Vector3.Dot(view.forward, (face - view.position).normalized) >= .93f;
+        }
+
+        // A passing remark gives way immediately to a real conversation.
+        public void GlanceAt(Transform eyes)
+        {
+            if (look && !Busy) look.LookAt(eyes, eyes != null);
+        }
+
         public NpcDialogue Talk(Transform eyes, string nameOfVisitor, NpcMemory memory)
         {
             if (Busy || !CanSpeak(eyes)) return null;
@@ -93,6 +110,10 @@ namespace Dreamspace.Npcs
             Closed?.Invoke();
         }
 
-        void OnDisable() => Leave();
+        void OnDisable()
+        {
+            if (Busy) Leave();
+            else GlanceAt(null);
+        }
     }
 }

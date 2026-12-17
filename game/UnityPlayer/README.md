@@ -30,6 +30,14 @@ Open an empty test scene with a directional light. Choose **Dreamspace > Test Ch
 
 Stop Play Mode to end rehearsal. The next session remembers your appearance and story progress. To test alternate outcomes independently, use **Dreamspace > People of Nytherra** and select **New simulation**.
 
+### Let a resident speak first
+
+[See Borim remember the forging lesson in Play Mode](../Previews/Borim-remark.png)
+
+In **Test Character**, choose **Enter Nytherra**, press **B** straight away and wait facing Borim for a little over a second. A short subtitle appears above the usual talk prompt. Before the lesson he mentions the silver wire or the quiet of the closed forge. After the lesson he remembers the gulls you startled. Give the other residents a few seconds of quiet, then find Lyra on page 2 with **7**. Let her speak before pressing **E**.
+
+On desktop and with a tracked head, a resident can speak first within 2.6 m when you face each other with a clear line of sight. The subtitle lasts five seconds. Look away, walk off or start a conversation to dismiss it. Hearing a line leaves the controls, visits, trust and story untouched. Each line plays once at most per session, with at least nine seconds between speakers.
+
 ## Desktop controls
 
 | Input | Action |
@@ -85,4 +93,4 @@ unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer
 unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer.cs" --entry VerifyPlayer.TestMirror
 ```
 
-The simulated pointer checks the name pad, slider dragging, conversation and return to the mirror. Stop Play Mode when finished. Neither test writes a save.
+The simulated pointer checks the name pad, slider dragging, conversation and return to the mirror. Both tests check mutual attention and a temporary obstacle between the visitor and resident. Stop Play Mode when finished. Neither test writes a save.

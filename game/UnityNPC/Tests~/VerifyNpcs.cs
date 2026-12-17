@@ -321,6 +321,41 @@ public static class VerifyNpcs
         Check(m.Trust("bor") == 15, "Repeating the recipe changed Borim’s trust");
     }
 
+    static void CheckRemarks()
+    {
+        var m = new NpcMemory();
+        var remarks = new NpcRemarks();
+        string Sample(string id, float time) => remarks.Observe(id, m, Noon, time);
+        string before = JsonUtility.ToJson(m);
+        Check(Sample("bor", 0) == "" && Sample("bor", 1) == "", "Passing by started a remark");
+        Check(Sample(null, 1.1f) == "" && Sample("bor", 2) == "", "Gaze interruption");
+        string wire = Sample("bor", 3.2f);
+        Check(wire.Contains("wire") && Sample("bor", 6) == wire, "Smith at work");
+        Check(Sample("bor", 8.3f) == "", "Remark did not expire");
+        Check(Sample("sera", 9) == "" && Sample("sera", 11) == "", "Shared cooldown");
+        Check(Sample("sera", 13).Contains("arch"), "Missed the arch");
+        Check(Sample("bor", 14) == "" && Sample("bor", 25) == "", "Repeated a heard line");
+        Check(Sample("lyra", 26) == "" && Sample("lyra", 28) == "", "Lyra heard an unmade bell");
+        Check(JsonUtility.ToJson(m) == before, "A passing remark changed a save");
+
+        Path(m, "bor", "lesson", "shell", "set", "bell", "");
+        before = JsonUtility.ToJson(m);
+        Check(Sample("bor", 30) == "" && Sample("bor", 32).Contains("gulls"), "Smith forgot the bell");
+        remarks.Clear();
+        Check(Sample("lyra", 34) == "" && Sample("lyra", 36) == "", "Menu reset the cooldown");
+        Check(Sample("lyra", 42).Contains("fish"), "Lyra missed the bell");
+        Check(JsonUtility.ToJson(m) == before, "Remembering the bell changed progress");
+        m.Grant("mara_open");
+        m.Grant("mara_pay");
+        Check(Sample("mara", 54) == "" && Sample("mara", 56).Contains("wages"), "Mara forgot the paid shift");
+        Check(Sample("less", 70) == "" && Sample("less", 72) == "", "Lessinor broke the silence");
+        Check(Sample("iss", 75) == "" && Sample("iss", 77) == "", "Issinor broke the silence");
+        var fresh = new NpcRemarks();
+        var evening = Noon.AddHours(8);
+        fresh.Observe("bor", new NpcMemory(), evening, 0);
+        Check(fresh.Observe("bor", new NpcMemory(), evening, 2).Contains("Quiet"), "Smith after hours");
+    }
+
     static void CheckCalendar()
     {
         for (int h = 0; h < 24; h++)
@@ -351,7 +386,8 @@ public static class VerifyNpcs
         CheckSupper();
         CheckHourglass();
         CheckSmith();
+        CheckRemarks();
         CheckCalendar();
-        return "OK — " + result + ". Verified routes, memory, rumors, trust and calendar.";
+        return "OK — " + result + ". Verified routes, memory, rumors, trust, passing remarks and calendar.";
     }
 }
