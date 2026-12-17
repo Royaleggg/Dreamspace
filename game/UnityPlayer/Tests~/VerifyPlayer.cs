@@ -32,6 +32,57 @@ public static class VerifyPlayer
 
     static void Press(string text) => Objects<Button>().Single(x => x.name.Contains(text)).onClick.Invoke();
 
+    static void CheckBorimDetail(Guardian guardian, NpcActor actor, SkinnedMeshRenderer skin)
+    {
+        var appearance=actor.GetComponentInChildren<NpcAppearance>();
+        var material=skin.sharedMaterial;
+        var conversation=guardian.Conversation;
+        var rig=skin.bones.ToDictionary(b=>b.name);
+        var camera=guardian.View.transform;
+        var original=camera.position;
+        void Verify(string suffix, NpcAppearance.ModelDetail detail)
+        {
+            var source=Resources.Load<GameObject>("Characters/Borim"+suffix);
+            var color=Resources.Load<Texture2D>("Characters/Borim"+suffix+"-Albedo");
+            Check(source,"Missing Borim"+suffix);
+            var template=source.GetComponentInChildren<SkinnedMeshRenderer>();
+            Check(template && appearance.ActiveDetail==detail && skin.sharedMesh==template.sharedMesh,
+                "Borim mesh "+detail);
+            Check(color && skin.sharedMaterial.mainTexture==color,"Borim albedo "+detail);
+            Check(actor.GetComponentsInChildren<SkinnedMeshRenderer>().Length==1 &&
+                skin.enabled && skin.sharedMaterial==material && guardian.Conversation==conversation,
+                "Borim renderer, material or conversation replaced");
+            var bones=skin.bones;
+            var order=template.bones;
+            Check(order.Length==bones.Length && order.Length==rig.Count,"Borim bone count "+detail);
+            for(int i=0;i<order.Length;i++)
+                Check(rig.TryGetValue(order[i].name,out var joint) && bones[i]==joint,"Borim binding "+detail+" "+i);
+        }
+        void At(float distance)
+        {
+            camera.position=actor.transform.position+Vector3.up*1.15f+Vector3.back*distance;
+            Press("Borim detail Auto");
+        }
+        try
+        {
+            Press("Borim detail High");
+            Verify("",NpcAppearance.ModelDetail.High);
+            Press("Borim detail Balanced");
+            Verify("-Medium",NpcAppearance.ModelDetail.Balanced);
+            Press("Borim detail Low");
+            Verify("-Low",NpcAppearance.ModelDetail.Low);
+            At(2.5f);Verify("",NpcAppearance.ModelDetail.High);
+            At(3.5f);Verify("",NpcAppearance.ModelDetail.High);
+            At(5f);Verify("-Medium",NpcAppearance.ModelDetail.Balanced);
+            At(3.5f);Verify("-Medium",NpcAppearance.ModelDetail.Balanced);
+            At(9f);Verify("-Low",NpcAppearance.ModelDetail.Low);
+            At(7.5f);Verify("-Low",NpcAppearance.ModelDetail.Low);
+            At(6f);Verify("-Medium",NpcAppearance.ModelDetail.Balanced);
+            At(2.5f);Verify("",NpcAppearance.ModelDetail.High);
+        }
+        finally { camera.position=original; }
+    }
+
     public static string BeginMirror()
     {
         Begin();
@@ -154,6 +205,40 @@ public static class VerifyPlayer
         Check(peak>.9f && Mathf.Abs(g.transform.position.y-start.y)<.01f,"Jump and landing");
         g.Edit();
         Check(g.Profile.name=="Robin" && g.Profile.race==3 && g.Profile.eyes==.65f && g.Profile.paint==2,"Restore appearance");
-        return "OK. "+combinations+" class/ancestry meshes, all four tabs, profile round trip, movement and all 17 live conversations.";
+        g.Embark();
+        // The directory opens on the current guest, including after a wardrobe change.
+        g.PreviewNpc(0);
+        Press("Residents");
+        int seen=0;
+        do
+        {
+            int count=Objects<Button>().Count(b=>b.name.StartsWith("Resident "));
+            Check(count>0 && count<=8,"Directory capacity");
+            seen+=count;
+            if(seen<NpcRoster.All.Count)Press("Next    ›");
+        } while(seen<NpcRoster.All.Count);
+        Check(seen==NpcRoster.All.Count,"Missing directory rows");
+        Press("Resident Vesper");
+        Check(g.Converse() && g.Conversation.Speaker.Id=="vesper","Directory selection");
+        Press("Esc    Leave");
+        Press("Blacksmith");
+        Check(g.Converse() && g.Conversation.Speaker.Id=="bor","Borim shortcut");
+        var smith=Objects<NpcActor>().Single(n=>n.Id=="bor" && n.Busy);
+        var skin=smith.GetComponentInChildren<SkinnedMeshRenderer>();
+        Check(skin,"Missing Borim renderer");
+        CheckBorimDetail(g,smith,skin);
+        Check(skin && skin.sharedMesh.GetBlendShapeIndex("Beard")>=0 && skin.bones.Length==22
+            && skin.sharedMaterial.mainTexture && skin.sharedMaterial.shader.name=="Dreamspace/Painted figure",
+            "Borim imported skin, texture, shader and speech shape");
+        foreach(var next in new[]{"lesson","cracked","lesson","shell","mute","shell","set","bell"})
+        {
+            int index=g.Conversation.Options.ToList().FindIndex(c=>c.Next==next);
+            Check(index>=0,"Forging "+next);
+            g.Answer(index);
+        }
+        Check(g.Memory.Has("bor_bell") && g.Memory.Trust("bor")==15,"Bell unlock");
+        Press("Esc    Leave");
+        g.Edit();
+        return "OK. "+combinations+" class/ancestry meshes, all four tabs, profile round trip, movement, "+seen+" live conversations, directory, Borim mesh switching and blacksmith lesson.";
     }
 }

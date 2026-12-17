@@ -1,12 +1,13 @@
 using System;
+using Dreamspace.Npcs;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
-using Dreamspace.Npcs;
 using UButton=UnityEngine.UI.Button;
 using UImage=UnityEngine.UI.Image;
 using UText=UnityEngine.UI.Text;
+using ModelDetail=Dreamspace.Npcs.NpcAppearance.ModelDetail;
 
 namespace Dreamspace.Player
 {
@@ -44,6 +45,7 @@ namespace Dreamspace.Player
         void Resize()
         {
             if(!trackedHead)ui.scaleFactor=Mathf.Max(.1f,Mathf.Min(Screen.width/1360f,Screen.height/800f));
+            if(rehearsal && !trackedHead && !InCreator && !directoryOpen) RefreshDetailPanel();
         }
         RectTransform Box(string label,Transform parent,float x,float y,float w,float h)
         {
@@ -96,6 +98,7 @@ namespace Dreamspace.Player
         }
         void Clear(bool full)
         {
+            detailPanel=null;
             for(int i=ui.transform.childCount-1;i>=0;i--)
             {
                 var old=ui.transform.GetChild(i).gameObject;old.SetActive(false);Destroy(old);
@@ -110,6 +113,74 @@ namespace Dreamspace.Player
                 else Block(-5000,-5000,11360,10800,Ink);
             }
             hint=null;notice=null;
+        }
+
+        ModelDetail borimDetail;
+        NpcAppearance smith;
+        RectTransform detailPanel;
+        UText detailStatus;
+        readonly UButton[] detailButtons=new UButton[4];
+
+        void RefreshDetailPanel()
+        {
+            if(!guest || guest.Id!="bor" || (speaker && speaker!=guest))
+            {
+                if(detailPanel && detailPanel.gameObject.activeSelf)detailPanel.gameObject.SetActive(false);
+                return;
+            }
+            // PreviewNpc may replace the guest without rebuilding the HUD.
+            if(!smith || !smith.isActiveAndEnabled)
+            {
+                smith=guest.GetComponentInChildren<NpcAppearance>();
+                if(smith)smith.SetModelDetail(borimDetail,View);
+            }
+            if(!smith || smith.ActiveDetail==ModelDetail.Auto)return;
+            if(!detailPanel)
+            {
+                detailPanel=Block(speaker?966:26,speaker?694:118,354,90,C(0x081a22,.96f));
+                Label("Borim    /    Model detail",14,5,224,30,17,Paper,TextAnchor.MiddleLeft,true,detailPanel);
+                detailStatus=Label("",232,5,108,30,16,Aqua,TextAnchor.MiddleRight,false,detailPanel);
+                void Add(ModelDetail mode,string title,float x,float w)
+                {
+                    var b=Button(title,x,40,w,38,()=>ChooseDetail(mode),false,16);
+                    b.name="Borim detail "+title;
+                    b.transform.SetParent(detailPanel,false);
+                    detailButtons[(int)mode]=b;
+                }
+                Add(ModelDetail.Auto,"Auto",12,70);
+                Add(ModelDetail.High,"High",87,68);
+                Add(ModelDetail.Balanced,"Balanced",160,109);
+                Add(ModelDetail.Low,"Low",274,68);
+                ChooseDetail(borimDetail);
+            }
+            if(!detailPanel.gameObject.activeSelf)detailPanel.gameObject.SetActive(true);
+            UpdateDetailStatus();
+        }
+
+        void ChooseDetail(ModelDetail mode)
+        {
+            borimDetail=mode;
+            if(smith)smith.SetModelDetail(mode,View);
+            for(int i=0;i<detailButtons.Length;i++)
+            {
+                var b=detailButtons[i];
+                bool selected=i==(int)mode;
+                b.colors=selected?Colors(Gold,C(0xffe1a9)):Colors(Tile,C(0x286171));
+                b.GetComponentInChildren<UText>().color=selected?Ink:Paper;
+            }
+            UpdateDetailStatus();
+        }
+
+        void UpdateDetailStatus()
+        {
+            if(!smith)return;
+            detailStatus.text=smith.ActiveDetail switch
+            {
+                ModelDetail.High=>"High",
+                ModelDetail.Balanced=>"Balanced",
+                ModelDetail.Low=>"Low",
+                _=>""
+            };
         }
         void Row(string title,string[] choices,int index,Action<int> select)
         {
@@ -267,6 +338,7 @@ namespace Dreamspace.Player
         }
         void ShowHud()
         {
+            directoryOpen=false;
             Clear(false);
             if(trackedHead)
             {
@@ -279,7 +351,8 @@ namespace Dreamspace.Player
             Label(Profile.name,45,34,330,32,24,Gold,TextAnchor.MiddleLeft,true);
             Label(Traveler.Races[Profile.race]+"   /   "+Traveler.Schools[Profile.school],45,70,327,24,16,Paper);
             Button("C    Edit character",1080,25,254,48,()=>{if(!airborne)Edit();});
-            if(rehearsal)Button("Tab    Next resident",1080,79,254,48,()=>PreviewNpc(guestIndex+1));
+            if(rehearsal)ResidentShortcuts();
+            if(rehearsal)RefreshDetailPanel();
             hint=Label("",340,634,680,64,27,Gold,TextAnchor.MiddleCenter,true);
             hint.gameObject.AddComponent<Outline>().effectDistance=new Vector2(2,-2);
             Block(166,722,1028,50,C(0x081a22,.93f));
@@ -291,6 +364,7 @@ namespace Dreamspace.Player
             Clear(false);
             var chat=Conversation;
             var p=chat.Speaker;
+            if(rehearsal && !trackedHead)RefreshDetailPanel();
             float total=298+chat.Options.Count*53;
             float top=(800-total)*.5f;
             Block(570,top,750,total,C(0x071821,.97f));

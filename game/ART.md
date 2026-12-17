@@ -1,13 +1,21 @@
 # Dreamspace artwork
 
-Both paintings were made for Dreamspace with the built-in OpenAI image generation tool. The original prompts follow.
+## Borim Firebeard
 
-## [Nytherra](UnityPlayer/Runtime/Resources/DreamspaceValley.png)
+The [concept turnaround](Art/Borim/Concept/Borim-turnaround.png) below sets the art direction. Compare [the rendered model](Art/Borim/Previews/Borim-Hero.png) and [Unity dialogue](Previews/Borim.png). See [Borim’s handoff](Art/Borim/README.md) for source art, detail settings and the [image prompts](Art/Borim/Concept/PROMPTS.md). The [guardian](Previews/Guardian.png), [face editor](Previews/Face.png) and [Seravin conversation](Previews/Seravin.png) show the prototype.
+
+![Borim Firebeard character style guide](Art/Borim/Concept/Borim-turnaround.png)
+
+## Prototype artwork
+
+The Nytherra painting appears in the guardian creator and the desktop resident directory. The NPC Editor uses 16 painted portraits and monograms for the other 15 residents. Both the painting and portrait sheet were made for Dreamspace with the built-in OpenAI image generation tool. Their original prompts follow.
+
+### [Nytherra](UnityPlayer/Runtime/Resources/DreamspaceValley.png)
 
 Use case: stylized-concept. Asset type: Full bleed landscape 16:9 fantasy RPG title screen painting, high resolution 2048x1152. Original hand painted key art, a breathtaking and inviting adventure in the fantasy world of Nytherra. No typography, no UI, no watermark.
 Composition is very important. The LEFT 42 percent must be quiet and deep in shadow, dark cool midnight teal, framed by a massive silhouetted cedar tree, dark rocks, scattered blue flowers, distant haze. There will be white menu text there, so hold back detail/value contrast on that side. ALL the focal interest on RIGHT 60%. On a wildflower strewn cliff on the RIGHT (x 73% y 65%) one small but clearly readable young adult fantasy traveler seen full body from behind, tousled dark hair, leather boots, satchel, long dramatic rich scarlet windblown cape flowing to the right, small brass trims, holding a long wooden staff with dangling brass star charm, looks across a deep gorgeous valley. Far across the valley on the RIGHT at x 69%, y 33%, a breathtaking colossal ancient broken CIRCULAR STONE RING standing vertically in the sky above the distant citadel, suspended fragments of ring, delicate turquoise luminous glyphs, empty middle with one tiny shimmering four-point star. A thin vertical ray of light rising. This ring is the signature landmark. Layered clouds and soaring swallows in a radiant azure and warm blush apricot sky, an enormous pale translucent crescent moon. Below: a bustling fairy tale lakeside village of steep red roofs and lit windows, an aqueduct, waterfalls and a glistening winding river reflecting the light down to bottom middle. Alpine green peaks in luminous haze. Strong depth, magical golden hour rim light on the hero, flecks of glowing golden pollen. High-end Japanese fantasy adventure game background art, exquisite painterly anime cel illustration, confident brushwork, fine details and atmospheric perspective, saturated jewel teal, rich blues, peach sunset, striking red cloak. A single cohesive vista, full bleed. Avoid photorealism, 3D render, lettering, borders, logos, mockup, buildings in left foreground.
 
-## [Portraits](UnityNPC/Editor/Art/Portraits.png)
+### [Portraits](UnityNPC/Editor/Art/Portraits.png)
 
 Use case stylized-concept. A square, perfectly regular seamless 4 by 4 sprite sheet of 16 different square fantasy NPC head portraits for an original role playing game. EXACTLY FOUR COLUMNS and FOUR ROWS of equal size square cells, flush edge to edge full bleed. Absolutely NO TEXT lettering or labels, no UI, no outlines around panels, no margins or gutters, no elements crossing cell boundaries. Each portrait centered on a clean deep teal painterly background with soft halo behind. Consistent high end Japanese fantasy RPG handpainted anime portraits, lively detailed cel painted, expressive eyes, delicate precise ink lines, dramatic warm golden rim lighting from right, highly readable silhouettes, head and shoulders framing. All adults.
 Row one from left to right: wise old wizard mentor with long snowy white hair and tidy beard wearing navy blue and gold robes and a golden circlet with blue gem; kind young brown-skinned female village healer in green with curly brown hair and white flower; cheerful freckled young male ginger tousled hair inventor bartender with brass goggles on forehead and big grin; sly beautiful dark-haired woman merchant in purple with gold earrings and a knowing smile.

@@ -1,6 +1,18 @@
 # Dreamspace • Playable guardian
 
-Unity 6 package for the player and character creator. Tested in Unity 6000.7.0f1 with URP and the Input System. Install [People of Nytherra](../UnityNPC/README.md) first. From a checkout choose **Window > Package Manager > Install package from disk** and select `game/UnityPlayer/package.json`. To install from Git use
+Create a guardian, move in third person and talk to 31 residents. [Borim](../Art/Borim/README.md) is the first resident with a Blender rig and three levels of detail. The guardian and other residents still use temporary visuals.
+
+## Install both packages
+
+Use Unity 6 with URP, uGUI and the Input System. The development version is 6000.7.0f1. From a checkout, choose **Install package from disk** in Package Manager. Select [UnityNPC/package.json](../UnityNPC/package.json) first, then [UnityPlayer/package.json](package.json).
+
+For Git testing, choose **Install package from Git URL** twice. Install [People of Nytherra](../UnityNPC/README.md) first.
+
+```text
+https://github.com/Royaleggg/Dreamspace.git?path=/game/UnityNPC#codex/nytherra-player
+```
+
+Then add the guardian from the same branch.
 
 ```text
 https://github.com/Royaleggg/Dreamspace.git?path=/game/UnityPlayer#codex/nytherra-player
@@ -12,7 +24,13 @@ Open an empty test scene with a directional light. Choose **Dreamspace > Test Ch
 
 1. Set a name, ancestry, class, build and height in **Origin**. Dragonkin can choose fire, frost or lightning.
 2. Adjust **Face**, **Details** and **Outfit**. Try the four face shapes, scars, paint, different colors and shoulder styles. Rotate with the arrows or drag the right mouse button. Randomize keeps your name, ancestry, class and body type.
-3. Choose **Enter Nytherra**. Talk to Seravin, ask about the Creator, then cycle to Tessaly. Look for the new rumor. Stop Play Mode to return to the editor.
+3. Choose **Enter Nytherra**. Press **E** to talk to Seravin and choose **I see our village. What do you see?** Leave with **Esc**. Press **R** and select Tessaly on page 1, then talk to her to see the rumor.
+4. Leave the conversation. Press **B** to meet Borim Firebeard, then **E** to ask for a forging lesson. Shape the iron shell, seat the echo crystal and secure it with silver wire. The lesson lets you retry mistakes. Finishing grants 15 trust once and unlocks a follow-up with Lyra. Find her on page 2, key **7**. If you already know the pattern, ask Borim to repeat it.
+5. While Borim is present in desktop rehearsal, choose **High**, **Balanced** or **Low** to compare the same resident and conversation. **Auto** switches when the camera moves. This preference lasts for the rehearsal and affects only Borim.
+
+Stop Play Mode to end rehearsal. The next session remembers your appearance and story progress. To test alternate outcomes independently, use **Dreamspace > People of Nytherra** and select **New simulation**.
+
+## Desktop controls
 
 | Input | Action |
 | --- | --- |
@@ -21,15 +39,21 @@ Open an empty test scene with a directional light. Choose **Dreamspace > Test Ch
 | Hold right mouse, scroll wheel | Rotate, zoom |
 | E | Talk to a nearby resident in view |
 | Click or use the number keys | Choose a reply |
-| Esc | Leave a conversation |
+| Esc | Leave a conversation or close the directory |
 | C while grounded | Return to the mirror |
-| Tab | Cycle through all 17 residents during rehearsal |
+| B or **Blacksmith** | Bring in Borim during desktop rehearsal |
+| R or **Residents** | Open or close the four-page rehearsal directory |
+| Left / right in the directory | Change pages, or click a page number |
+| 1–8 in the directory | Select a resident by card number, then press E to talk |
+| Tab or **Next resident** | Cycle through all 31 residents during rehearsal |
+
+The directory shows names and professions, with up to eight residents per page. Switching guests preserves story progress. Finish or leave the current conversation before switching.
 
 Gamepad sticks move and look. Press the left stick to run, the south button to jump, east to crouch or leave, and west to interact. Use a mouse or keyboard for text and replies on desktop.
 
-## Integrate with a map
+## Component setup and saves
 
-Add **Dreamspace > Playable Guardian** to one upright, unit-scale empty GameObject with its origin at foot level over a collidable floor. The component requires a CharacterController. It creates its own camera, HUD, model and input module if needed. If the scene already has an EventSystem, use an Input System UI Input Module. Reserve the preview layer (30 by default) for the mirror. Configure a unique nonnegative save slot. Place residents using the [NPC handoff](../UnityNPC/README.md). The map owns colliders, lighting, spawns and environment.
+Add **Dreamspace > Playable Guardian** to one upright, unit-scale empty GameObject with its origin at foot level over a collidable floor. The component requires a CharacterController. It creates its own camera, HUD, model and input module if needed. If the scene already has an EventSystem, use an Input System UI Input Module. Reserve the preview layer (30 by default) for the mirror. Configure a unique nonnegative save slot. For resident components, see the [NPC guide](../UnityNPC/README.md).
 
 The creator saves a validated `Traveler` in PlayerPrefs under `Dreamspace.Traveler.1.<slot>`. Relationships and rumors use `nytherra-npc-<slot>.json` under `Application.persistentDataPath`, with a backup on replacement. Rehearsal uses slot 9872, separate from the default scene slot 0. The tests use transient data.
 
@@ -45,11 +69,20 @@ Use an existing XR project with a working headset, floor origin, tracking and co
 
 The seven ancestries and ten class choices affect appearance, scale and selected movement traits. Elves and Rogues move faster. Lizardfolk and Rangers jump higher. The heart crystal and shoulder defaults reflect the class. Class combat, progression, photo reconstruction, voice and multiplayer remain future systems.
 
-With Unity Pipeline installed, use a clear test scene, enter ordinary Play Mode and run these commands from the Unity project. Replace `<checkout>` with the repository path. Allow at least one frame between the two calls.
+With Unity Pipeline running, open a test scene without a Guardian. Enter ordinary Play Mode using the Play button. Run these commands from the Unity project. Replace `<checkout>` with the repository path. Allow at least one frame between the two calls.
 
 ```text
 unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer.cs" --entry VerifyPlayer.Begin
 unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer.cs" --entry VerifyPlayer.Run
 ```
 
-Restart ordinary Play Mode and repeat with `VerifyPlayer.BeginMirror` followed by `VerifyPlayer.TestMirror` to simulate the tracked interaction. Stop Play Mode when finished. Neither test writes a save.
+The desktop test covers all 70 ancestry and class combinations, all four creator tabs, movement, appearance restoration, all 31 conversations, directory pagination, Vesper’s selection and Borim’s shortcut and forging lesson.
+
+Restart ordinary Play Mode for the tracked interaction. Again, wait at least one frame between calls.
+
+```text
+unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer.cs" --entry VerifyPlayer.BeginMirror
+unity command script run --file "<checkout>/game/UnityPlayer/Tests~/VerifyPlayer.cs" --entry VerifyPlayer.TestMirror
+```
+
+The simulated pointer checks the name pad, slider dragging, conversation and return to the mirror. Stop Play Mode when finished. Neither test writes a save.

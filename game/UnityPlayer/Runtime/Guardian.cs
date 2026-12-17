@@ -77,6 +77,7 @@ namespace Dreamspace.Player
         public void Edit()
         {
             if(InCreator)return;
+            directoryOpen=false;
             if(speaker)speaker.Leave();
             string saved=IsSandbox?temporaryProfile:PlayerPrefs.GetString(ProfileKey,"");
             try {Profile=JsonUtility.FromJson<Traveler>(saved)??new Traveler();}
@@ -128,11 +129,17 @@ namespace Dreamspace.Player
             if(guest){guest.gameObject.SetActive(false);Destroy(guest.gameObject);}
             guestIndex=(index+NpcRoster.All.Count)%NpcRoster.All.Count;
             var partner=new GameObject("Encounter • "+NpcRoster.All[guestIndex].Name);
-            partner.transform.position=transform.position + Quaternion.Euler(0,yaw,0)*Vector3.forward*2.15f;
-            partner.transform.rotation=Quaternion.Euler(0,yaw+180,0);
+            // The desktop camera sits over the right shoulder. Keep the guest beside the
+            // guardian's silhouette, with a clear view of both faces during an approach.
+            var offset=trackedHead?Vector3.forward*2.15f:new Vector3(1.32f,0,1.70f);
+            var anchor=transform.position;
+            if(!trackedHead)anchor.y=groundY;
+            partner.transform.position=anchor+Quaternion.Euler(0,yaw,0)*offset;
+            partner.transform.rotation=Quaternion.Euler(0,yaw+(trackedHead?180:197),0);
             guest=partner.AddComponent<NpcActor>();
             guest.Configure(NpcRoster.All[guestIndex].Id);
             near=guest;
+            if(directoryOpen)ShowHud();
             senseAfter=0;
         }
 
@@ -146,7 +153,7 @@ namespace Dreamspace.Player
 
         public bool Converse()
         {
-            if(!near||InCreator||speaker)return false;
+            if(!near||InCreator||speaker||directoryOpen)return false;
             var talk=near.Talk(Visitor,Profile.name,Memory);
             if(talk==null)return false;
             speaker=near;
@@ -161,8 +168,10 @@ namespace Dreamspace.Player
         {
             if(speaker)speaker.Closed-=CloseTalk;
             speaker=null;
-            if(Model)Model.GetComponent<SkinnedMeshRenderer>().forceRenderingOff=false;
-            if(isActiveAndEnabled)ShowHud();
+            if(Model && Model.TryGetComponent<SkinnedMeshRenderer>(out var mesh))mesh.forceRenderingOff=false;
+            // The canvas is a separate root and may have been unloaded before
+            // NpcActor.OnDisable closes a conversation during scene teardown.
+            if(ui && isActiveAndEnabled)ShowHud();
             SaveStory();
         }
         void SaveStory()
@@ -230,6 +239,7 @@ namespace Dreamspace.Player
                 if(pad!=null&&pad.buttonEast.wasPressedThisFrame)speaker.Leave();
                 return;
             }
+            if(rehearsal&&!trackedHead&&ReadDirectory(keys))return;
             if(keys!=null&&keys.cKey.wasPressedThisFrame&&!airborne){Edit();return;}
             if(rehearsal&&keys!=null&&keys.tabKey.wasPressedThisFrame)PreviewNpc(guestIndex+1);
             float scroll=mouse?.scroll.ReadValue().y??0;
@@ -255,7 +265,7 @@ namespace Dreamspace.Player
 
         public void Step(Vector2 stick,bool sprint,bool crouch,bool jump,float dt)
         {
-            if(!body.enabled||InCreator||speaker||dt<=0)return;
+            if(!body.enabled||InCreator||speaker||directoryOpen||dt<=0)return;
             var start=transform.position;
             if(!crouch&&duck>0)
             {
@@ -281,7 +291,46 @@ namespace Dreamspace.Player
             Model.Animate(Vector3.ProjectOnPlane(transform.position-start,Vector3.up).magnitude/dt,airborne,duck);
         }
 
-        void LateUpdate()=>Aim();
+        Skybox backdrop;
+        Material studioSky;
+
+        Vector4 Footprint(Vector3 feet)
+        {
+            var p=View.WorldToViewportPoint(feet);
+            return new Vector4(p.x*View.aspect,p.y,.52f/(Mathf.Max(.01f,p.z)*Mathf.Tan(View.fieldOfView*Mathf.Deg2Rad*.5f)),p.z>0?1:0);
+        }
+
+        void LateUpdate()
+        {
+            Aim();
+            if(!InCreator&&(!rehearsal||trackedHead))
+            {
+                if(backdrop)backdrop.enabled=false;
+                return;
+            }
+            if(!studioSky)
+            {
+                var shader=Resources.Load<Shader>("DreamspaceMirrorSky");
+                if(!shader||!shader.isSupported)return;
+                backdrop=View.gameObject.AddComponent<Skybox>();
+                studioSky=new Material(shader);
+                backdrop.material=studioSky;
+            }
+            View.clearFlags=CameraClearFlags.Skybox;
+            backdrop.enabled=true;
+            var orbit=new Vector4(View.aspect*.5f,.61f,.31f,0);
+            bool close=InCreator&&faceOnly;
+            if(InCreator)orbit=new Vector4(View.aspect*.5f,close?.58f:.595f,close?.316f:.327f,1);
+            else if(speaker)
+            {
+                var focus=View.WorldToViewportPoint(speaker.Focus);
+                orbit=new Vector4(focus.x*View.aspect,focus.y,.307f,.84f);
+            }
+            studioSky.SetVector("_Orbit",orbit);
+            studioSky.SetFloat("_Ground",close||speaker?-.25f:InCreator?.1f:.32f);
+            studioSky.SetVector("_Feet",speaker||close?Vector4.zero:Footprint(new Vector3(transform.position.x,groundY,transform.position.z)));
+            studioSky.SetVector("_Partner",guest&&!InCreator&&!speaker?Footprint(guest.transform.position):Vector4.zero);
+        }
 
         void Aim()
         {
@@ -289,23 +338,27 @@ namespace Dreamspace.Player
             if(InCreator)
             {
                 var scale=Profile.Height/1.78f;
-                var target=transform.position+Vector3.up*(faceOnly?1.49f:.945f)*scale;
-                View.transform.position=target+Vector3.forward*(faceOnly?1.06f:2.52f)*scale;
+                var target=transform.position+Vector3.up*(faceOnly?1.553f:.922f)*scale;
+                View.fieldOfView=faceOnly ? 28 : 31;
+                View.transform.position=target+(Vector3.forward*(faceOnly?1.49f:3.94f)+Vector3.up*(faceOnly?.064f:.25f))*scale;
                 View.transform.LookAt(target);
                 return;
             }
             if(speaker)
             {
+                View.fieldOfView=38;
                 // Put the actor in the left third even when the visitor towers over them.
                 var source=speaker.Focus-Vector3.up*.16f;
-                const float focusDistance=1.48f;
-                float side=focusDistance*Mathf.Tan(View.fieldOfView*Mathf.Deg2Rad*.5f)*760*ui.scaleFactor/Mathf.Max(1,Screen.height);
+                float focusDistance=speaker.Id=="bor"?2.26f:1.82f;
+                float side=focusDistance*Mathf.Tan(View.fieldOfView*Mathf.Deg2Rad*.5f)*(speaker.Id=="bor"?888:806)*ui.scaleFactor/Mathf.Max(1,Screen.height);
                 float angle=Mathf.Atan2(side,focusDistance)*Mathf.Rad2Deg+11;
                 var cameraTurn=Quaternion.LookRotation(-speaker.transform.forward)*Quaternion.Euler(3,angle,0);
                 View.transform.SetPositionAndRotation(source+cameraTurn*new Vector3(side,0,-focusDistance),cameraTurn);
                 return;
             }
+            View.fieldOfView=52;
             var origin=eyes.position-Vector3.up*.10f;
+            if(rehearsal)origin=transform.position+Vector3.up*(body.height*.54f);
             var rot=Quaternion.Euler(pitch,yaw,0);
             var arm=rot*Vector3.back;
             float distance=zoom;
@@ -316,6 +369,7 @@ namespace Dreamspace.Player
 
         void OnDestroy()
         {
+            if(studioSky)Destroy(studioSky);
             RestoreMirror();
             if(speaker){speaker.Closed-=CloseTalk;speaker.Leave();}
             if(guest)Destroy(guest.gameObject);
