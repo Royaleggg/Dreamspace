@@ -42,7 +42,8 @@ namespace Dreamspace.Npcs
         }
 
         public Vector3 Focus => transform.TransformPoint(Vector3.up * (Id switch {
-            "bor" => 1.17f, "iss" => 1.45f, _ => 1.5f
+            "bor" => 1.315f, "iss" => 1.50f, "mara" or "pip" => 1.49f,
+            "king" or "kleen" => 1.66f, _ => 1.594f
         }));
 
         public bool CanSpeak(Transform eyes)

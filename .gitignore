@@ -1,3 +1,5 @@
 /game/node_modules/
 /game/.local-checks/
 /Dreamspace-Unity.zip
+/.codex-attachments/
+*.blend[0-9]

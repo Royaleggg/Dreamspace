@@ -62,10 +62,10 @@ namespace Dreamspace.Npcs.Editor
             float top = id switch
             {
                 "bor" => 1.42f, "iss" or "pip" or "mara" => 1.73f,
-                "sera" or "sorel" or "king" => 2.02f, _ => 1.87f
+                "sera" or "sorel" or "king" or "cook" or "alch" or "guide" or "chronus" => 2.08f, _ => 1.92f
             };
             float aspect = width / (float)height;
-            float halfHeight = Mathf.Max(top * .55f, .565f / aspect);
+            float halfHeight = Mathf.Max(top * .55f, (id=="bor"?.66f:.565f) / aspect);
             var target = new Vector3(0f,top*.5f,.025f);
             camera.orthographic = true;
             camera.orthographicSize = halfHeight;

@@ -47,7 +47,10 @@ public static class VerifyNpcs
 
     static string ValidateGraph()
     {
-        var expected = new HashSet<string>("sera mara pip tess bol dusk kleen bor van king vela cain less iss lyra ayl sorel".Split(' '));
+        var expected = new HashSet<string>((
+            "sera mara pip tess bol dusk kleen bor van king vela cain less iss lyra ayl sorel " +
+            "miner wood fish farm alch carp guide cook crier clerk press chronus silens vesper"
+        ).Split(' '));
         var flags = new HashSet<string>();
         var required = new HashSet<string>();
         int nodes = 0, choices = 0;
@@ -235,6 +238,89 @@ public static class VerifyNpcs
         Check(m.Trust("kleen") == 20 && m.Has("less_water") && m.Has("iss_peace"), "Castle");
     }
 
+    static void CheckChronicle()
+    {
+        foreach (bool signed in new[] { true, false })
+        {
+            var m = new NpcMemory();
+            Check(Option(Talk(m, "press"), "proof") == null, "Unverified story offered for publication");
+            Path(m, "press", "source", "");
+            Path(m, "miner", "slate", "mark", "");
+            Path(m, "alch", "wash", "stain", "moth", "");
+            Path(m, "clerk", "wages", "terms", "");
+            Path(m, "press", "proof", signed ? "named" : "shield", "");
+            Check(m.Has("press_named") == signed && m.Has("press_shield") != signed, "Chronicle edition");
+            var proof = Path(m, "press", "proof");
+            Check(Option(proof, "named") == null && Option(proof, "shield") == null, "Second edition allowed");
+            Check(Option(Talk(m, "crier"), signed ? "doors" : "streets") == null, "Wrong distribution channel");
+            Check(Option(Talk(m, "miner"), signed ? "paid" : "fund") == null, "Outcome before distribution");
+            string firstHeadline = m.LatestRumor("chronicle");
+            Check(firstHeadline != "" && m.LatestRumor("crier") != "", "Missing edition or delivery order");
+            Path(m, "crier", signed ? "streets" : "doors", "");
+            Path(m, "miner", signed ? "paid" : "fund", "");
+            Check(m.Has("orra_paid") == signed && m.Has("orra_fund") != signed, "Night shift outcome");
+            Check(m.Trust("miner") == (signed ? 3 : 20), "Orra’s trust");
+            Check(firstHeadline != m.LatestRumor("chronicle"), "Missing follow-up headline");
+            Check(Option(Talk(m, "miner"), signed ? "paid" : "fund") == null, "Duplicate follow-up");
+        }
+    }
+
+    static void CheckSupper()
+    {
+        var m = new NpcMemory();
+        Check(Option(Talk(m, "cook"), "supper") == null, "Supper without ingredients");
+        Path(m, "wood", "board", "knot", "grain", "");
+        Path(m, "carp", "cart", "road", "");
+        Path(m, "guide", "lane", "stop", "");
+        Path(m, "fish", "catch", "");
+        Path(m, "farm", "roots", "");
+        Path(m, "cook", "supper", "ribbon", "");
+        Path(m, "wood", "share", "");
+        Check(m.Has("fen_share") && m.Trust("wood") == 25, "Shared supper");
+        Check(Option(Talk(m, "wood"), "share") == null, "Repeated supper reward");
+    }
+
+    static void CheckHourglass()
+    {
+        foreach (bool sell in new[] { true, false })
+        {
+            var m = new NpcMemory();
+            Check(Option(Talk(m, "silens"), "listen") == null, "Missing grain");
+            Path(m, "chronus", "grain", "keeper", "");
+            Path(m, "silens", "listen", sell ? "trade" : "hush", "");
+            var echo = Path(m, "silens", "listen");
+            Check(Option(echo, "trade") == null && Option(echo, "hush") == null, "Second grain");
+            Check((Option(Talk(m, "vesper"), "auction") != null) == sell, "Auction permission");
+            if (sell)
+            {
+                Check(Option(Talk(m, "chronus"), "cost") == null, "Crowd gathered before sale");
+                Path(m, "vesper", "auction", "buyer", "");
+                Check(Option(Talk(m, "vesper"), "auction") == null, "Double sale");
+                Path(m, "chronus", "cost", "");
+                Check(m.Has("chronus_help"), "Help the stranded families");
+            }
+            else Path(m, "chronus", "kept", "");
+
+            Check(m.Has("chronus_cost") == sell && m.Has("chronus_kept") != sell, "Fate of the bell");
+            Check((m.LatestRumor("chronicle") != "") == sell, "Silence breached");
+        }
+    }
+
+    static void CheckSmith()
+    {
+        var m = new NpcMemory();
+        Check(Option(Talk(m, "lyra"), "chime") == null, "Bell sounded before forging");
+        var lesson = Path(m, "bor", "lesson", "cracked", "lesson", "shell", "mute");
+        Check(!m.Has("bor_bell") && m.LatestRumor("lyra") == "", "Wrong ingredient order rewarded");
+        Step(lesson, "shell");
+        Step(lesson, "set");
+        Step(lesson, "bell");
+        Check(m.Has("bor_bell") && m.Trust("bor") == 15 && m.LatestRumor("lyra") != "", "Ferryman’s Bell");
+        Path(m, "bor", "recall", "");
+        Path(m, "lyra", "chime", "");
+        Check(m.Trust("bor") == 15, "Repeating the recipe changed Borim’s trust");
+    }
+
     static void CheckCalendar()
     {
         for (int h = 0; h < 24; h++)
@@ -261,6 +347,10 @@ public static class VerifyNpcs
         CheckCourt();
         CheckVillage();
         CheckCastle();
+        CheckChronicle();
+        CheckSupper();
+        CheckHourglass();
+        CheckSmith();
         CheckCalendar();
         return "OK — " + result + ". Verified routes, memory, rumors, trust and calendar.";
     }

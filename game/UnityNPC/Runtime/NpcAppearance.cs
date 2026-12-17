@@ -14,9 +14,9 @@ namespace Dreamspace.Npcs
         enum Joint { Feet, Chest, Head, Eyes, Mouth, Left, Right }
         static readonly Vector3[] Pivot =
         {
-            Vector3.zero, new Vector3(0,.76f,0), new Vector3(0,1.38f,0),
-            new Vector3(0,1.505f,.16f), new Vector3(0,1.425f,.165f),
-            new Vector3(.198f,1.24f,0), new Vector3(-.198f,1.24f,0)
+            Vector3.zero, new Vector3(0,.84f,0), new Vector3(0,1.5f,0),
+            new Vector3(0,1.594f,.105f), new Vector3(0,1.539f,.105f),
+            new Vector3(.19f,1.36f,0), new Vector3(-.19f,1.36f,0)
         };
 
         sealed class Model
@@ -36,6 +36,15 @@ namespace Dreamspace.Npcs
         float phase, gesture;
         bool speaking;
         const int Size = 64;
+        static readonly int[] Pigment = new int[Size*Size];
+
+        public static Shader CharacterShader()
+        {
+            var shader=Resources.Load<Shader>("DreamspaceWeave");
+            if(shader && shader.isSupported)return shader;
+            var pipeline=GraphicsSettings.currentRenderPipeline;
+            return pipeline ? pipeline.defaultMaterial.shader : Shader.Find("Standard");
+        }
 
         static void MakePalette()
         {
@@ -44,10 +53,7 @@ namespace Dreamspace.Npcs
                 name = "Nytherra | Palette", filterMode = FilterMode.Point,
                 wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.DontSave
             };
-            var pipeline = GraphicsSettings.currentRenderPipeline;
-            var shader = Shader.Find(pipeline ? "Universal Render Pipeline/Lit" : "Standard");
-            if (!shader && pipeline && pipeline.defaultMaterial) shader = pipeline.defaultMaterial.shader;
-            if (!shader) shader = Shader.Find("Unlit/Texture");
+            var shader = CharacterShader();
             cloth = new Material(shader) { name = "Nytherra | Fabric", hideFlags = HideFlags.DontSave };
             cloth.mainTexture = atlas;
             if (cloth.HasProperty("_BaseMap")) cloth.SetTexture("_BaseMap",atlas);
@@ -65,6 +71,7 @@ namespace Dreamspace.Npcs
         {
             if (Colors.TryGetValue(rgb, out var uv)) return uv;
             int x = Colors.Count % Size, y = Colors.Count / Size;
+            Pigment[Colors.Count]=rgb;
             atlas.SetPixel(x,y,new Color32((byte)(rgb>>16),(byte)(rgb>>8),(byte)rgb,255));
             uv = new Vector2((x+.5f)/Size,(y+.5f)/Size);
             Colors.Add(rgb,uv);
@@ -92,13 +99,14 @@ namespace Dreamspace.Npcs
             if (rig) return;
             who = id ?? "";
             phase = (who.GetHashCode() % 541) * .105f;
+            if (who == "bor" && TrySmith()) return;
             rig = Child("Character rig",transform,Vector3.zero);
             float height = who switch {
-                "bor" => .78f, "pip" => .93f, "king" => 1.045f,
+                "bor" => .825f, "pip" => .93f, "king" => 1.045f,
                 "kleen" => 1.04f, "mara" => .935f, "iss" => .94f, _ => 1f
             };
             float breadth = who switch {
-                "bor" => 1.13f, "king" => 1.11f, "kleen" => 1.08f,
+                "bor" => 1.04f, "king" => 1.11f, "kleen" => 1.08f,
                 "less" => .94f, "iss" => .85f, _ => height
             };
             rig.localScale = new Vector3(breadth,height,breadth);
@@ -141,6 +149,7 @@ namespace Dreamspace.Npcs
             float t = Time.time + phase, breath = Mathf.Sin(t * 2.05f);
             float blend = 1f - Mathf.Exp(-9f * Time.deltaTime);
             gesture = Mathf.Lerp(gesture, speaking ? 1 : 0, blend);
+            if (imported != null) { PoseSmith(t,breath,blend); return; }
             bool spirit = who == "less" || who == "iss";
             rig.localPosition = Vector3.up * (spirit ? .07f + .045f * Mathf.Sin(t*1.5f) : 0f);
             bones[(int)Joint.Chest].localPosition = Pivot[1] + Vector3.up * (.005f*breath);
@@ -156,7 +165,9 @@ namespace Dreamspace.Npcs
             bones[2].localRotation = Quaternion.Slerp(bones[2].localRotation,gaze,blend);
             float blink = Mathf.Clamp(Mathf.Abs(Mathf.Repeat(t,4.7f)-.15f)*14f,.07f,1f);
             bones[3].localScale = new Vector3(1,who=="iss" ? .12f : blink,1);
-            bones[4].localScale = new Vector3(1,1 + gesture*1.25f*(1+Mathf.Sin(t*18f)),1);
+            float syllable=who is "silens" or "iss" or "vesper" ? 0 :
+                gesture*.68f*(1+Mathf.Sin(t*19f))*(.75f+.25f*Mathf.Sin(t*7));
+            bones[4].localScale = new Vector3(1,1+syllable,1);
             float wave = gesture * (12f + 10f*Mathf.Sin(t*3.4f));
             bones[5].localRotation = Quaternion.Euler(-breath-wave,0,2f+breath);
             bones[6].localRotation = Quaternion.Euler(breath-wave*.3f,0,-2f-breath);
@@ -174,6 +185,13 @@ namespace Dreamspace.Npcs
         public void ReleaseResources()
         {
             if (rig) Release(rig.gameObject);
+            if (imported != null)
+            {
+                Release(imported.material);
+                imported = null;
+                who = null;
+                return;
+            }
             if (who == null || !Models.TryGetValue(who,out var model)) return;
             string key = who;
             who = null;
@@ -230,14 +248,14 @@ namespace Dreamspace.Npcs
                 }
             }
 
-            void Bead(int color,float x,float y,float z,float w,float h,float d,float tilt=0, int n=8)
+            void Bead(int color,float x,float y,float z,float w,float h,float d,float tilt=0, int n=12)
             {
                 Rings(color,V(x,y,z),Quaternion.Euler(0,0,tilt),n,
                     V(.16f*w,-h,.16f*d),V(.81f*w,-.62f*h,.81f*d),V(w,0,d),
                     V(.81f*w,.62f*h,.81f*d),V(.16f*w,h,.16f*d));
             }
 
-            void Rod(int color,Vector3 a,Vector3 b,float r,float tip=-1f,int n=7)
+            void Rod(int color,Vector3 a,Vector3 b,float r,float tip=-1f,int n=10)
             {
                 if (tip<0) tip = r;
                 Rings(color,a,Quaternion.FromToRotation(Vector3.up,b-a),n,
@@ -246,7 +264,7 @@ namespace Dreamspace.Npcs
 
             void Band(int color,float y,float radius,float depth,float h,float slope=0)
             {
-                Rings(color,Vector3.zero,Quaternion.identity,12,
+                Rings(color,Vector3.zero,Quaternion.identity,24,
                     V(radius,y,depth),V(radius+slope,y+h,depth+slope*.7f));
             }
 
@@ -263,9 +281,26 @@ namespace Dreamspace.Npcs
                 var poses = new Matrix4x4[Pivot.Length];
                 for(int i=0;i<poses.Length;++i) poses[i] = Matrix4x4.Translate(-Pivot[i]);
                 var mesh = new Mesh { name = "Nytherra | " + id, hideFlags = HideFlags.DontSave };
+                if(vertices.Count>65534) mesh.indexFormat=IndexFormat.UInt32;
                 mesh.SetVertices(vertices);
                 mesh.SetTriangles(triangles,0);
                 mesh.SetUVs(0,uv);
+                // Bind coordinates hold the cloth pattern steady when bones turn.
+                var details=new List<Vector4>(vertices.Count);
+                for(int i=0;i<vertices.Count;++i)
+                {
+                    var p=vertices[i];
+                    var swatch=uv[i];
+                    int c=Pigment[(int)(swatch.y*Size)*Size+(int)(swatch.x*Size)];
+                    int material=weights[i].boneIndex0==(int)Joint.Eyes ? 6 :
+                        c==skin||c==shade ? 3 :
+                        c==hair||c==Tint(hair,.88f)||c==Tint(hair,1.16f) ? 4 :
+                        c==stone||c==Aqua||c==Violet ? 5 :
+                        c==Gold||c==Brass||c==Silver||c==Steel||c==trim ? 2 :
+                        c==Leather ? 1 : p.y>1.48f ? 4 : 0;
+                    details.Add(new Vector4(p.x,p.y,p.z,material));
+                }
+                mesh.SetUVs(1,details);
                 mesh.bindposes = poses;
                 mesh.boneWeights = weights.ToArray();
                 mesh.RecalculateNormals();

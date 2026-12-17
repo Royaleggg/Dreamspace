@@ -59,6 +59,10 @@ namespace Dreamspace.Npcs
             if (id == "iss")
                 return night || ash || souls ? "The young man smiles through the mist." : "He waves from the bottom step.";
 
+            if (id == "silens") return "For a moment you can hear the blood moving in your ears.";
+            if (id == "vesper") return "A voice comes from the folds of the hood.";
+            if (id == "chronus") return memory?.Has("chronus_grain")==true ? "I wondered which of us would get here first." : "The old man pours the tea before you knock.";
+            if (id == "bor" && memory?.Has("bor_bell")==true) return "Hear that? Your bell. I know it from three streets away.";
             if (ash && id == "kleen") return "Tonight even my shadow speaks in someone else’s voice.";
             if (ash && id == "mara") return "If you see ash in the water, don’t drink it. Come find me.";
             if (ash && id == "pip") return "A shot of Bottled Night? It pours black today, even without the berries.";
@@ -83,6 +87,21 @@ namespace Dreamspace.Npcs
                 if (id == "mara" && memory.Has("mara_open")) return "That shelf’s been emptied twice today already!";
                 if (id == "tess" && memory.Has("tess_love")) return "I found ink that won’t run in the rain. Now I just need the nerve.";
             }
+            string trade = id switch {
+                "miner" => trust>0?"I saved you the hook next to mine.":"A lamp ticks against a brass buckle.",
+                "alch" => trust>0?"I let the last drop dry. Look what it left behind.":"A blue stain creeps across the counter.",
+                "clerk" => trust>0?"I keep your papers under the blotter. Safer there.":"Three inkpots, carefully labeled. One holds a daisy.",
+                "press" => trust>0?"You get the first copy. Mind your cuffs.":"Someone’s crossed out the headline three times.",
+                "crier" => trust>0?"Take the dry one. It’s yours.":"Kit pins the handbills down with one elbow.",
+                "wood" => trust>0?"The good bench is free. Sit.":"Fen shakes sawdust out of his sleeves.",
+                "carp" => trust>0?"I still owe you a ride.":"A ribbon of pine curls off the plane.",
+                "guide" => trust>0?"There’s one turn I leave off the printed route. I’ll show you.":"Lio turns the map right side up.",
+                "fish" => trust>0?"Tide’s coming in. Roll up those trousers.":"A silver scale glints on Nell’s cheek.",
+                "farm" => trust>0?"Come inside. I’ve left the mud on mine too.":"Ivo brushes dirt off a blue ribbon.",
+                "cook" => trust>0?"I hoped you’d turn up before the bread went cold.":"Bea offers a wooden spoon, handle first.",
+                _ => ""
+            };
+            if(trade!="" && trust>=0)return trade;
             if (trust < 0) return id == "bol" ? "I’ve put the notebook away. Go ahead." : "I remember what happened. What do you want?";
             if (!IsOpen(opens, closes, local))
             {
@@ -101,19 +120,19 @@ namespace Dreamspace.Npcs
             {
                 switch (id)
                 {
-                    case "sera": return "I forgot what I was going to say. I knew your footsteps, though.";
-                    case "mara": return "Oh, thank goodness. I need someone I can trust.";
-                    case "pip": return "Here’s your glass. I washed it twice, just to be safe.";
-                    case "tess": return "You get to hear it before I put a price on it.";
-                    case "bol": return "I saved a whole page for you!";
-                    case "dusk": return "You can relax. I’ve already checked behind us.";
+                    case "sera": return "Laundry day. Not this cuff, though. You’re on it.";
+                    case "mara": return "You know where the bandages are. Have you eaten? Don’t lie.";
+                    case "pip": return "You’re back! I wrote something. The mop’s on fire, but read it first.";
+                    case "tess": return "Put those coins away. Did Seravin say my name today?";
+                    case "bol": return "Careful, wet ink! I just moved you up from pencil.";
+                    case "dusk": return "Good timing. How do you return a deposit and not get stabbed?";
                     case "kleen": return "If you hear two answers, help me choose.";
-                    case "bor": return "Come here. Tell me how you think this joint fits.";
+                    case "bor": return "Shut the door. Arm’s jammed again. Third rune. Gently.";
                     case "van": return "Can you feel the pulse of the wood? Try again.";
                     case "king": return "I’ve dismissed my guards. We can speak freely.";
                     case "vela": return "Shut the door. You need to hear this.";
                     case "cain": return "I have a proposal the court hasn’t seen yet.";
-                    case "lyra": return "I saved a verse for your return.";
+                    case "lyra": return "Don’t stop me, just take the low part. I’m tired of solos.";
                     case "ayl": return "I left signs along the trail. Did you see them?";
                     case "sorel": return "There’s one question I can only ask you.";
                 }
@@ -121,19 +140,19 @@ namespace Dreamspace.Npcs
             if (visits > 1) return night ? "Back at this hour? Is something wrong?" : "Good to see you again. Where were we?";
             switch (id)
             {
-                case "sera": return night ? "That dark arch looks bigger at night." : "Come closer. My eyes aren’t what they used to be.";
-                case "mara": return "Mind your step. The herbs are still drying.";
-                case "pip": return "If you hear a bang, that’s part of the recipe.";
-                case "tess": return "What have you brought to trade?";
-                case "bol": return "Your name and purpose here, please!";
-                case "dusk": return "You came alone? Good.";
+                case "sera": return night ? "That dark arch looks bigger at night." : "I had your name down here somewhere. I’ve run out of cuff.";
+                case "mara": return "If you’re bleeding, sit. If not, grab the other end of this cot.";
+                case "pip": return "Welcome! The floor’s wet, the stool’s broken, and that’s not a poem.";
+                case "tess": return "Rumors are two coins. Walking in on one is five.";
+                case "bol": return "Halt! How do you spell your name? Just in case you’re nice.";
+                case "dusk": return "You’re in my light. I’m rereading a contract. Again.";
                 case "kleen": return "Kleen. That’s what I’d like you to call me today.";
-                case "bor": return "Watch the sparks, traveler.";
+                case "bor": return "Hold this. Higher. Good. Now, who are you?";
                 case "van": return "Show me your hands. Do you favor the quill or the chisel?";
                 case "king": return "Come closer. It’s hard to hear my people from up here.";
                 case "vela": return "Choose your words carefully. They’ll go on the record.";
                 case "cain": return "What’s a minute of your time worth?";
-                case "lyra": return night ? "Listen to the moon pulling at the sea." : "Did the tide bring you here?";
+                case "lyra": return night ? "Listen to the moon pulling at the sea." : "Your bubbles ruined my high note. That one might’ve answered.";
                 case "ayl": return "The wind has turned. Stay close.";
                 case "sorel": return "May the Creator’s light guide your words.";
                 default: return night ? "Good evening." : local.Hour < 12 ? "Good morning." : "Good afternoon.";
