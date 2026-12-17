@@ -23,8 +23,8 @@ namespace Dreamspace.Npcs.Editor
         public Texture Render(string id, int width, int height, float yaw = 0f)
         {
             if (disposed) throw new ObjectDisposedException(nameof(NpcPreview));
-            if (string.IsNullOrEmpty(id)) throw new ArgumentException("NPC sem identificador.", nameof(id));
-            if (width < 1 || height < 1) throw new ArgumentException("A imagem precisa de dimensões positivas.");
+            if (string.IsNullOrEmpty(id)) throw new ArgumentException("An NPC ID is required.", nameof(id));
+            if (width < 1 || height < 1) throw new ArgumentException("Portrait width and height must be positive.");
             if (portrait && current == id && width == lastWidth && height == lastHeight && lastYaw == yaw)
                 return portrait;
 
@@ -49,7 +49,7 @@ namespace Dreamspace.Npcs.Editor
                 FreeActor();
                 current = null;
                 actor = ObjectFactory.CreateGameObject(camera.scene,
-                    HideFlags.HideAndDontSave, "Retrato de " + id);
+                    HideFlags.HideAndDontSave, "Portrait of " + id);
                 actor.AddComponent<NpcAppearance>().Build(id);
                 // A static inspector preview has no animation update before camera culling.
                 skin = actor.GetComponentInChildren<SkinnedMeshRenderer>();

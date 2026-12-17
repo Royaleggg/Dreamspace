@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Dreamspace.Npcs
 {
-    [AddComponentMenu("Dreamspace/Habitante de Nytherra")]
+    [AddComponentMenu("Dreamspace/Nytherra Resident")]
     [DisallowMultipleComponent]
     public sealed class NpcActor : MonoBehaviour
     {
@@ -24,7 +24,7 @@ namespace Dreamspace.Npcs
 
         public void Configure(string id)
         {
-            if (initialized) throw new InvalidOperationException("Configure antes de Start.");
+            if (initialized) throw new InvalidOperationException("Call Configure before Start.");
             npcId = NpcRoster.Find(id).Id;
         }
 

@@ -23,10 +23,10 @@ namespace Dreamspace.Npcs.Editor
         static Color Gold => new Color32(245,201,125,255);
         static Color Paper => new Color32(242,239,222,255);
 
-        [MenuItem("Dreamspace/Habitantes de Nytherra")]
+        [MenuItem("Dreamspace/People of Nytherra")]
         public static void ShowStudio()
         {
-            var w = GetWindow<NpcStudio>("Habitantes de Nytherra");
+            var w = GetWindow<NpcStudio>("People of Nytherra");
             w.minSize = new Vector2(860,570);
             w.Show();
         }
@@ -70,7 +70,7 @@ namespace Dreamspace.Npcs.Editor
             preview?.Dispose();
             preview = new NpcPreview();
             memory ??= new NpcMemory();
-            portraits = AssetDatabase.LoadAssetAtPath<Texture2D>("Packages/com.dreamspace.npcs/Editor/Art/Retratos.png");
+            portraits = AssetDatabase.LoadAssetAtPath<Texture2D>("Packages/com.dreamspace.npcs/Editor/Art/Portraits.png");
             var root = rootVisualElement;
             root.Clear();
             root.style.backgroundColor = Ink;
@@ -84,7 +84,7 @@ namespace Dreamspace.Npcs.Editor
             bar.Add(title);
             counter = Title("",13,Mint);
             bar.Add(counter);
-            bar.Add(Action("Nova simulação",()=>{memory = new NpcMemory(); Select("sera");}));
+            bar.Add(Action("New simulation",()=>{memory = new NpcMemory(); Select("sera");}));
             root.Add(bar);
             var body = new VisualElement();
             body.style.flexGrow = 1;
@@ -133,7 +133,7 @@ namespace Dreamspace.Npcs.Editor
             turn.style.marginLeft = turn.style.marginRight = 24;
             turn.RegisterValueChangedCallback(e=>{yaw = e.newValue; RenderFigure();});
             stage.Add(turn);
-            var spin = Title("Girar modelo",12,Mint);
+            var spin = Title("Rotate model",12,Mint);
             spin.style.unityTextAlign = TextAnchor.MiddleCenter;
             stage.Add(spin);
             body.Add(stage);
@@ -150,7 +150,7 @@ namespace Dreamspace.Npcs.Editor
         void Select(string id)
         {
             selection = id;
-            chat = new NpcDialogue(id,"viajante",memory,DateTime.Now);
+            chat = new NpcDialogue(id,"Traveler",memory,DateTime.Now);
             RenderFigure();
             Paint();
         }
@@ -161,12 +161,13 @@ namespace Dreamspace.Npcs.Editor
             ((ScrollView)panel).scrollOffset = Vector2.zero;
             var person = chat.Speaker;
             var time = DateTime.Now;
-            counter.text = $"Simulação local   /   {memory.flags.Count} decisões    ";
+            int decisions = memory.flags.Count;
+            counter.text = $"Local simulation   /   {decisions} {(decisions == 1 ? "decision" : "decisions")}    ";
             panel.Add(Title(person.Role.ToUpperInvariant(),13,Mint));
             panel.Add(Title(person.Name,29,Gold));
-            var shift = person.Opens == person.Closes ? "Dia inteiro" :
-                $"{person.Opens:00}h – {person.Closes:00}h   {(person.OpenAt(time) ? "Em serviço" : "Em descanso")}";
-            panel.Add(Title($"Confiança {memory.Trust(selection):+0;-0;0}    /    {shift}",13,Paper));
+            var shift = person.Opens == person.Closes ? "All day" :
+                $"{person.Opens:00}:00 – {person.Closes:00}:00   {(person.OpenAt(time) ? "On duty" : "Off duty")}";
+            panel.Add(Title($"Trust {memory.Trust(selection):+0;-0;0}    /    {shift}",13,Paper));
             var rumor = memory.LatestRumor(selection);
             if (rumor != "") panel.Add(Title("Rumor   /   " + rumor,14,Gold));
             if (chat.Current?.Id == "start") panel.Add(Title(chat.Greeting,15,Mint));
@@ -177,10 +178,10 @@ namespace Dreamspace.Npcs.Editor
                 foreach(var option in chat.Options)
                     panel.Add(Action(option.Text,()=>{if(chat.Choose(option))Paint();}));
             }
-            else panel.Add(Action("Conversar outra vez",()=>Select(selection)));
+            else panel.Add(Action("Talk again",()=>Select(selection)));
             var log = memory.History(selection);
             if(log.Count == 0) return;
-            panel.Add(Title("MEMÓRIAS   /   "+log.Count,12,Mint));
+            panel.Add(Title("MEMORIES   /   "+log.Count,12,Mint));
             for(int i=log.Count-1;i>=0;i--) panel.Add(Title(log[i],14,Paper));
         }
 

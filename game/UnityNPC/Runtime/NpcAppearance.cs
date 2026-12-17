@@ -41,14 +41,14 @@ namespace Dreamspace.Npcs
         {
             if (cloth) return;
             atlas = new Texture2D(Size, Size, TextureFormat.RGBA32, false) {
-                name = "Nytherra | Pigmentos", filterMode = FilterMode.Point,
+                name = "Nytherra | Palette", filterMode = FilterMode.Point,
                 wrapMode = TextureWrapMode.Clamp, hideFlags = HideFlags.DontSave
             };
             var pipeline = GraphicsSettings.currentRenderPipeline;
             var shader = Shader.Find(pipeline ? "Universal Render Pipeline/Lit" : "Standard");
             if (!shader && pipeline && pipeline.defaultMaterial) shader = pipeline.defaultMaterial.shader;
             if (!shader) shader = Shader.Find("Unlit/Texture");
-            cloth = new Material(shader) { name = "Nytherra | Tecido", hideFlags = HideFlags.DontSave };
+            cloth = new Material(shader) { name = "Nytherra | Fabric", hideFlags = HideFlags.DontSave };
             cloth.mainTexture = atlas;
             if (cloth.HasProperty("_BaseMap")) cloth.SetTexture("_BaseMap",atlas);
             if (cloth.HasProperty("_Smoothness")) cloth.SetFloat("_Smoothness", .14f);
@@ -92,7 +92,7 @@ namespace Dreamspace.Npcs
             if (rig) return;
             who = id ?? "";
             phase = (who.GetHashCode() % 541) * .105f;
-            rig = Child("Silhueta",transform,Vector3.zero);
+            rig = Child("Character rig",transform,Vector3.zero);
             float height = who switch {
                 "bor" => .78f, "pip" => .93f, "king" => 1.045f,
                 "kleen" => 1.04f, "mara" => .935f, "iss" => .94f, _ => 1f

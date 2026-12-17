@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace Dreamspace.Npcs
 {
-    // Uma instância por salvamento. Listas de registros são compatíveis com JsonUtility.
+    // Keep one instance per save slot. JsonUtility can serialize these lists of records.
     [Serializable]
     public sealed class NpcMemory
     {
@@ -79,7 +79,7 @@ namespace Dreamspace.Npcs
             return rumors == null || rumors.Count == 0 ? "" : rumors[rumors.Count - 1] ?? "";
         }
 
-        // Uma entrada por turno, inclusive se o NPC respondeu apenas com silêncio.
+        // One entry per turn, even if the NPC stays silent.
         public void Record(string id, string spoken, string reply)
         {
             if (string.IsNullOrWhiteSpace(spoken) && string.IsNullOrWhiteSpace(reply)) return;
@@ -96,7 +96,7 @@ namespace Dreamspace.Npcs
             return history.AsReadOnly();
         }
 
-        // Execute após desserializar. Preserva a ordem dos textos, incluindo repetições.
+        // Run after deserialization. This preserves the order of the dialogue, including repeated lines.
         public void Normalize()
         {
             var oldFlags = flags;

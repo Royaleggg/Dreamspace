@@ -74,7 +74,7 @@ namespace Dreamspace.Npcs
         public static NpcDefinition Find(string id)
         {
             foreach (var npc in All) if (npc.Id == id) return npc;
-            throw new ArgumentException("Habitante desconhecido: " + id, nameof(id));
+            throw new ArgumentException("Unknown resident: " + id, nameof(id));
         }
     }
 
@@ -97,7 +97,7 @@ namespace Dreamspace.Npcs
         {
             Speaker = NpcRoster.Find(id);
             Memory = memory ?? throw new ArgumentNullException(nameof(memory));
-            this.visitor = string.IsNullOrWhiteSpace(visitor) ? "viajante" : visitor.Trim();
+            this.visitor = string.IsNullOrWhiteSpace(visitor) ? "traveler" : visitor.Trim();
             Memory.Visit(id);
             Greeting = NpcSchedule.Greeting(id, Speaker.Opens, Speaker.Closes, local, memory);
             Enter(Speaker.Node("start"));
@@ -107,7 +107,7 @@ namespace Dreamspace.Npcs
         {
             options.Clear();
             Current = node;
-            Line = node?.Text.Replace("{nome}", visitor) ?? "";
+            Line = node?.Text.Replace("{name}", visitor) ?? "";
             if (node == null) return;
             foreach (var choice in node.Choices)
                 if (choice.Available(Speaker.Id, Memory)) options.Add(choice);

@@ -38,7 +38,7 @@ namespace Dreamspace.Npcs
                 }
                 catch (ArgumentException) { /* Damaged JSON. Try the previous revision. */ }
             }
-            throw new InvalidDataException("Não foi possível ler as memórias de Nytherra.");
+            throw new InvalidDataException("Could not load Nytherra’s NPC memories.");
         }
     }
 }
