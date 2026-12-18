@@ -1,0 +1,8 @@
+{
+  "name": "com.dreamspace.npcs",
+  "displayName": "Dreamspace • People of Nytherra",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Meet Nytherra’s residents, explore branching conversations and see how they remember your choices. Preview characters and dialogue in the Unity Editor without editing a scene.",
+  "dependencies": { "com.unity.modules.jsonserialize": "1.0.0" }
+}
