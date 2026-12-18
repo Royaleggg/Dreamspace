@@ -27,6 +27,7 @@ public static class VerifyNpcs
     static NpcChoice Step(NpcDialogue d, string next)
     {
         string transition = d.Speaker.Id + "/" + d.Current.Id + " -> " + next;
+        Check(d.Options.Count <= 6 && !d.Line.Contains("{"), "Layout " + transition);
         var choice = Option(d, next);
         Check(choice != null && d.Choose(choice), "Missing option " + transition);
         Check(next == "" ? d.Ended : !d.Ended && d.Current.Id == next, "Destination " + transition);
@@ -43,6 +44,28 @@ public static class VerifyNpcs
         var d = Talk(memory, id);
         foreach (var next in steps) Step(d, next);
         return d;
+    }
+
+    // Give every contextual option a concrete witness before testing its ordinary gates and replay behavior.
+    static NpcMemory Probe(string id, NpcChoice choice)
+    {
+        if (!choice.Contextual) return new NpcMemory();
+        foreach (string terms in new[] { "", "crown", "independent" })
+        for (int calls = 0; calls <= 3; calls++)
+        {
+            var m = new NpcMemory { watchTerms = terms, crownCalls = terms == "crown" ? calls : 0 };
+            if (calls > 0) m.Grant("watch_fish");
+            if (calls > 1) m.Grant("watch_floor");
+            if (calls > 2) m.Grant("watch_roll");
+            if (id == "dusk") m.Grant("bol_wait");
+            if (!choice.Requires.StartsWith("!")) m.Grant(choice.Requires);
+            m.AdjustTrust(id, choice.MinTrust);
+            if (!choice.Available(id, m)) continue;
+            m.AdjustTrust(id, -choice.MinTrust);
+            m.flags.Remove(choice.Requires);
+            return m;
+        }
+        throw new InvalidOperationException("NPCs / No valid context for " + id + " → " + choice.Next);
     }
 
     static string ValidateGraph()
@@ -84,14 +107,14 @@ public static class VerifyNpcs
                         Check(ids.Contains(c.Next), "Invalid destination " + context + " -> " + c.Next);
                         queue.Enqueue(c.Next);
                     }
-                    else if (c.Once == "" && c.Requires == "" && c.MinTrust == -100) exit = true;
+                    else if (c.Once == "" && c.Requires == "" && c.MinTrust == -100 && !c.Contextual) exit = true;
 
                     if (c.Once.Length > 0) Check(flags.Add(c.Once), "Duplicate flag " + c.Once);
                     Check((c.HeardBy == "") == (c.Rumor == ""), "Incomplete rumor " + context);
                     if (c.HeardBy != "") Check(NpcRoster.Find(c.HeardBy).Id == c.HeardBy, "Rumor recipient " + context);
                     Check(c.MinTrust >= -100 && c.MinTrust <= 100, "Trust " + context);
 
-                    var probe = new NpcMemory();
+                    var probe = Probe(npc.Id, c);
                     probe.AdjustTrust(npc.Id, c.MinTrust);
                     if (c.Requires.Length > 0)
                     {
@@ -156,6 +179,165 @@ public static class VerifyNpcs
         Path(memory, "pip", "jars");
         string before = JsonUtility.ToJson(memory);
         Check(first != null && !waiting.Choose(first) && before == JsonUtility.ToJson(memory), "Expired choice");
+
+        var fresh = Talk(memory, "pip");
+        var other = Talk(memory, "pip");
+        Check(!fresh.Choose(Option(other, "diary")), "Unrelated encounter supplied an identical choice");
+        var loop = Path(memory, "bor", "lesson");
+        var old = Step(loop, "cracked");
+        Step(loop, "lesson");
+        Check(!loop.Choose(old) && loop.Current.Id == "lesson", "Old button answered a new turn in a loop");
+    }
+
+    static NpcMemory Reload(NpcMemory m)
+    {
+        var saved = JsonUtility.FromJson<NpcMemory>(JsonUtility.ToJson(m));
+        saved.Normalize();
+        return saved;
+    }
+
+    static void Journal(NpcMemory m, string id, string resident, bool complete = false)
+    {
+        string before = JsonUtility.ToJson(m);
+        var entries = NpcJournal.Entries(m);
+        bool seen = false, closed = false;
+        var ids = new HashSet<string>();
+        foreach (var entry in entries)
+        {
+            Check(ids.Add(entry.Id) && entry.Id.Length > 0, "Duplicate or missing lead");
+            Check(!closed || entry.Complete, "Completed lead before active lead");
+            Check(entry.Title.Length > 0 && entry.Title.Length <= 30 && entry.Summary.Length > 0 && entry.Summary.Length <= 125,
+                "Journal length " + entry.Id);
+            Check(NpcRoster.Find(entry.ResidentId).Id == entry.ResidentId, "Unreachable lead " + entry.Id);
+            if (entry.Id == id)
+            {
+                Check(entry.ResidentId == resident && entry.Complete == complete, "Next step in " + id);
+                seen = true;
+            }
+            closed |= entry.Complete;
+        }
+        Check(seen && NpcJournal.Work(m).Length <= 140 && NpcJournal.Status(m).Split(' ').Length <= 3,
+            "Missing lead or oversized summary " + id);
+        Check(NpcJournal.Bronze(m) >= 0 && before == JsonUtility.ToJson(m), "The journal changed a save");
+    }
+
+    static void CheckWatch()
+    {
+        var m = new NpcMemory();
+        Check(NpcJournal.Entries(m).Count == 3 && NpcJournal.Bronze(m) == 0 && NpcJournal.Status(m) == "Off duty", "First journal");
+        Journal(m, "watch", "clerk");
+        Path(m, "clerk", "watch", "");
+        Check(Option(Talk(m, "fish"), "shore") == null && Option(Talk(m, "cook"), "bowl") == null, "Unsigned visitor");
+        Path(m, "clerk", "watch", "sign", "handoff", "");
+        Check(NpcJournal.Status(m) == "Crown watch" && Option(Talk(m, "clerk"), "key") == null &&
+            Option(Talk(m, "cook"), "meal") == null, "Board before work");
+        Journal(m, "watch", "fish");
+        var waiting = Path(m, "fish", "shore");
+        var offer = Option(waiting, "fish");
+        Check(offer != null && Option(waiting, "voice") == null, "Missing forge lesson");
+        Path(m, "guide", "watch", "camp", "");
+        Check(!waiting.Choose(offer) && NpcJournal.Bronze(m) == 0, "Expired pay terms");
+        Path(m, "clerk", "watch", "sign", "");
+        Path(m, "fish", "shore", "callers", "shore", "chest", "");
+        Check(NpcJournal.Bronze(m) == 4 && m.crownCalls == 1 && !waiting.Choose(offer) &&
+            Option(Talk(m, "fish"), "shore") == null && Option(Talk(m, "cook"), "kitchen") == null, "First wage and no replay");
+        Journal(m, "watch", "carp");
+        m = Reload(m);
+        Check(NpcJournal.Status(m) == "Crown watch" && NpcJournal.Bronze(m) == 4 &&
+            Option(Talk(m, "clerk"), "key") != null && Option(Talk(m, "cook"), "meal") != null, "Restored Crown benefits");
+        Path(m, "carp", "boards", "bunk", "");
+        Check(NpcJournal.Bronze(m) == 8 && Option(Talk(m, "clerk"), "key") == null &&
+            Option(Talk(m, "clerk"), "room") != null, "Bunk converted to ramp");
+        Journal(m, "watch", "cook");
+        var supper = Path(m, "cook", "kitchen");
+        Check(supper.Line.Contains("Barley"), "Saved callers missing from cook’s account");
+        Step(supper, "share");
+        Step(supper, "");
+        Check(NpcJournal.Bronze(m) == 12 && Option(Talk(m, "cook"), "meal") == null, "Ticket spent twice");
+        Journal(m, "watch", "clerk");
+        Path(m, "cook", "bowl", "");
+        Path(m, "clerk", "room", "");
+        Check(NpcJournal.Bronze(m) == 7 && Option(Talk(m, "cook"), "bowl") == null &&
+            Option(Talk(m, "clerk"), "room") == null, "Duplicate bed or supper");
+        Path(m, "clerk", "account", "");
+        Check(m.LatestRumor("guide").Length > 0 && m.LatestRumor("chronicle").Length > 0, "Final watch roll");
+        Path(m, "clerk", "watch", "leave_roll", "");
+        m = Reload(m);
+        Check(NpcJournal.Status(m) == "Watch complete" && NpcJournal.Bronze(m) == 7 &&
+            Option(Talk(m, "clerk"), "account") == null && Option(Path(m, "clerk", "watch"), "sign") == null &&
+            Option(Path(m, "guide", "watch"), "camp") == null, "Wage or trust farm after the tide");
+        Journal(m, "watch", "clerk", true);
+
+        m = new NpcMemory();
+        Path(m, "guide", "watch", "camp", "handoff", "");
+        Path(m, "fish", "shore", "callers", "wire", "shore", "");
+        Check(NpcJournal.Bronze(m) == 0 && m.Trust("fish") == 0, "Asking for help resolved the crossing");
+        Path(m, "bor", "lesson", "shell", "set", "bell", "");
+        Path(m, "fish", "shore", "voice", "");
+        Check(NpcJournal.Status(m) == "Independent" && NpcJournal.Bronze(m) == 7 &&
+            Option(Talk(m, "cook"), "meal") == null && Option(Talk(m, "guide"), "tent") != null, "Independent pay");
+        Path(m, "carp", "boards", "axles", "boards", "");
+        Path(m, "wood", "board", "grain", "");
+        Path(m, "carp", "cart", "");
+        Path(m, "carp", "boards", "wheels", "");
+        Check(NpcJournal.Bronze(m) == 9 && m.crownCalls == 0, "Axle cost");
+        Path(m, "cook", "kitchen", "kettle", "");
+        Path(m, "cook", "bowl", "");
+        Path(m, "guide", "tent", "");
+        Path(m, "clerk", "account", "");
+        m = Reload(m);
+        Check(Talk(m, "fish").Line.Contains("shoes") && Talk(m, "carp").Line.Contains("bell"), "Crew forgot the voice or the axle");
+        foreach (var record in NpcJournal.Entries(m))
+            if (record.Id == "watch") Check(record.Summary.Contains("voice") && record.Summary.Contains("lane") &&
+                record.Summary.Contains("bronze"), "Watch account lost the individual outcomes");
+        Check(NpcJournal.Bronze(m) == 9 && Option(Talk(m, "clerk"), "room") == null &&
+            Option(Talk(m, "guide"), "tent") == null, "Independent expenses");
+        Journal(m, "watch", "clerk", true);
+
+        m = new NpcMemory();
+        Path(m, "clerk", "watch", "sign", "");
+        Path(m, "fish", "shore", "fish", "");
+        Path(m, "clerk", "watch", "leave_roll", "");
+        m = Reload(m);
+        Check(NpcJournal.Status(m) == "Off duty" && NpcJournal.Bronze(m) == 4 &&
+            Option(Talk(m, "cook"), "meal") == null && Option(Talk(m, "clerk"), "key") == null &&
+            Option(Talk(m, "carp"), "boards") == null, "Resignation and preserved pay");
+        Path(m, "guide", "watch", "camp", "");
+        Journal(m, "watch", "carp");
+        Check(Option(Talk(m, "guide"), "tent") == null, "Tent before independent work");
+        Path(m, "carp", "boards", "floor", "");
+        Path(m, "clerk", "watch", "sign", "");
+        Check(Option(Talk(m, "clerk"), "key") == null && Option(Talk(m, "cook"), "meal") == null &&
+            Option(Path(m, "cook", "kitchen"), "share") == null, "Reclaimed forfeited board without working another call");
+        Path(m, "cook", "kitchen", "split", "");
+        Path(m, "clerk", "key", "");
+        Path(m, "cook", "meal", "");
+        Check(NpcJournal.Bronze(m) == 15 && m.crownCalls == 2, "Changing terms repriced past work");
+        Path(m, "clerk", "watch", "purse", "");
+
+        m = new NpcMemory();
+        Path(m, "clerk", "watch", "sign", "");
+        Path(m, "fish", "shore", "fish", "");
+        Path(m, "clerk", "key", "");
+        Check(Option(Path(m, "carp", "boards"), "bunk") == null, "Occupied bunk dismantled");
+        Path(m, "carp", "boards", "ramp", "");
+        Path(m, "cook", "meal", "");
+        Check(Option(Path(m, "cook", "kitchen"), "share") == null, "Spent meal ticket was donated");
+        Path(m, "cook", "kitchen", "roll", "");
+        Path(m, "clerk", "account", "");
+        Check(Talk(m, "fish").Line.Contains("quiet") && Talk(m, "cook").Line.Contains("bread"), "Crew forgot the catch or bread");
+        Journal(m, "watch", "clerk", true);
+
+        var old = JsonUtility.FromJson<NpcMemory>("{\"flags\":[\"bor_bell\"],\"contacts\":[]}");
+        old.Normalize();
+        Check(NpcJournal.Status(old) == "Off duty" && NpcJournal.Bronze(old) == 0, "Legacy save");
+        Journal(old, "bell", "bor", true);
+        old.watchTerms = "??";
+        old.crownCalls = int.MaxValue;
+        old.Grant("watch_split");
+        old.Grant("watch_bowl");
+        old = Reload(old);
+        Check(NpcJournal.Bronze(old) == 0 && old.watchTerms == "" && old.crownCalls == 0, "Invalid pay record");
     }
 
     static void CheckCourt()
@@ -168,6 +350,7 @@ public static class VerifyNpcs
         foreach (var c in reaction.Options)
             if (c.Once == "vela_loss") { Check(reaction.Choose(c), "Vela’s reply"); break; }
         Check(lost.Trust("vela") == -15 && lost.Trust("sorel") == 15, "Complicity");
+        Journal(lost, "wax", "vela", true);
 
         foreach (bool publish in new[] { true, false })
         {
@@ -176,10 +359,12 @@ public static class VerifyNpcs
             Path(m, "sorel", "fire", "receipt", "");
             Check(Option(Path(m, "sorel", "fire"), "burn") == null, "Burned a recovered receipt");
             Path(m, "cain", "ledger", "");
+            Journal(m, "wax", "king");
             Path(m, "king", "pact", publish ? "public" : "private", "");
             var closed = Path(m, "king", "pact");
             Check(Option(closed, "public") == null && Option(closed, "private") == null, "Repeated pact");
             Path(m, "vela", publish ? "archive" : "quiet", "");
+            Journal(m, "wax", "vela", true);
             Check(m.Has("king_record") == publish && m.Has("king_quiet") != publish, "King’s route");
             Check(m.Trust("king") == (publish ? -15 : 15), "King’s trust");
             Check((m.LatestRumor("chronicle") != "") == publish, "Confidentiality of the transcript");
@@ -192,27 +377,36 @@ public static class VerifyNpcs
         var m = new NpcMemory();
         Check(Option(Talk(m, "mara"), "open") == null, "Shelf opened too early");
         Path(m, "pip", "jars", "");
+        Journal(m, "shelf", "mara");
         Check(m.LatestRumor("mara") != "" && m.LatestRumor("bor") == "", "Pip’s message");
         Path(m, "mara", "horne", "");
         Path(m, "bor", "rack", "");
         Path(m, "mara", "open", "recipe", "tune", "");
         Path(m, "pip", "toast", "");
+        Journal(m, "shelf", "mara", true);
         Check(m.Trust("mara") == 40 && !m.Has("mara_pay") && m.Has("mara_volunteer"), "Recipe");
         Path(m, "sera", "core", "stones", "");
         Path(m, "tess", "wire", "notes", "");
+        Journal(m, "arch", "lyra");
         Path(m, "lyra", "note", "");
         Path(m, "sera", "song", "");
         Path(m, "tess", "love", "");
+        Journal(m, "arch", "tess", true);
         Path(m, "bol", "letter", "wait", "");
         Path(m, "dusk", "brother", "");
         Path(m, "bol", "reply", "");
+        Journal(m, "letter", "bol", true);
         Path(m, "van", "trial", "");
+        Journal(m, "hilt", "bor");
         Path(m, "bor", "hilt", "");
         Path(m, "van", "answer", "book", "");
         Path(m, "van", "order", "");
+        Journal(m, "hilt", "van", true);
         Path(m, "ayl", "storm", "");
+        Journal(m, "sails", "lyra");
         Path(m, "lyra", "wind", "");
         Path(m, "ayl", "safe", "");
+        Journal(m, "sails", "ayl", true);
 
         var saved = JsonUtility.FromJson<NpcMemory>(JsonUtility.ToJson(m));
         saved.Normalize();
@@ -229,10 +423,12 @@ public static class VerifyNpcs
         Path(m, "less", "ashes", "circle", "water", "");
         Path(m, "less", "circle", "blessed", "");
         Path(m, "kleen", "transfer", "");
+        Journal(m, "hall", "iss");
         Check(Option(Talk(m, "kleen"), "hat") == null, "Early revelation");
         Path(m, "iss", "thanks", "peace", "still", "");
         Path(m, "less", "name", "");
         Path(m, "kleen", "price", "");
+        Journal(m, "hall", "kleen", true);
         Path(m, "kleen", "hat", "witness", "");
         Path(m, "sorel", "noxara", "");
         Check(m.Trust("kleen") == 20 && m.Has("less_water") && m.Has("iss_peace"), "Castle");
@@ -247,6 +443,7 @@ public static class VerifyNpcs
             Path(m, "press", "source", "");
             Path(m, "miner", "slate", "mark", "");
             Path(m, "alch", "wash", "stain", "moth", "");
+            Journal(m, "lamps", "clerk");
             Path(m, "clerk", "wages", "terms", "");
             Path(m, "press", "proof", signed ? "named" : "shield", "");
             Check(m.Has("press_named") == signed && m.Has("press_shield") != signed, "Chronicle edition");
@@ -258,6 +455,7 @@ public static class VerifyNpcs
             Check(firstHeadline != "" && m.LatestRumor("crier") != "", "Missing edition or delivery order");
             Path(m, "crier", signed ? "streets" : "doors", "");
             Path(m, "miner", signed ? "paid" : "fund", "");
+            Journal(m, "lamps", "miner", true);
             Check(m.Has("orra_paid") == signed && m.Has("orra_fund") != signed, "Night shift outcome");
             Check(m.Trust("miner") == (signed ? 3 : 20), "Orra’s trust");
             Check(firstHeadline != m.LatestRumor("chronicle"), "Missing follow-up headline");
@@ -275,6 +473,7 @@ public static class VerifyNpcs
             Path(m, "tess", "wire", "hagno", "voice", "");
             Check(!m.Has("tess_hagno") && Option(Talk(m, "press"), "hagno") == null, "Uncopied fragment");
             Path(m, "tess", "hagno", "voice", "hagno", "voice", "copy", "");
+            Journal(m, "voices", "press");
             Check(m.Has("tess_hagno") && m.Trust("tess") == 17, "Copy both voices once");
             Check(Option(Path(m, "tess", "hagno", "voice"), "copy") == null, "Duplicate copy");
             Path(m, "lyra", "note", "");
@@ -295,6 +494,7 @@ public static class VerifyNpcs
             Check((saved.LatestRumor("chronicle") != headline) == publish &&
                 (saved.LatestRumor("tess") != rumor) == publish, "Hagno confidentiality");
             var again = Path(saved, "press", "hagno", "sources");
+            Journal(saved, "voices", "tess", true);
             Check(Option(again, "notice") == null && Option(again, "sealed") == null && saved.Trust("press") == 5,
                 "Reversing or rewarding the Hagno decision twice");
             var tess = Talk(saved, "tess");
@@ -313,10 +513,12 @@ public static class VerifyNpcs
         Path(m, "wood", "board", "knot", "grain", "");
         Path(m, "carp", "cart", "road", "");
         Path(m, "guide", "lane", "stop", "");
+        Journal(m, "cart", "fish");
         Path(m, "fish", "catch", "");
         Path(m, "farm", "roots", "");
         Path(m, "cook", "supper", "ribbon", "");
         Path(m, "wood", "share", "");
+        Journal(m, "cart", "wood", true);
         Check(m.Has("fen_share") && m.Trust("wood") == 25, "Shared supper");
         Check(Option(Talk(m, "wood"), "share") == null, "Repeated supper reward");
     }
@@ -328,6 +530,7 @@ public static class VerifyNpcs
             var m = new NpcMemory();
             Check(Option(Talk(m, "silens"), "listen") == null, "Missing grain");
             Path(m, "chronus", "grain", "keeper", "");
+            Journal(m, "hour", "silens");
             Path(m, "silens", "listen", sell ? "trade" : "hush", "");
             var echo = Path(m, "silens", "listen");
             Check(Option(echo, "trade") == null && Option(echo, "hush") == null, "Second grain");
@@ -337,10 +540,17 @@ public static class VerifyNpcs
                 Check(Option(Talk(m, "chronus"), "cost") == null, "Crowd gathered before sale");
                 Path(m, "vesper", "auction", "buyer", "");
                 Check(Option(Talk(m, "vesper"), "auction") == null, "Double sale");
+                var crowd = Path(m, "chronus", "cost");
+                var defer = crowd.Options[crowd.Options.Count - 1];
+                Check(defer.Once == "" && crowd.Choose(defer) && !m.Has("chronus_help"), "Forced help");
+                m = Reload(m);
+                Journal(m, "hour", "chronus");
                 Path(m, "chronus", "cost", "");
+                Check(Option(Talk(m, "chronus"), "cost") == null && m.Trust("chronus") == 6, "Repeated apology");
                 Check(m.Has("chronus_help"), "Help the stranded families");
             }
             else Path(m, "chronus", "kept", "");
+            Journal(m, "hour", "chronus", true);
 
             Check(m.Has("chronus_cost") == sell && m.Has("chronus_kept") != sell, "Fate of the bell");
             Check((m.LatestRumor("chronicle") != "") == sell, "Silence breached");
@@ -360,6 +570,63 @@ public static class VerifyNpcs
         Path(m, "bor", "recall", "");
         Path(m, "lyra", "chime", "");
         Check(m.Trust("bor") == 15, "Repeating the recipe changed Borim’s trust");
+    }
+
+    static void CheckRecovery()
+    {
+        var m = new NpcMemory();
+        Path(m, "bol", "letter", "push", "");
+        Check(Option(Talk(m, "dusk"), "brother") == null, "A forced confidence");
+        Journal(m, "letter", "bol");
+        Path(m, "bol", "amends", "");
+        Journal(m, "letter", "dusk");
+        Check(Option(Talk(m, "bol"), "amends") == null && Option(Path(m, "bol", "letter"), "wait") == null,
+            "An apology erased the original decision");
+        Path(m, "dusk", "brother", "");
+        Path(m, "bol", "reply", "");
+        Check(m.Has("bol_push") && !m.Has("bol_wait") && m.Has("bol_reply"), "Recovered letter");
+
+        Path(m, "pip", "diary", "shame", "");
+        string before = Talk(m, "pip").Greeting;
+        Path(m, "pip", "amends", "");
+        var pip = Talk(m, "pip");
+        Check(before != pip.Greeting && Option(pip, "amends") == null && m.Trust("pip") == -14,
+            "Pip forgot the apology or forgave everything");
+        Path(m, "pip", "jars", "");
+        Path(m, "mara", "horne", "");
+        Path(m, "bor", "rack", "");
+        Path(m, "mara", "open", "");
+        m = Reload(m);
+        Path(m, "mara", "open", "pay", "");
+        Check(m.Has("mara_pay") && m.Trust("mara") == 30 && Option(Talk(m, "mara"), "open") == null &&
+            Option(Path(m, "mara", "donors"), "recipe") == null, "Shelf retried or reward repeated");
+    }
+
+    static void CheckReturns()
+    {
+        var m = new NpcMemory();
+        // A previous visitor with all thirteen records closed. Check their second opening against the first.
+        foreach (var flag in (
+            "sera_call tess_wire lyra_note sera_song tess_love bor_bell pip_jars mara_order bor_rack mara_open pip_toast " +
+            "bol_wait dusk_brother bol_reply van_trial bor_hilt van_answer ayl_storm lyra_calm ayl_safe " +
+            "less_ashes iss_peace kleen_ashes kleen_price dusk_ally vela_seal sorel_receipt cain_seat cain_ledger king_record vela_archive " +
+            "tess_hagno press_hagno_hold orra_slate saff_wash edric_roll press_named kit_streets orra_paid " +
+            "fen_board tamsin_cart lio_lane nell_catch ivo_roots bea_supper fen_share " +
+            "chronus_grain silens_trade vesper_sale chronus_cost chronus_help " +
+            "watch_voice watch_wheels watch_kettle watch_account").Split(' ')) m.Grant(flag);
+        var records = NpcJournal.Entries(m);
+        Check(records.Count == 13, "Missing or duplicate records");
+        foreach (var entry in records) Check(entry.Complete, "Unfinished " + entry.Title);
+        foreach (var resident in NpcRoster.All)
+        {
+            var intro = Talk(m, resident.Id);
+            var again = Talk(m, resident.Id);
+            Check(again.Line != intro.Line && again.Line.Length > 0 && !again.Line.Contains("{") &&
+                again.Line.Length <= 180 && again.Options.Count <= 6, "Return visit " + resident.Id);
+            string line = again.Line;
+            Step(again, "");
+            Check(m.History(resident.Id)[0].StartsWith(line), "Saved opening " + resident.Id);
+        }
     }
 
     static void CheckRemarks()
@@ -395,6 +662,33 @@ public static class VerifyNpcs
         var evening = Noon.AddHours(8);
         fresh.Observe("bor", new NpcMemory(), evening, 0);
         Check(fresh.Observe("bor", new NpcMemory(), evening, 2).Contains("Quiet"), "Smith after hours");
+
+        var lines = new HashSet<string>();
+        foreach (var resident in NpcRoster.All)
+        {
+            var witness = new NpcMemory();
+            switch (resident.Id)
+            {
+                case "mara": witness.Grant("pip_jars"); break;
+                case "tess": witness.Grant("sera_call"); break;
+                case "dusk": witness.Grant("bol_wait"); break;
+                case "kleen": witness.Grant("less_ashes"); break;
+                case "lyra": witness.Grant("bor_bell"); break;
+                case "cain": witness.Grant("sorel_receipt"); break;
+                case "king": witness.Grant("cain_ledger"); break;
+                case "vela": witness.Grant("king_record"); break;
+                case "vesper": witness.Grant("silens_trade"); break;
+            }
+            string snapshot = JsonUtility.ToJson(witness);
+            var passing = new NpcRemarks();
+            passing.Observe(resident.Id, witness, Noon, 0);
+            string quote = passing.Observe(resident.Id, witness, Noon, 2);
+            if (resident.Id == "less" || resident.Id == "iss" || resident.Id == "silens")
+                Check(quote == "", "Spoken line for " + resident.Id);
+            else
+                Check(quote.Length > 0 && quote.Length <= 76 && lines.Add(quote), "Missing or shared remark " + resident.Id);
+            Check(JsonUtility.ToJson(witness) == snapshot, "Observation changed " + resident.Id);
+        }
     }
 
     static void CheckCalendar()
@@ -420,6 +714,7 @@ public static class VerifyNpcs
     {
         string result = ValidateGraph();
         CheckReplay();
+        CheckWatch();
         CheckCourt();
         CheckVillage();
         CheckCastle();
@@ -428,8 +723,10 @@ public static class VerifyNpcs
         CheckSupper();
         CheckHourglass();
         CheckSmith();
+        CheckRecovery();
+        CheckReturns();
         CheckRemarks();
         CheckCalendar();
-        return "OK — " + result + ". Verified routes, memory, rumors, trust, passing remarks and calendar.";
+        return "OK — " + result + ". Verified watch pay, journal, routes, memory, rumors, trust, return visits, passing remarks and calendar.";
     }
 }

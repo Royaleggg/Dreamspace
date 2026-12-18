@@ -61,7 +61,12 @@ namespace Dreamspace.Npcs
 
             if (id == "silens") return "For a moment you can hear the blood moving in your ears.";
             if (id == "vesper") return "A voice comes from the folds of the hood.";
-            if (id == "chronus") return memory?.Has("chronus_grain")==true ? "I wondered which of us would get here first." : "The old man pours the tea before you knock.";
+            if (id == "chronus")
+            {
+                if (memory?.Has("chronus_kept")==true) return "He looks up, startled.";
+                if (memory?.Has("chronus_cost")==true) return "A stack of tickets curls in the steam from the kettle.";
+                return memory?.Has("chronus_grain")==true ? "I wondered which of us would get here first." : "The old man pours the tea before you knock.";
+            }
             if (id == "bor" && memory?.Has("bor_bell")==true) return "Hear that? Your bell. I know it from three streets away.";
             if (ash && id == "kleen") return "Tonight even my shadow speaks in someone else’s voice.";
             if (ash && id == "mara") return "If you see ash in the water, don’t drink it. Come find me.";
@@ -81,11 +86,20 @@ namespace Dreamspace.Npcs
                 if (id == "sera" && memory.Has("sera_alarm")) return "For a moment I thought you were the Royal Guard.";
                 if (id == "sera" && memory.Has("sera_song")) return "Those three notes… I can still read them on my cuff.";
                 if (id == "sera" && memory.Has("sera_secret")) return "You’ve kept my secret, and I never even gave you the name.";
+                if (id == "pip" && memory.Has("pip_sorry")) return "He shifts his diary to make room for your glass.";
                 if (id == "pip" && memory.Has("pip_peek")) return "I keep my journal under lock and key now.";
                 if (id == "pip" && memory.Has("pip_private")) return "I put my mug over the dedication. Just in case.";
                 if (id == "mara" && memory.Has("mara_volunteer")) return "Remember which note turns the medicine blue?";
+                if (id == "mara" && memory.Has("mara_pay")) return "Mara hands you a clean apron.";
                 if (id == "mara" && memory.Has("mara_open")) return "That shelf’s been emptied twice today already!";
                 if (id == "tess" && memory.Has("tess_love")) return "I found ink that won’t run in the rain. Now I just need the nerve.";
+                if (id == "bol" && memory.Has("bol_amends")) return "He lets you turn the page.";
+                if (id == "miner" && memory.Has("orra_paid")) return "Orra tests the edge of an old pick.";
+                if (id == "miner" && memory.Has("orra_fund")) return "Thirteen lamps hang cold on the wall.";
+                if (id == "clerk" && memory.Has("watch_account")) return "A second page now hangs from a bit of red thread.";
+                if (id == "fish" && memory.Has("watch_fish")) return "Nell wrings the last of the salt water from her sleeve.";
+                if (id == "fish" && memory.Has("watch_voice")) return "There’s a loop of silver wire on the table.";
+                if (id == "fish" && memory.Has("watch_chest")) return "Nell kneels by the chest.";
             }
             string trade = id switch {
                 "miner" => trust>0?"I saved you the hook next to mine.":"A lamp ticks against a brass buckle.",
@@ -102,7 +116,19 @@ namespace Dreamspace.Npcs
                 _ => ""
             };
             if(trade!="" && trust>=0)return trade;
-            if (trust < 0) return id == "bol" ? "I’ve put the notebook away. Go ahead." : "I remember what happened. What do you want?";
+            if (trust < 0)
+            {
+                switch (id)
+                {
+                    case "bol": return "Bolin keeps one hand on his notebook.";
+                    case "dusk": return "He leaves the door wide open.";
+                    case "vela": return "The clerk stays. Let’s hear it.";
+                    case "king": return "The guard stops you at the foot of the stairs.";
+                    case "cain": return "Cain counts the pages before he looks up.";
+                    case "sorel": return "He moves his chair between you and the hearth.";
+                    default: return "Go ahead. I’m listening.";
+                }
+            }
             if (!IsOpen(opens, closes, local))
             {
                 switch (id)
@@ -137,7 +163,27 @@ namespace Dreamspace.Npcs
                     case "sorel": return "There’s one question I can only ask you.";
                 }
             }
-            if (visits > 1) return night ? "Back at this hour? Is something wrong?" : "Good to see you again. Where were we?";
+            if (visits > 1)
+            {
+                switch (id)
+                {
+                    case "sera": return "He checks his cuff before waving you over.";
+                    case "mara": return "Mind the bandages. I’ve just boiled them.";
+                    case "pip": return "Same stool? I’ve found the missing leg.";
+                    case "tess": return "Come in. You can pretend to look at the spices.";
+                    case "bol": return "Oh, good. I did spell it right.";
+                    case "dusk": return "This time he’s saved you a chair.";
+                    case "kleen": return "He offers his right hand.";
+                    case "bor": return "You again. Good. Both sleeves up this time.";
+                    case "van": return "Vandrel lays his quill aside.";
+                    case "king": return "The king beckons you past the guard.";
+                    case "vela": return "She sharpens a fresh quill.";
+                    case "cain": return "He turns the hourglass over.";
+                    case "lyra": return "Lyra treads water in the shallows.";
+                    case "ayl": return "Watch your footing. The path’s worn thin.";
+                    case "sorel": return "A charred scrap flutters past his shoulder.";
+                }
+            }
             switch (id)
             {
                 case "sera": return night ? "That dark arch looks bigger at night." : "I had your name down here somewhere. I’ve run out of cuff.";

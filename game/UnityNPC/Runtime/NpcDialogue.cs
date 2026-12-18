@@ -7,9 +7,17 @@ namespace Dreamspace.Npcs
     {
         public readonly string Text, Next, Requires, Once, News, HeardBy, Rumor;
         public readonly int Trust, MinTrust;
+        readonly Func<NpcMemory, bool> when;
+        readonly Action<NpcMemory> apply;
+        public bool Contextual => when != null;
 
         public NpcChoice(string text, string next, string requires = "", string once = "",
             int trust = 0, string news = "", string heardBy = "", string rumor = "", int minTrust = -100)
+            : this(text, next, requires, once, trust, news, heardBy, rumor, minTrust, null, null) {}
+
+        internal NpcChoice(string text, string next, string requires, string once, int trust,
+            string news, string heardBy, string rumor, int minTrust,
+            Func<NpcMemory, bool> when, Action<NpcMemory> apply)
         {
             Text = text;
             Next = next;
@@ -20,13 +28,24 @@ namespace Dreamspace.Npcs
             HeardBy = heardBy;
             Rumor = rumor;
             MinTrust = minTrust;
+            this.when = when;
+            this.apply = apply;
         }
 
         public bool Available(string id, NpcMemory memory)
         {
             if (memory.Trust(id) < MinTrust || memory.Has(Once)) return false;
+            if (when != null && !when(memory)) return false;
             if (Requires.Length == 0) return true;
             return Requires[0] == '!' ? !memory.Has(Requires.Substring(1)) : memory.Has(Requires);
+        }
+
+        // A button from another conversation or an earlier pass around a loop cannot answer for this turn.
+        internal NpcChoice ForTurn() => (NpcChoice)MemberwiseClone();
+        internal void Resolve(NpcMemory memory)
+        {
+            apply?.Invoke(memory);
+            if (apply != null || (Contextual && Once.Length > 0)) memory.choiceRevision++;
         }
     }
 
@@ -34,13 +53,20 @@ namespace Dreamspace.Npcs
     {
         public readonly string Id, Text;
         public readonly IReadOnlyList<NpcChoice> Choices;
+        readonly Func<NpcMemory, string> variant;
 
         public NpcNode(string id, string text, params NpcChoice[] choices)
+            : this(id, text, null, choices) {}
+
+        internal NpcNode(string id, string text, Func<NpcMemory, string> variant, params NpcChoice[] choices)
         {
             Id = id;
             Text = text;
+            this.variant = variant;
             Choices = Array.AsReadOnly(choices);
         }
+
+        internal string Read(NpcMemory memory) => variant?.Invoke(memory) ?? Text;
     }
 
     public sealed class NpcDefinition
@@ -88,8 +114,9 @@ namespace Dreamspace.Npcs
         public string News { get; private set; } = "";
         public NpcNode Current { get; private set; }
         public bool Ended => Current == null;
-        public IReadOnlyList<NpcChoice> Options => options;
+        public IReadOnlyList<NpcChoice> Options { get; }
         readonly List<NpcChoice> options = new List<NpcChoice>();
+        uint revision;
         readonly string visitor;
         public event Action<NpcChoice> Answered;
 
@@ -97,6 +124,7 @@ namespace Dreamspace.Npcs
         {
             Speaker = NpcRoster.Find(id);
             Memory = memory ?? throw new ArgumentNullException(nameof(memory));
+            Options = options.AsReadOnly();
             this.visitor = string.IsNullOrWhiteSpace(visitor) ? "traveler" : visitor.Trim();
             Memory.Visit(id);
             Greeting = NpcSchedule.Greeting(id, Speaker.Opens, Speaker.Closes, local, memory);
@@ -107,10 +135,14 @@ namespace Dreamspace.Npcs
         {
             options.Clear();
             Current = node;
-            Line = node?.Text.Replace("{name}", visitor) ?? "";
+            revision = Memory.choiceRevision;
+            string line = node?.Read(Memory) ?? "";
+            if (node?.Id == "start" && Memory.Visits(Speaker.Id) > 1)
+                line = NpcReturns.Opening(Speaker.Id, Memory) ?? line;
+            Line = line.Replace("{name}", visitor);
             if (node == null) return;
             foreach (var choice in node.Choices)
-                if (choice.Available(Speaker.Id, Memory)) options.Add(choice);
+                if (choice.Available(Speaker.Id, Memory)) options.Add(choice.ForTurn());
         }
 
         // Use the displayed choice object rather than an index from a stale button.
@@ -118,7 +150,9 @@ namespace Dreamspace.Npcs
         {
             var id = Speaker.Id;
             if (Ended || !options.Contains(choice) || !choice.Available(id, Memory)) return false;
+            if (choice.Contextual && revision != Memory.choiceRevision) return false;
             var next = choice.Next.Length == 0 ? null : Speaker.Node(choice.Next);
+            choice.Resolve(Memory);
             Memory.Grant(choice.Once);
             Memory.AdjustTrust(id, choice.Trust);
             Memory.Tell(choice.HeardBy, choice.Rumor);

@@ -15,10 +15,14 @@ namespace Dreamspace.Npcs
         private static NpcNode N(string id, string text, params NpcChoice[] choices)
             => new NpcNode(id, text, choices);
 
+        private static NpcNode N(string id, string text, System.Func<NpcMemory, string> variant, params NpcChoice[] choices)
+            => new NpcNode(id, text, variant, choices);
+
         private static NpcChoice C(string text, string next = "", string requires = "",
             string once = "", int trust = 0, string news = "", string heardBy = "",
-            string rumor = "", int minTrust = -100)
-            => new NpcChoice(text, next, requires, once, trust, news, heardBy, rumor, minTrust);
+            string rumor = "", int minTrust = -100, System.Func<NpcMemory, bool> when = null,
+            System.Action<NpcMemory> apply = null)
+            => new NpcChoice(text, next, requires, once, trust, news, heardBy, rumor, minTrust, when, apply);
 
         private static NpcDefinition Seravin() => new NpcDefinition(
             "sera", "Seravin", "Guardian of the Portals", 0, 0, 0,
@@ -70,6 +74,8 @@ namespace Dreamspace.Npcs
                     "Free medicine now available outside Mara’s door.", "pip",
                     "Mara’s coming in for a toast. She asked for a clean mug. I’ve narrowed it down to two."),
                 C("Is the shelf paying for itself?", "donors", "mara_open"),
+                C("Do you still need a hand with the salve?", "open", "mara_open",
+                    when: m => !m.Has("mara_volunteer") && !m.Has("mara_pay")),
                 C("Give her room to work.")),
             N("ring", "I know the size of the hand. I know which knuckle catches. Next time I wrap that hand, I’ll slip it under the bandage.",
                 C("I’d like to see their face.")),
@@ -79,7 +85,7 @@ namespace Dreamspace.Npcs
                 C("I know where to start."), C("I can’t spare the time.")),
             N("horne", "Good. A boy broke a jar trying to reach my window last winter. Took six stitches. Borim makes a low rack with round corners. That’s the one I want.",
                 C("Low rack. Round corners. I’ll talk to Borim.")),
-            N("open", "See that boy? Took a jar and went straight home. Didn’t even look up to see if I was watching. Can you spare a shift when it’s time to make more?",
+            N("open", "That boy took the first jar and went straight home. Didn’t even look up to see if I was watching. Can you spare a shift when it’s time to make more?",
                 C("I’ll volunteer. Show me how.", "recipe", "!mara_pay", "mara_volunteer", 10),
                 C("I can work, but I need a wage.", "pay", "!mara_volunteer", "mara_pay"),
                 C("I only came to see the shelf go up.")),
@@ -158,7 +164,8 @@ namespace Dreamspace.Npcs
         private static NpcDefinition Bolin() => new NpcDefinition(
             "bol", "Bolin", "Village Guard", 4, 0, 0,
             N("start", "I keep two books. One for the captain, full of names to watch. One of my own, full of names I’d like to see again. Mind holding this one?",
-                C("There’s a sealed letter in here.", "letter"),
+                C("Can I ask about that sealed letter?", "letter"),
+                C("I had no right to push you about that letter.", "amends", "bol_push", "bol_amends", 15),
                 C("Dusk will carry your reply if he can.", "reply", "dusk_brother", "bol_reply", 10,
                     heardBy: "dusk", rumor: "Bolin’s on the bridge with his pen out. Still gets ink all over his left hand."),
                 C("Who made the second book today?", "good", minTrust: 10),
@@ -171,6 +178,8 @@ namespace Dreamspace.Npcs
                 C("I’ll ask if he carries letters.")),
             N("push", "I’ve opened four notices of death this month. Read each one to the family myself. I’ll decide when I open this one.",
                 C("Who delivered it?", "courier"), C("You’re right. I’m sorry.")),
+            N("amends", "Thank you. Stay here a moment? I’ve got as far as writing my brother’s name on the envelope. Would you ask Dusk if he’ll take it when I’m done?",
+                C("Sit with him until the ink dries.")),
             N("courier", "Dusk. Black hood, smile like he’s already spent your money. He wouldn’t take a penny for this one.",
                 C("I’ll see if I can find him.")),
             N("reply", "I wrote, “Your bed’s made up.” It’s a lie. I’ve got eleven years of notebooks on it. Reckon we can move them before Dusk gets here?",
@@ -182,8 +191,9 @@ namespace Dreamspace.Npcs
             "dusk", "Dusk", "Mercenary", 5, 0, 0,
             N("start", "Sit facing the door. If I have to leave in a hurry, I’d rather you saw who came looking for me.",
                 C("What did they offer you to find the Core?", "contract"),
-                C("Bolin needs a letter carried.", "brother", "bol_wait", "dusk_brother", 12,
-                    heardBy: "bol", rumor: "Dusk remembered what my brother used to whistle on the road home."),
+                C("Bolin needs a letter carried.", "brother", once: "dusk_brother", trust: 12,
+                    heardBy: "bol", rumor: "Dusk remembered what my brother used to whistle on the road home.",
+                    when: m => m.Has("bol_wait") || m.Has("bol_amends")),
                 C("What do I tell Vela if she asks for proof?", "ally", "dusk_ally"),
                 C("I’ll give you a head start.")),
             N("contract", "Half a kingdom’s debt. I found the Core. Then I read the last line of the contract. I get paid when the last person who saw me find it is dead.",

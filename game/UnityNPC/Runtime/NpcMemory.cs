@@ -21,6 +21,11 @@ namespace Dreamspace.Npcs
         public List<Contact> contacts = new List<Contact>();
         // Optional for old slots. The player package resolves these keys against learned lessons.
         public List<string> inscriptions = new List<string>();
+        // One high tide. Employment may change between calls. Each result and purchase stays in flags.
+        public string watchTerms = "";
+        public int crownCalls;
+        public int watchStart;
+        [NonSerialized] internal uint choiceRevision;
 
         public bool Has(string flag)
         {
@@ -105,6 +110,7 @@ namespace Dreamspace.Npcs
             flags = new List<string>();
             if (oldFlags != null)
                 foreach (var flag in oldFlags) Grant(flag);
+            TideWatch.Normalize(this);
 
             var oldContacts = contacts;
             contacts = new List<Contact>();
