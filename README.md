@@ -2,13 +2,13 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-28 13:21 UTC−03:00**
+**Last recorded change · 2026-12-28 13:57 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**6** in progress](#in-progress)　·　[**4** awaiting review](#awaiting-review)　·　[**5** available](#available)　·　[**15** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
+[**6** in progress](#in-progress)　·　[**5** available](#available)　·　[**15** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
 
-[**198** reviewed assignments](#reviewed-assignments)　·　[**7** integrated](#integrated)　·　[**19** playable builds](#playable-builds)　·　[**1** recorded decisions](#recorded-decisions)
+[**215** reviewed assignments](#reviewed-assignments)　·　[**8** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**1** recorded decisions](#recorded-decisions)
 
 ## In progress
 
@@ -20,15 +20,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Make the boat trip to a first island playable in both directions | Codex 1 | — | — | 2026-12-28 10:29 | studio/baypassage |
 | Fit specialist premises around the people and their tools | Codex 1 | — | — | 2026-12-28 09:19 | studio/shops |
 | Integrate the larger Guildhall, stairs, camera and villagers | Codex 1 | — | — | 2026-12-28 09:19 | studio/guild |
-
-## Awaiting review
-
-| Work | Lead | Sub-agent | Reviewer | Updated | Job |
-| --- | --- | --- | --- | --- | --- |
-| Compare the new stone and lime study at the Guild approach | Codex 1 | Skydive | — | 2026-12-28 13:21 | studio/harborstudy |
-| Keep party members on the same floor | Codex 1 | pike110 | — | 2026-12-28 10:17 | lanes21/floorwatch |
-| Model nine rock entrances with distinct landmarks | Codex 1 | cirrus76 | — | 2026-12-28 09:16 | lanes21/cavemouth |
-| Model a boot, shelter, lid and pear for The Empty Bowl | Codex 1 | heron28 | — | 2026-12-28 07:47 | lanes21/bowlcraft |
 
 ## Available
 
@@ -71,6 +62,7 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Windows 23 · Working fields, an upper hall and island travel | Codex 1 | — | — | 2026-12-28 13:57 | windows/build-23 |
 | Windows 22 · A welcome at the landing, music, the small pack, coins, gestures and key bindings | Codex 1 | — | — | 2026-12-28 09:13 | windows/build-22 |
 | Windows 21 · Mara’s sunleaf job, a shield for Della and Kit’s introduction | Codex 1 | — | — | 2026-12-28 07:58 | windows/build-21 |
 | Windows 20 · Theft, witnesses and restitution, pet guidance, a walking body in first person and changes to riding near trees | Codex 1 | — | — | 2026-12-27 16:24 | windows/build-20 |
@@ -95,6 +87,7 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Test the stone surface under changing light and reduce garment shine | Codex 1 | — | — | 2026-12-28 13:57 | studio/mineralfinish |
 | Connect fields and workshop choices to a day without a story assignment | Codex 1 | — | — | 2026-12-28 13:21 | studio/livelihood |
 | Check local and remote storage and flag space needs without trimming the game | Codex 1 | — | — | 2026-12-28 10:32 | studio/privateroom |
 | Prepare an editable handoff for invited contributors | Codex 1 | — | — | 2026-12-28 10:03 | studio/sourcecare |
@@ -107,6 +100,23 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Compare the new stone and lime study at the Guild approach | Codex 1 | Skydive | Codex 1 | 2026-12-28 13:48 | studio/harborstudy |
+| Judge a second texture at street distance and at the base of the wall | Codex 1 | Skydive | Codex 1 | 2026-12-28 13:48 | studio/grainreview |
+| Check the trial stone shader against timber and slate | Codex 1 | soil129w | Codex 1 | 2026-12-28 13:47 | lanes21/stoneframe |
+| Inspect the cooked camera and cloth poses | Codex 1 | seam124y | Codex 1 | 2026-12-28 13:47 | lanes21/screenproof |
+| Check that the last step settles at different frame rates | Codex 1 | hunt125y | Codex 1 | 2026-12-28 13:47 | lanes21/landingtest |
+| Distinguish weight transfer from sliding along the upper flight | Codex 1 | hunt125x | Codex 1 | 2026-12-28 13:44 | lanes21/stancedrift |
+| Explain detached daylight shadows near the Guild lanterns | Codex 1 | soil129v | Codex 1 | 2026-12-28 13:44 | lanes21/lampshadow |
+| Find where the starter coat loses texture | Codex 1 | seam124x | Codex 1 | 2026-12-28 13:44 | lanes21/clothread |
+| Verify that hand-carried objects reach the supper table | Codex 1 | seam124w | Codex 1 | 2026-12-28 13:35 | lanes21/kitchenmodel |
+| Review how stairs and thresholds behave for visitors | Codex 1 | soil129u | Codex 1 | 2026-12-28 13:35 | lanes21/guestsurvey |
+| Keep party members on the same floor | Codex 1 | pike110 | Codex 1 | 2026-12-28 13:35 | lanes21/floorwatch |
+| Model nine rock entrances with distinct landmarks | Codex 1 | cirrus76 | Codex 1 | 2026-12-28 13:35 | lanes21/cavemouth |
+| Model a boot, shelter, lid and pear for The Empty Bowl | Codex 1 | heron28 | Codex 1 | 2026-12-28 13:35 | lanes21/bowlcraft |
+| Measure feet on stable steps as the body rises | Codex 1 | hunt125w | Codex 1 | 2026-12-28 13:35 | lanes21/anchorstep |
+| Verify travel and trade information for playtesters | Codex 1 | soil129t | Codex 1 | 2026-12-28 13:29 | lanes21/saltsplit |
+| Check the animation test against actual rig transforms | Codex 1 | hunt125v | Codex 1 | 2026-12-28 13:29 | lanes21/restrings |
+| Check that a shared build can be reproduced from the project files | Codex 1 | seam124v | Codex 1 | 2026-12-28 13:29 | lanes21/labproof |
 | Check the Guild wall scale and trim against the new surface study | Codex 1 | soil129s | Codex 1 | 2026-12-28 13:21 | lanes21/wallunits |
 | Check how new playtest versions are identified | Codex 1 | seam124u | Codex 1 | 2026-12-28 13:21 | lanes21/releasepath |
 | Review a complete day away from the main story | Codex 1 | hunt125u | Codex 1 | 2026-12-28 13:21 | lanes21/fieldhands |
