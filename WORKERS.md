@@ -18,10 +18,12 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | Direct | studio/shops | Fit specialist premises around the people and their tools | In progress | — | 2026-12-28 09:19 |
 | Codex 1 | Direct | studio/guild | Integrate the larger Guildhall, stairs, camera and villagers | In progress | — | 2026-12-28 09:19 |
 | Codex 1 | Direct | studio/publication | Keep only the project overview and job records on GitHub | Integrated | — | 2026-12-28 09:51 |
+| Codex 1 | Direct | studio/bidroom | Let a smith negotiate a price with a buyer at the home counter | In progress | — | 2026-12-28 11:01 |
 | Codex 1 | Direct | studio/baypassage | Make the boat trip to a first island playable in both directions | In progress | — | 2026-12-28 10:29 |
 | Codex 1 | Direct | studio/private | Move editable files and playtests to separate private Drive folders | Integrated | — | 2026-12-28 10:03 |
 | Codex 1 | Direct | studio/sourcecare | Prepare an editable handoff for invited contributors | Integrated | — | 2026-12-28 10:03 |
 | Codex 1 | Direct | studio/board | Publish the job board and check future handoffs | Integrated | — | 2026-12-28 09:51 |
+| Codex 1 | Direct | studio/craftbrief | Record the full journey from gathering and repair to a returning customer | Recorded decisions | — | 2026-12-28 11:01 |
 | Codex 1 | Direct | studio/delivery22 | Verify all eight parts of the invitation-only Windows playtest | Integrated | — | 2026-12-28 09:51 |
 | Codex 1 | Direct | windows/build-04 | Windows 04 · First hand forging and the staffed Guildhall | Playable builds | — | 2026-12-26 14:34 |
 | Codex 1 | Direct | windows/build-06 | Windows 06 · Guild hunts, walking residents, slime leaps, armor blanks, improved fit and release labels | Playable builds | — | 2026-12-26 16:52 |
@@ -45,18 +47,21 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | berry29 | lanes21/bowlroute | Trace where the missing boot can be found and returned | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | birch05 | lanes21/cart | Fit a shield to Della’s cart and let it change a trip | Reviewed assignments | Codex 1 | 2026-12-28 06:59 |
 | Codex 1 | briar109 | lanes21/wardens | Separate merchant navigation and customer directions | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
+| Codex 1 | bridle115 | lanes21/reinseat | Find the cause of raised reins on horseback | Reviewed assignments | Codex 1 | 2026-12-28 10:44 |
+| Codex 1 | bridle115fix | lanes21/reinknot | Fit the reins to the moving bridle and measure slack | Awaiting review | — | 2026-12-28 10:54 |
 | Codex 1 | brook30 | lanes21/smithsite | Survey the smithy work area and routes to Borim | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | bunting61 | lanes21/townlook | Write a visual checklist for entering a shop | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | cairn102 | lanes21/canopy | Keep three forest clearings open and take out a stray lamp | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
 | Codex 1 | cedar73 | lanes21/meadowmobs | Find safe places for enemies outside the road | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | cedar82 | lanes21/pathyields | Separate class mastery from adventurer rank | Awaiting review | — | 2026-12-28 09:17 |
-| Codex 1 | chart113 | lanes21/reefterrain | Make the first island a walkable landfall | In progress | — | 2026-12-28 10:28 |
+| Codex 1 | chart113 | lanes21/reefterrain | Make the first island a walkable landfall | Awaiting review | — | 2026-12-28 10:33 |
+| Codex 1 | chart117 | lanes21/landingchart | Distinguish the island passage from the town ferry on both maps | Awaiting review | — | 2026-12-28 10:58 |
 | Codex 1 | chestnut34 | lanes21/keyscope | Audit keyboard, mouse and controller prompts | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | cirrus76 | lanes21/cavemouth | Model nine rock entrances with distinct landmarks | Awaiting review | — | 2026-12-28 09:16 |
 | Codex 1 | clover66 | lanes21/holddesk | Check the desk, board and staff positions on both levels | Reviewed assignments | Codex 1 | 2026-12-28 08:53 |
 | Codex 1 | coda85 | lanes21/coppertrail | Check old currency names in dialogue and prices | Awaiting review | — | 2026-12-28 09:20 |
 | Codex 1 | copper104 | lanes21/twotier | Test guild stairs, diners and safe movement above reception | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
-| Codex 1 | cutter112 | lanes21/baytrade | Build a playable coastal trading boat | In progress | — | 2026-12-28 10:25 |
+| Codex 1 | cutter112 | lanes21/baytrade | Build a playable coastal trading boat | Awaiting review | — | 2026-12-28 10:37 |
 | Codex 1 | dale25 | lanes21/mintproof | Test signed amounts, protected words and price display | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | darn108 | lanes21/adaptshop | Check indoor shops from both sides of actual counters | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | dew49 | lanes21/tillplan | Trace field ownership and the market sale | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
@@ -80,6 +85,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | frost84 | lanes21/oathpath | Find ways to earn a knighthood without a peerage | Awaiting review | — | 2026-12-28 09:20 |
 | Codex 1 | gavin57 | lanes21/greetproof | Test gestures, interruption and unsent text | Reviewed assignments | Codex 1 | 2026-12-28 08:57 |
 | Codex 1 | gild56 | lanes21/skyprice | Verify market quotes, storage and purse payments in game | Reviewed assignments | Codex 1 | 2026-12-28 08:53 |
+| Codex 1 | grip118 | lanes21/seattool | Make repair gestures reflect actual tool contact | In progress | — | 2026-12-28 10:55 |
 | Codex 1 | grove47 | lanes21/provopen | Open forest clearings without removing resources | Awaiting review | — | 2026-12-28 08:18 |
 | Codex 1 | harp45 | lanes21/controlsproof | Test a live rebind, conflict, cancel, restore and roll | Reviewed assignments | Codex 1 | 2026-12-28 08:53 |
 | Codex 1 | harvest100 | lanes21/fieldproof | Rehearse a deed, planting, watering, harvest, sale and reload | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
@@ -111,6 +117,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | oak75 | lanes21/ridetell | Keep horses clear of the stairs and threshold | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | olive79 | lanes21/g1walk | Measure usable Guild area and verify reversible routes | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
 | Codex 1 | orchid67 | lanes21/farmhud | Trace how to point at and work a bed in each view | Reviewed assignments | Codex 1 | 2026-12-28 08:57 |
+| Codex 1 | ore119 | lanes21/orepaths | Trace materials from deposit and hunt to workshop | In progress | — | 2026-12-28 10:59 |
 | Codex 1 | osier37 | lanes21/clockroll | Separate movement, guard, strike, crouch and roll bindings | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | osprey12 | lanes21/axlelens | Photograph the medicine chest and its shield in motion | Reviewed assignments | Codex 1 | 2026-12-28 07:12 |
 | Codex 1 | pike110 | lanes21/floorwatch | Keep party members on the same floor | Awaiting review | — | 2026-12-28 10:17 |
@@ -118,6 +125,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | plum108 | lanes21/stairproof | Walk from the registry to both tables and back in one continuous route | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | plum63 | lanes21/guildinner | Build the Guild floor, gallery, screens and light fixtures | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | pole27 | lanes21/porchcheck | Walk both shop entrances against their mesh geometry | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
+| Codex 1 | quay114 | lanes21/reefshelter | Give the island a merchant landing | Awaiting review | — | 2026-12-28 10:51 |
 | Codex 1 | quill91 | lanes21/boardcheck | Check job ownership, links and sharing boundaries | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
 | Codex 1 | rain51 | lanes21/tillmap | Locate a clear piece of land for the first bed | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | reed110 | lanes21/marketcheck | Test both indoor supply counters | Awaiting review | — | 2026-12-28 10:20 |
@@ -134,14 +142,16 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | sable19 | lanes21/saffhouse | Build Saff’s shop with space for the counter | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | sage98 | lanes21/mapguide | Give map collaborators a safe handoff and review path | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
 | Codex 1 | sail103 | lanes21/proofpub | Check board privacy and reject paths to private work | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
-| Codex 1 | sail113 | lanes21/baycourse | Map the round trip from pier to island | In progress | — | 2026-12-28 10:29 |
+| Codex 1 | sail113 | lanes21/baycourse | Map the round trip from pier to island | Awaiting review | — | 2026-12-28 10:38 |
 | Codex 1 | salt111 | lanes21/deepnames | Write the first clues to a hidden merfolk city | Awaiting review | — | 2026-12-28 10:28 |
 | Codex 1 | satchel92 | lanes21/farmlog | Describe the next field task without spoiling discoveries | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
+| Codex 1 | scout116 | lanes21/repairwalk | Follow a repair from the first prompt to payment | Awaiting review | — | 2026-12-28 10:53 |
 | Codex 1 | scribe22 | lanes21/storyvoice | Write the first draft of The Empty Bowl | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | scribe22b | lanes21/streetvoice | Revise the clues and consequences in The Empty Bowl | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | scribe22c | lanes21/prologue | Write the first welcome and two ways to help | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | scribe80 | lanes21/pastvoices | Draft the king’s offer and the choice to refuse | Awaiting review | — | 2026-12-28 09:17 |
 | Codex 1 | sedge44 | lanes21/startercraft | Check starter and resident poses again in a running build | Paused | — | 2026-12-28 09:19 |
+| Codex 1 | shell115 | lanes21/corkpost | Keep island choices through a save and return | Awaiting review | — | 2026-12-28 10:44 |
 | Codex 1 | sonnet58 | lanes21/lookscheck | Check for names a newcomer could not yet know | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | sparrow94 | lanes21/deskboard | Give adventurers a reason to gather around the map table | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
 | Codex 1 | spire62 | lanes21/guildshell | Model the two-story exterior, windows and towers | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
@@ -151,6 +161,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | stone38 | lanes21/smithartist | Enclose Borim’s working forge with accessible entrances | Awaiting review | — | 2026-12-28 08:03 |
 | Codex 1 | sweep60 | lanes21/cavewalk | Check the approach to the next dungeon floor | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | tide111 | lanes21/bluewater | Chart playable passages across the sea | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
+| Codex 1 | tip117 | lanes21/cleartool | Clarify the repair bench and explain tool choices | In progress | — | 2026-12-28 10:54 |
 | Codex 1 | torch81 | lanes21/realmclock | Check a shared midnight across time zones and saves | Awaiting review | — | 2026-12-28 09:14 |
 | Codex 1 | willow04 | lanes21/sprigs | Let Mara order a fresh sprig and change the next visit | Reviewed assignments | Codex 1 | 2026-12-28 06:59 |
 | Codex 1 | willow08 | lanes21/cartproof | Test escort routes with and without the shield | Reviewed assignments | Codex 1 | 2026-12-28 07:09 |

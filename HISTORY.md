@@ -213,3 +213,29 @@ Append changes at the end. All times use UTC−03:00. Earlier releases use the d
 | 2026-12-28 10:29 | studio/privateroom | In progress | Codex 1 | — | — | Check both storage budgets before each private release and flag extra space needs early |
 | 2026-12-28 10:29 | lanes21/baycourse | In progress | Codex 1 | sail113 | — | Map the round trip from pier to island |
 | 2026-12-28 10:32 | studio/privateroom | Integrated | Codex 1 | — | — | Check local and remote storage and flag space needs without trimming the game |
+| 2026-12-28 10:33 | lanes21/reefterrain | Awaiting review | Codex 1 | chart113 | — | Make the first island a walkable landfall |
+| 2026-12-28 10:36 | lanes21/corkwords | Available | Codex 1 | — | — | Write a conversation for the island merchant |
+| 2026-12-28 10:37 | lanes21/baytrade | Awaiting review | Codex 1 | cutter112 | — | Build a playable coastal trading boat |
+| 2026-12-28 10:37 | lanes21/freepath | Available | Codex 1 | — | — | Check how to start without a fixed class |
+| 2026-12-28 10:37 | lanes21/trueguild | Available | Codex 1 | — | — | Review the difficulty of Guild promotions |
+| 2026-12-28 10:38 | lanes21/baycourse | Awaiting review | Codex 1 | sail113 | — | Map the round trip from pier to island |
+| 2026-12-28 10:44 | lanes21/reinseat | Reviewed assignments | Codex 1 | bridle115 | Codex 1 | Find the cause of raised reins on horseback |
+| 2026-12-28 10:44 | lanes21/corkpost | Awaiting review | Codex 1 | shell115 | — | Keep island choices through a save and return |
+| 2026-12-28 10:51 | lanes21/reefshelter | Awaiting review | Codex 1 | quay114 | — | Give the island a merchant landing |
+| 2026-12-28 10:53 | lanes21/repairwalk | Awaiting review | Codex 1 | scout116 | — | Follow a repair from the first prompt to payment |
+| 2026-12-28 10:54 | lanes21/reinknot | Awaiting review | Codex 1 | bridle115fix | — | Fit the reins to the moving bridle and measure slack |
+| 2026-12-28 10:54 | lanes21/cleartool | In progress | Codex 1 | tip117 | — | Clarify the repair bench and explain tool choices |
+| 2026-12-28 10:55 | lanes21/seattool | In progress | Codex 1 | grip118 | — | Make repair gestures reflect actual tool contact |
+| 2026-12-28 10:58 | lanes21/landingchart | Awaiting review | Codex 1 | chart117 | — | Distinguish the island passage from the town ferry on both maps |
+| 2026-12-28 10:59 | lanes21/orepaths | In progress | Codex 1 | ore119 | — | Trace materials from deposit and hunt to workshop |
+| 2026-12-28 11:01 | studio/craftbrief | Recorded decisions | Codex 1 | — | — | Record the full journey from gathering and repair to a returning customer |
+| 2026-12-28 11:01 | studio/bidroom | In progress | Codex 1 | — | — | Let a smith negotiate a price with a buyer at the home counter |
+| 2026-12-28 11:01 | studio/onerye | Ideas for later | Codex 1 | — | — | Learn a trade through everyday practice without a fixed starting class |
+| 2026-12-28 11:01 | studio/crystalhunt | Ideas for later | Codex 1 | — | — | Give hunters choices about materials and summoning stones |
+| 2026-12-28 11:01 | studio/classpast | Ideas for later | Codex 1 | — | — | Offer advanced callings through a combination of past skills and deeds |
+| 2026-12-28 11:01 | studio/livingpact | Ideas for later | Codex 1 | — | — | Give tamers and summoners different relationships with their companions |
+| 2026-12-28 11:01 | studio/slimegrowth | Ideas for later | Codex 1 | — | — | Let slime companions learn roles and grow independently |
+| 2026-12-28 11:01 | studio/gravepath | Ideas for later | Codex 1 | — | — | Develop necromancy as a distinct path with consequences |
+| 2026-12-28 11:01 | studio/tradeeye | Ideas for later | Codex 1 | — | — | Let a trained buyer discover potential in an ordinary purchase |
+| 2026-12-28 11:01 | studio/helpermagi | Ideas for later | Codex 1 | — | — | Develop utility magic and support skills outside combat |
+| 2026-12-28 11:01 | studio/townworks | Ideas for later | Codex 1 | — | — | Let everyday work change a neighborhood over time |
