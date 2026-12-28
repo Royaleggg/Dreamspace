@@ -178,3 +178,38 @@ Append changes at the end. All times use UTC−03:00. Earlier releases use the d
 | 2026-12-28 10:00 | team/partycheck | Available | Codex 1 | — | — | Check a party across separate PCs with different microphones and graphics settings |
 | 2026-12-28 10:00 | team/harbourwalk | Available | Codex 1 | — | — | Walk the harbor at dawn and night and report blocked routes or floating props |
 | 2026-12-28 10:00 | team/newcomer | Available | Codex 1 | — | — | Try the first guild hunt without hints and flag confusing quest steps |
+| 2026-12-28 10:03 | studio/private | Integrated | Codex 1 | — | — | Move editable files and playtests to separate private Drive folders |
+| 2026-12-28 10:03 | studio/sourcecare | Integrated | Codex 1 | — | — | Prepare an editable handoff for invited contributors |
+| 2026-12-28 10:06 | lanes21/cropstory | Awaiting review | Codex 1 | spring106 | — | Guide a new grower from a field deed to next year’s seed |
+| 2026-12-28 10:15 | lanes21/freshmint | Available | Codex 1 | — | — | Bring copper and silver into work conversations |
+| 2026-12-28 10:15 | lanes21/fullhouse | Available | Codex 1 | — | — | Check the meaning of a land deed |
+| 2026-12-28 10:17 | lanes21/floorwatch | Awaiting review | Codex 1 | pike110 | — | Keep party members on the same floor |
+| 2026-12-28 10:18 | lanes21/streetwork | Awaiting review | Codex 1 | dock110 | — | Update shop signs and opening hours |
+| 2026-12-28 10:20 | lanes21/marketcheck | Awaiting review | Codex 1 | reed110 | — | Test both indoor supply counters |
+| 2026-12-28 10:25 | lanes21/baytrade | In progress | Codex 1 | cutter112 | — | Build a playable coastal trading boat |
+| 2026-12-28 10:27 | lanes21/baycourse | Available | Codex 1 | — | — | Map the round trip from pier to island |
+| 2026-12-28 10:27 | lanes21/reefshelter | Available | Codex 1 | — | — | Give the island a merchant landing |
+| 2026-12-28 10:28 | lanes21/reefterrain | In progress | Codex 1 | chart113 | — | Make the first island a walkable landfall |
+| 2026-12-28 10:28 | lanes21/adaptshop | Reviewed assignments | Codex 1 | darn108 | Codex 1 | Check indoor shops from both sides of actual counters |
+| 2026-12-28 10:28 | lanes21/bluewater | Reviewed assignments | Codex 1 | tide111 | Codex 1 | Chart playable passages across the sea |
+| 2026-12-28 10:28 | lanes21/farmguide | Reviewed assignments | Codex 1 | beech87 | Codex 1 | Check clerk locations, buying hours and the first buyer |
+| 2026-12-28 10:28 | lanes21/farmwaters | Reviewed assignments | Codex 1 | spruce77 | Codex 1 | Model a functional watering can and hand trowel |
+| 2026-12-28 10:28 | lanes21/fieldproof | Reviewed assignments | Codex 1 | harvest100 | Codex 1 | Rehearse a deed, planting, watering, harvest, sale and reload |
+| 2026-12-28 10:28 | lanes21/g1ride | Reviewed assignments | Codex 1 | linnet86 | Codex 1 | Check upper floor saves, party height and rejoining |
+| 2026-12-28 10:28 | lanes21/guildlay | Reviewed assignments | Codex 1 | anise78 | Codex 1 | Check the bake order and lot around the larger Guild |
+| 2026-12-28 10:28 | lanes21/keeperturn | Reviewed assignments | Codex 1 | fern107 | Codex 1 | Give visitors clear paths between busy guild counters |
+| 2026-12-28 10:28 | lanes21/oldferry | Reviewed assignments | Codex 1 | hull112 | Codex 1 | Find room for a playable coastal voyage |
+| 2026-12-28 10:28 | lanes21/deepnames | Awaiting review | Codex 1 | salt111 | — | Write the first clues to a hidden merfolk city |
+| 2026-12-28 10:28 | lanes21/rootscale | Reviewed assignments | Codex 1 | fennel111 | Codex 1 | Put a freshly pulled root in the hand |
+| 2026-12-28 10:28 | lanes21/stairproof | Reviewed assignments | Codex 1 | plum108 | Codex 1 | Walk from the registry to both tables and back in one continuous route |
+| 2026-12-28 10:28 | lanes21/tilled | Reviewed assignments | Codex 1 | rootlet53 | Codex 1 | Model a field from dry soil through full growth |
+| 2026-12-28 10:28 | lanes21/wardens | Reviewed assignments | Codex 1 | briar109 | Codex 1 | Separate merchant navigation and customer directions |
+| 2026-12-28 10:28 | lanes21/warmroom | Reviewed assignments | Codex 1 | dusk105 | Codex 1 | Seat four visiting adventurers at the upper guild tables |
+| 2026-12-28 10:29 | studio/guildfloor | In progress | Codex 1 | — | — | Connect the expanded Guild and check the stairs with the kitchen and both shifts |
+| 2026-12-28 10:29 | studio/cropplay | In progress | Codex 1 | — | — | Connect land deeds and planting to the village market |
+| 2026-12-28 10:29 | studio/baypassage | In progress | Codex 1 | — | — | Make the boat trip to a first island playable in both directions |
+| 2026-12-28 10:29 | studio/sailaway | Ideas for later | Codex 1 | — | — | Open longer merchant routes and ports beyond the bay |
+| 2026-12-28 10:29 | studio/depthsail | Ideas for later | Codex 1 | — | — | Explore hidden merfolk districts with more than one way to survive the descent |
+| 2026-12-28 10:29 | studio/privateroom | In progress | Codex 1 | — | — | Check both storage budgets before each private release and flag extra space needs early |
+| 2026-12-28 10:29 | lanes21/baycourse | In progress | Codex 1 | sail113 | — | Map the round trip from pier to island |
+| 2026-12-28 10:32 | studio/privateroom | Integrated | Codex 1 | — | — | Check local and remote storage and flag space needs without trimming the game |

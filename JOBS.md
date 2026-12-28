@@ -2,23 +2,24 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-28 10:00 UTC−03:00**
+**Last recorded change · 2026-12-28 10:32 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**7** in progress](#in-progress)　·　[**19** awaiting review](#awaiting-review)　·　[**5** available](#available)　·　[**4** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
+[**8** in progress](#in-progress)　·　[**18** awaiting review](#awaiting-review)　·　[**8** available](#available)　·　[**6** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
 
-[**86** reviewed assignments](#reviewed-assignments)　·　[**3** integrated](#integrated)　·　[**19** playable builds](#playable-builds)
+[**100** reviewed assignments](#reviewed-assignments)　·　[**6** integrated](#integrated)　·　[**19** playable builds](#playable-builds)
 
 ## In progress
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Give visitors clear paths between busy guild counters | Codex 1 | fern107 | — | 2026-12-28 09:59 | lanes21/keeperturn |
-| Guide a new grower from a field deed to next year’s seed | Codex 1 | spring106 | — | 2026-12-28 09:58 | lanes21/cropstory |
-| Seat four visiting adventurers at the upper guild tables | Codex 1 | dusk105 | — | 2026-12-28 09:54 | lanes21/warmroom |
-| Prepare an editable handoff for invited contributors | Codex 1 | — | — | 2026-12-28 09:51 | studio/sourcecare |
-| Move editable files and playtests to separate private Drive folders | Codex 1 | — | — | 2026-12-28 09:30 | studio/private |
+| Connect the expanded Guild and check the stairs with the kitchen and both shifts | Codex 1 | — | — | 2026-12-28 10:29 | studio/guildfloor |
+| Connect land deeds and planting to the village market | Codex 1 | — | — | 2026-12-28 10:29 | studio/cropplay |
+| Make the boat trip to a first island playable in both directions | Codex 1 | — | — | 2026-12-28 10:29 | studio/baypassage |
+| Map the round trip from pier to island | Codex 1 | sail113 | — | 2026-12-28 10:29 | lanes21/baycourse |
+| Make the first island a walkable landfall | Codex 1 | chart113 | — | 2026-12-28 10:28 | lanes21/reefterrain |
+| Build a playable coastal trading boat | Codex 1 | cutter112 | — | 2026-12-28 10:25 | lanes21/baytrade |
 | Fit specialist premises around the people and their tools | Codex 1 | — | — | 2026-12-28 09:19 | studio/shops |
 | Integrate the larger Guildhall, stairs, camera and villagers | Codex 1 | — | — | 2026-12-28 09:19 | studio/guild |
 
@@ -26,9 +27,11 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Rehearse a deed, planting, watering, harvest, sale and reload | Codex 1 | harvest100 | — | 2026-12-28 09:52 | lanes21/fieldproof |
-| Check upper floor saves, party height and rejoining | Codex 1 | linnet86 | — | 2026-12-28 09:25 | lanes21/g1ride |
-| Check clerk locations, buying hours and the first buyer | Codex 1 | beech87 | — | 2026-12-28 09:25 | lanes21/farmguide |
+| Write the first clues to a hidden merfolk city | Codex 1 | salt111 | — | 2026-12-28 10:28 | lanes21/deepnames |
+| Test both indoor supply counters | Codex 1 | reed110 | — | 2026-12-28 10:20 | lanes21/marketcheck |
+| Update shop signs and opening hours | Codex 1 | dock110 | — | 2026-12-28 10:18 | lanes21/streetwork |
+| Keep party members on the same floor | Codex 1 | pike110 | — | 2026-12-28 10:17 | lanes21/floorwatch |
+| Guide a new grower from a field deed to next year’s seed | Codex 1 | spring106 | — | 2026-12-28 10:06 | lanes21/cropstory |
 | Plan a reward for wearing a matching armor set | Codex 1 | hickory88 | — | 2026-12-28 09:25 | lanes21/equipwear |
 | Find an unmarked woodland meeting place | Codex 1 | dunlin83 | — | 2026-12-28 09:21 | lanes21/seerpath |
 | Find ways to earn a knighthood without a peerage | Codex 1 | frost84 | — | 2026-12-28 09:20 | lanes21/oathpath |
@@ -37,9 +40,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Draft the king’s offer and the choice to refuse | Codex 1 | scribe80 | — | 2026-12-28 09:17 | lanes21/pastvoices |
 | Model nine rock entrances with distinct landmarks | Codex 1 | cirrus76 | — | 2026-12-28 09:16 | lanes21/cavemouth |
 | Check a shared midnight across time zones and saves | Codex 1 | torch81 | — | 2026-12-28 09:14 | lanes21/realmclock |
-| Model a functional watering can and hand trowel | Codex 1 | spruce77 | — | 2026-12-28 09:11 | lanes21/farmwaters |
-| Check the bake order and lot around the larger Guild | Codex 1 | anise78 | — | 2026-12-28 09:07 | lanes21/guildlay |
-| Model a field from dry soil through full growth | Codex 1 | rootlet53 | — | 2026-12-28 08:31 | lanes21/tilled |
 | Check smithy clearance against the actual mesh | Codex 1 | mill48 | — | 2026-12-28 08:21 | lanes21/smithprobe |
 | Open forest clearings without removing resources | Codex 1 | grove47 | — | 2026-12-28 08:18 | lanes21/provopen |
 | Carve the herb and hammer signs for specialist shops | Codex 1 | rill40 | — | 2026-12-28 08:07 | lanes21/bootholder |
@@ -50,6 +50,9 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Give the island a merchant landing | Codex 1 | — | — | 2026-12-28 10:27 | lanes21/reefshelter |
+| Check the meaning of a land deed | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/fullhouse |
+| Bring copper and silver into work conversations | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/freshmint |
 | Try SteamVR and compare seated and standing controller poses | Codex 1 | — | — | 2026-12-28 10:00 | team/steamcheck |
 | Check a party across separate PCs with different microphones and graphics settings | Codex 1 | — | — | 2026-12-28 10:00 | team/partycheck |
 | Try the first guild hunt without hints and flag confusing quest steps | Codex 1 | — | — | 2026-12-28 10:00 | team/newcomer |
@@ -60,6 +63,8 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Open longer merchant routes and ports beyond the bay | Codex 1 | — | — | 2026-12-28 10:29 | studio/sailaway |
+| Explore hidden merfolk districts with more than one way to survive the descent | Codex 1 | — | — | 2026-12-28 10:29 | studio/depthsail |
 | Give classes different milestones and roles in a party | Codex 1 | — | — | 2026-12-28 09:19 | studio/mastery |
 | Let the king offer a knighthood for service across more than one trade | Codex 1 | — | — | 2026-12-28 09:19 | studio/knighthood |
 | Design verified world firsts, shared time and cross-kingdom consequences | Codex 1 | — | — | 2026-12-28 09:19 | studio/firsts |
@@ -100,6 +105,9 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Check local and remote storage and flag space needs without trimming the game | Codex 1 | — | — | 2026-12-28 10:32 | studio/privateroom |
+| Prepare an editable handoff for invited contributors | Codex 1 | — | — | 2026-12-28 10:03 | studio/sourcecare |
+| Move editable files and playtests to separate private Drive folders | Codex 1 | — | — | 2026-12-28 10:03 | studio/private |
 | Keep only the project overview and job records on GitHub | Codex 1 | — | — | 2026-12-28 09:51 | studio/publication |
 | Verify all eight parts of the invitation-only Windows playtest | Codex 1 | — | — | 2026-12-28 09:51 | studio/delivery22 |
 | Publish the job board and check future handoffs | Codex 1 | — | — | 2026-12-28 09:51 | studio/board |
@@ -108,6 +116,20 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Seat four visiting adventurers at the upper guild tables | Codex 1 | dusk105 | Codex 1 | 2026-12-28 10:28 | lanes21/warmroom |
+| Separate merchant navigation and customer directions | Codex 1 | briar109 | Codex 1 | 2026-12-28 10:28 | lanes21/wardens |
+| Model a field from dry soil through full growth | Codex 1 | rootlet53 | Codex 1 | 2026-12-28 10:28 | lanes21/tilled |
+| Walk from the registry to both tables and back in one continuous route | Codex 1 | plum108 | Codex 1 | 2026-12-28 10:28 | lanes21/stairproof |
+| Put a freshly pulled root in the hand | Codex 1 | fennel111 | Codex 1 | 2026-12-28 10:28 | lanes21/rootscale |
+| Find room for a playable coastal voyage | Codex 1 | hull112 | Codex 1 | 2026-12-28 10:28 | lanes21/oldferry |
+| Give visitors clear paths between busy guild counters | Codex 1 | fern107 | Codex 1 | 2026-12-28 10:28 | lanes21/keeperturn |
+| Check the bake order and lot around the larger Guild | Codex 1 | anise78 | Codex 1 | 2026-12-28 10:28 | lanes21/guildlay |
+| Check upper floor saves, party height and rejoining | Codex 1 | linnet86 | Codex 1 | 2026-12-28 10:28 | lanes21/g1ride |
+| Rehearse a deed, planting, watering, harvest, sale and reload | Codex 1 | harvest100 | Codex 1 | 2026-12-28 10:28 | lanes21/fieldproof |
+| Model a functional watering can and hand trowel | Codex 1 | spruce77 | Codex 1 | 2026-12-28 10:28 | lanes21/farmwaters |
+| Check clerk locations, buying hours and the first buyer | Codex 1 | beech87 | Codex 1 | 2026-12-28 10:28 | lanes21/farmguide |
+| Chart playable passages across the sea | Codex 1 | tide111 | Codex 1 | 2026-12-28 10:28 | lanes21/bluewater |
+| Check indoor shops from both sides of actual counters | Codex 1 | darn108 | Codex 1 | 2026-12-28 10:28 | lanes21/adaptshop |
 | Test guild stairs, diners and safe movement above reception | Codex 1 | copper104 | Codex 1 | 2026-12-28 10:00 | lanes21/twotier |
 | Check board privacy and reject paths to private work | Codex 1 | sail103 | Codex 1 | 2026-12-28 10:00 | lanes21/proofpub |
 | Verify all dependencies for the private development copy | Codex 1 | ferry90 | Codex 1 | 2026-12-28 10:00 | lanes21/drivetest |
