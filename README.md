@@ -16,11 +16,13 @@ Della carries medicine by wagon. Ride alongside her and you’ll see where the c
 
 Or leave the wagon to someone else. Sign the Guild register, fish for supper, open a counter at home or take a small party underground. The aim is for people to remember your choices and for those choices to change somebody else’s day.
 
-## Windows 22 · Early alpha
+## Windows 23 · Early alpha
 
-The latest playtest adds a first meeting, a piano and strings theme for the crossing, a small pack over the street view, copper, silver and gold, remappable controls and four gestures. Explore the province in first or third person. Play solo or with up to four friends over a local network or private VPN. PC VR is experimental.
+Climb the stairs to the Guild gallery or take a boat to Gull Rest. If you stay home, sow a field and decide how much of the harvest to save for seed. You can cook the rest for supper or sell it. At the forge, work a hot billet into a blade and offer it to a customer at home.
 
-The larger Guildhall, specialist shops and the first field are under development. Shared world history, other kingdoms and a public online service are longer-term goals. [See the direction](DIRECTION.md).
+This playtest also revisits stonework, cloth and the way a walk comes to a stop. Explore in first or third person, solo or with up to four friends over a local network or private VPN. The island crossing is a solo trip. PC VR remains experimental.
+
+Shared world history, other kingdoms and a public online service are longer-term goals. [See the direction](DIRECTION.md).
 
 ## Join a playtest
 

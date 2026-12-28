@@ -357,3 +357,23 @@ Append changes at the end. All times use UTC−03:00. Earlier releases use the d
 | 2026-12-28 13:21 | lanes21/wallunits | Reviewed assignments | Codex 1 | soil129s | Codex 1 | Check the Guild wall scale and trim against the new surface study |
 | 2026-12-28 13:21 | studio/livelihood | Integrated | Codex 1 | — | — | Connect fields and workshop choices to a day without a story assignment |
 | 2026-12-28 13:21 | studio/harborstudy | Awaiting review | Codex 1 | Skydive | — | Compare the new stone and lime study at the Guild approach |
+| 2026-12-28 13:29 | lanes21/labproof | Reviewed assignments | Codex 1 | seam124v | Codex 1 | Check that a shared build can be reproduced from the project files |
+| 2026-12-28 13:29 | lanes21/restrings | Reviewed assignments | Codex 1 | hunt125v | Codex 1 | Check the animation test against actual rig transforms |
+| 2026-12-28 13:29 | lanes21/saltsplit | Reviewed assignments | Codex 1 | soil129t | Codex 1 | Verify travel and trade information for playtesters |
+| 2026-12-28 13:35 | lanes21/anchorstep | Reviewed assignments | Codex 1 | hunt125w | Codex 1 | Measure feet on stable steps as the body rises |
+| 2026-12-28 13:35 | lanes21/bowlcraft | Reviewed assignments | Codex 1 | heron28 | Codex 1 | Model a boot, shelter, lid and pear for The Empty Bowl |
+| 2026-12-28 13:35 | lanes21/cavemouth | Reviewed assignments | Codex 1 | cirrus76 | Codex 1 | Model nine rock entrances with distinct landmarks |
+| 2026-12-28 13:35 | lanes21/floorwatch | Reviewed assignments | Codex 1 | pike110 | Codex 1 | Keep party members on the same floor |
+| 2026-12-28 13:35 | lanes21/guestsurvey | Reviewed assignments | Codex 1 | soil129u | Codex 1 | Review how stairs and thresholds behave for visitors |
+| 2026-12-28 13:35 | lanes21/kitchenmodel | Reviewed assignments | Codex 1 | seam124w | Codex 1 | Verify that hand-carried objects reach the supper table |
+| 2026-12-28 13:44 | lanes21/clothread | Reviewed assignments | Codex 1 | seam124x | Codex 1 | Find where the starter coat loses texture |
+| 2026-12-28 13:44 | lanes21/lampshadow | Reviewed assignments | Codex 1 | soil129v | Codex 1 | Explain detached daylight shadows near the Guild lanterns |
+| 2026-12-28 13:44 | lanes21/stancedrift | Reviewed assignments | Codex 1 | hunt125x | Codex 1 | Distinguish weight transfer from sliding along the upper flight |
+| 2026-12-28 13:47 | lanes21/landingtest | Reviewed assignments | Codex 1 | hunt125y | Codex 1 | Check that the last step settles at different frame rates |
+| 2026-12-28 13:47 | lanes21/screenproof | Reviewed assignments | Codex 1 | seam124y | Codex 1 | Inspect the cooked camera and cloth poses |
+| 2026-12-28 13:47 | lanes21/stoneframe | Reviewed assignments | Codex 1 | soil129w | Codex 1 | Check the trial stone shader against timber and slate |
+| 2026-12-28 13:48 | studio/harborstudy | Reviewed assignments | Codex 1 | Skydive | Codex 1 | Compare the new stone and lime study at the Guild approach |
+| 2026-12-28 13:48 | studio/mineralfinish | In progress | Codex 1 | — | — | Test the stone surface under changing light and reduce garment shine |
+| 2026-12-28 13:48 | studio/grainreview | Reviewed assignments | Codex 1 | Skydive | Codex 1 | Judge a second texture at street distance and at the base of the wall |
+| 2026-12-28 13:57 | studio/mineralfinish | Integrated | Codex 1 | — | — | Test the stone surface under changing light and reduce garment shine |
+| 2026-12-28 13:57 | windows/build-23 | Playable builds | Codex 1 | — | — | Windows 23 · Working fields, an upper hall and island travel |
