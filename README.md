@@ -2,24 +2,25 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-28 10:32 UTC−03:00**
+**Last recorded change · 2026-12-28 11:01 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**8** in progress](#in-progress)　·　[**18** awaiting review](#awaiting-review)　·　[**8** available](#available)　·　[**6** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
+[**9** in progress](#in-progress)　·　[**26** awaiting review](#awaiting-review)　·　[**10** available](#available)　·　[**15** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
 
-[**100** reviewed assignments](#reviewed-assignments)　·　[**6** integrated](#integrated)　·　[**19** playable builds](#playable-builds)
+[**101** reviewed assignments](#reviewed-assignments)　·　[**6** integrated](#integrated)　·　[**19** playable builds](#playable-builds)　·　[**1** recorded decisions](#recorded-decisions)
 
 ## In progress
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Let a smith negotiate a price with a buyer at the home counter | Codex 1 | — | — | 2026-12-28 11:01 | studio/bidroom |
+| Trace materials from deposit and hunt to workshop | Codex 1 | ore119 | — | 2026-12-28 10:59 | lanes21/orepaths |
+| Make repair gestures reflect actual tool contact | Codex 1 | grip118 | — | 2026-12-28 10:55 | lanes21/seattool |
+| Clarify the repair bench and explain tool choices | Codex 1 | tip117 | — | 2026-12-28 10:54 | lanes21/cleartool |
 | Connect the expanded Guild and check the stairs with the kitchen and both shifts | Codex 1 | — | — | 2026-12-28 10:29 | studio/guildfloor |
 | Connect land deeds and planting to the village market | Codex 1 | — | — | 2026-12-28 10:29 | studio/cropplay |
 | Make the boat trip to a first island playable in both directions | Codex 1 | — | — | 2026-12-28 10:29 | studio/baypassage |
-| Map the round trip from pier to island | Codex 1 | sail113 | — | 2026-12-28 10:29 | lanes21/baycourse |
-| Make the first island a walkable landfall | Codex 1 | chart113 | — | 2026-12-28 10:28 | lanes21/reefterrain |
-| Build a playable coastal trading boat | Codex 1 | cutter112 | — | 2026-12-28 10:25 | lanes21/baytrade |
 | Fit specialist premises around the people and their tools | Codex 1 | — | — | 2026-12-28 09:19 | studio/shops |
 | Integrate the larger Guildhall, stairs, camera and villagers | Codex 1 | — | — | 2026-12-28 09:19 | studio/guild |
 
@@ -27,6 +28,14 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Distinguish the island passage from the town ferry on both maps | Codex 1 | chart117 | — | 2026-12-28 10:58 | lanes21/landingchart |
+| Fit the reins to the moving bridle and measure slack | Codex 1 | bridle115fix | — | 2026-12-28 10:54 | lanes21/reinknot |
+| Follow a repair from the first prompt to payment | Codex 1 | scout116 | — | 2026-12-28 10:53 | lanes21/repairwalk |
+| Give the island a merchant landing | Codex 1 | quay114 | — | 2026-12-28 10:51 | lanes21/reefshelter |
+| Keep island choices through a save and return | Codex 1 | shell115 | — | 2026-12-28 10:44 | lanes21/corkpost |
+| Map the round trip from pier to island | Codex 1 | sail113 | — | 2026-12-28 10:38 | lanes21/baycourse |
+| Build a playable coastal trading boat | Codex 1 | cutter112 | — | 2026-12-28 10:37 | lanes21/baytrade |
+| Make the first island a walkable landfall | Codex 1 | chart113 | — | 2026-12-28 10:33 | lanes21/reefterrain |
 | Write the first clues to a hidden merfolk city | Codex 1 | salt111 | — | 2026-12-28 10:28 | lanes21/deepnames |
 | Test both indoor supply counters | Codex 1 | reed110 | — | 2026-12-28 10:20 | lanes21/marketcheck |
 | Update shop signs and opening hours | Codex 1 | dock110 | — | 2026-12-28 10:18 | lanes21/streetwork |
@@ -50,7 +59,9 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Give the island a merchant landing | Codex 1 | — | — | 2026-12-28 10:27 | lanes21/reefshelter |
+| Review the difficulty of Guild promotions | Codex 1 | — | — | 2026-12-28 10:37 | lanes21/trueguild |
+| Check how to start without a fixed class | Codex 1 | — | — | 2026-12-28 10:37 | lanes21/freepath |
+| Write a conversation for the island merchant | Codex 1 | — | — | 2026-12-28 10:36 | lanes21/corkwords |
 | Check the meaning of a land deed | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/fullhouse |
 | Bring copper and silver into work conversations | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/freshmint |
 | Try SteamVR and compare seated and standing controller poses | Codex 1 | — | — | 2026-12-28 10:00 | team/steamcheck |
@@ -63,6 +74,15 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Let a trained buyer discover potential in an ordinary purchase | Codex 1 | — | — | 2026-12-28 11:01 | studio/tradeeye |
+| Let everyday work change a neighborhood over time | Codex 1 | — | — | 2026-12-28 11:01 | studio/townworks |
+| Let slime companions learn roles and grow independently | Codex 1 | — | — | 2026-12-28 11:01 | studio/slimegrowth |
+| Learn a trade through everyday practice without a fixed starting class | Codex 1 | — | — | 2026-12-28 11:01 | studio/onerye |
+| Give tamers and summoners different relationships with their companions | Codex 1 | — | — | 2026-12-28 11:01 | studio/livingpact |
+| Develop utility magic and support skills outside combat | Codex 1 | — | — | 2026-12-28 11:01 | studio/helpermagi |
+| Develop necromancy as a distinct path with consequences | Codex 1 | — | — | 2026-12-28 11:01 | studio/gravepath |
+| Give hunters choices about materials and summoning stones | Codex 1 | — | — | 2026-12-28 11:01 | studio/crystalhunt |
+| Offer advanced callings through a combination of past skills and deeds | Codex 1 | — | — | 2026-12-28 11:01 | studio/classpast |
 | Open longer merchant routes and ports beyond the bay | Codex 1 | — | — | 2026-12-28 10:29 | studio/sailaway |
 | Explore hidden merfolk districts with more than one way to survive the descent | Codex 1 | — | — | 2026-12-28 10:29 | studio/depthsail |
 | Give classes different milestones and roles in a party | Codex 1 | — | — | 2026-12-28 09:19 | studio/mastery |
@@ -116,6 +136,7 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Find the cause of raised reins on horseback | Codex 1 | bridle115 | Codex 1 | 2026-12-28 10:44 | lanes21/reinseat |
 | Seat four visiting adventurers at the upper guild tables | Codex 1 | dusk105 | Codex 1 | 2026-12-28 10:28 | lanes21/warmroom |
 | Separate merchant navigation and customer directions | Codex 1 | briar109 | Codex 1 | 2026-12-28 10:28 | lanes21/wardens |
 | Model a field from dry soil through full growth | Codex 1 | rootlet53 | Codex 1 | 2026-12-28 10:28 | lanes21/tilled |
@@ -216,3 +237,9 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Find a real wagon route for a cottage smith’s work | Codex 1 | ash03 | Codex 1 | 2026-12-28 06:53 | lanes21/road |
 | Find a way to hire a neighbor to bring in a buyer | Codex 1 | alder02 | Codex 1 | 2026-12-28 06:53 | lanes21/help |
 | Trace a paid botany order from field to medicine | Codex 1 | rowan01 | Codex 1 | 2026-12-28 06:52 | lanes21/herbs |
+
+## Recorded decisions
+
+| Work | Lead | Sub-agent | Reviewer | Updated | Job |
+| --- | --- | --- | --- | --- | --- |
+| Record the full journey from gathering and repair to a returning customer | Codex 1 | — | — | 2026-12-28 11:01 | studio/craftbrief |
