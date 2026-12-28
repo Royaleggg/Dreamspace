@@ -2,34 +2,31 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-28 09:34 UTC−03:00**
+**Last recorded change · 2026-12-28 10:00 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**8** in progress](#in-progress)　·　[**22** awaiting review](#awaiting-review)　·　[**1** available](#available)　·　[**4** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
+[**7** in progress](#in-progress)　·　[**19** awaiting review](#awaiting-review)　·　[**5** available](#available)　·　[**4** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
 
-[**70** reviewed assignments](#reviewed-assignments)　·　[**19** playable builds](#playable-builds)
+[**86** reviewed assignments](#reviewed-assignments)　·　[**3** integrated](#integrated)　·　[**19** playable builds](#playable-builds)
 
 ## In progress
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Describe the next field task without spoiling discoveries | Codex 1 | satchel92 | — | 2026-12-28 09:34 | lanes21/farmlog |
-| Give adventurers a reason to gather around the map table | Codex 1 | sparrow94 | — | 2026-12-28 09:34 | lanes21/deskboard |
-| Check cooking and shop captures on low and high graphics | Codex 1 | finch93 | — | 2026-12-28 09:34 | lanes21/artwatch |
-| Keep only the project overview and job records on GitHub | Codex 1 | — | — | 2026-12-28 09:30 | studio/publication |
+| Give visitors clear paths between busy guild counters | Codex 1 | fern107 | — | 2026-12-28 09:59 | lanes21/keeperturn |
+| Guide a new grower from a field deed to next year’s seed | Codex 1 | spring106 | — | 2026-12-28 09:58 | lanes21/cropstory |
+| Seat four visiting adventurers at the upper guild tables | Codex 1 | dusk105 | — | 2026-12-28 09:54 | lanes21/warmroom |
+| Prepare an editable handoff for invited contributors | Codex 1 | — | — | 2026-12-28 09:51 | studio/sourcecare |
 | Move editable files and playtests to separate private Drive folders | Codex 1 | — | — | 2026-12-28 09:30 | studio/private |
 | Fit specialist premises around the people and their tools | Codex 1 | — | — | 2026-12-28 09:19 | studio/shops |
 | Integrate the larger Guildhall, stairs, camera and villagers | Codex 1 | — | — | 2026-12-28 09:19 | studio/guild |
-| Publish the job board and check future handoffs | Codex 1 | — | — | 2026-12-28 09:19 | studio/board |
 
 ## Awaiting review
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Verify all dependencies for the private development copy | Codex 1 | ferry90 | — | 2026-12-28 09:32 | lanes21/drivetest |
-| Verify branch history and prevent accidental game uploads | Codex 1 | bastion89 | — | 2026-12-28 09:31 | lanes21/cleanrepo |
-| Check job ownership, links and sharing boundaries | Codex 1 | quill91 | — | 2026-12-28 09:30 | lanes21/boardcheck |
+| Rehearse a deed, planting, watering, harvest, sale and reload | Codex 1 | harvest100 | — | 2026-12-28 09:52 | lanes21/fieldproof |
 | Check upper floor saves, party height and rejoining | Codex 1 | linnet86 | — | 2026-12-28 09:25 | lanes21/g1ride |
 | Check clerk locations, buying hours and the first buyer | Codex 1 | beech87 | — | 2026-12-28 09:25 | lanes21/farmguide |
 | Plan a reward for wearing a matching armor set | Codex 1 | hickory88 | — | 2026-12-28 09:25 | lanes21/equipwear |
@@ -40,7 +37,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Draft the king’s offer and the choice to refuse | Codex 1 | scribe80 | — | 2026-12-28 09:17 | lanes21/pastvoices |
 | Model nine rock entrances with distinct landmarks | Codex 1 | cirrus76 | — | 2026-12-28 09:16 | lanes21/cavemouth |
 | Check a shared midnight across time zones and saves | Codex 1 | torch81 | — | 2026-12-28 09:14 | lanes21/realmclock |
-| Measure usable Guild area and verify reversible routes | Codex 1 | olive79 | — | 2026-12-28 09:12 | lanes21/g1walk |
 | Model a functional watering can and hand trowel | Codex 1 | spruce77 | — | 2026-12-28 09:11 | lanes21/farmwaters |
 | Check the bake order and lot around the larger Guild | Codex 1 | anise78 | — | 2026-12-28 09:07 | lanes21/guildlay |
 | Model a field from dry soil through full growth | Codex 1 | rootlet53 | — | 2026-12-28 08:31 | lanes21/tilled |
@@ -54,7 +50,11 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Rehearse a deed, planting, watering, harvest, sale and reload | Codex 1 | — | — | 2026-12-28 08:29 | lanes21/fieldproof |
+| Try SteamVR and compare seated and standing controller poses | Codex 1 | — | — | 2026-12-28 10:00 | team/steamcheck |
+| Check a party across separate PCs with different microphones and graphics settings | Codex 1 | — | — | 2026-12-28 10:00 | team/partycheck |
+| Try the first guild hunt without hints and flag confusing quest steps | Codex 1 | — | — | 2026-12-28 10:00 | team/newcomer |
+| Try a linked Quest headset and check arms, reach and comfort | Codex 1 | — | — | 2026-12-28 10:00 | team/linkcheck |
+| Walk the harbor at dawn and night and report blocked routes or floating props | Codex 1 | — | — | 2026-12-28 10:00 | team/harbourwalk |
 
 ## Ideas for later
 
@@ -96,10 +96,34 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Windows 05 · Chestplates and greaves, hand forging, worn armor, expanded save checks | Claude 1 | — | — | 2026-12-26 15:44 | windows/build-05 |
 | Windows 04 · First hand forging and the staffed Guildhall | Codex 1 | — | — | 2026-12-26 14:34 | windows/build-04 |
 
+## Integrated
+
+| Work | Lead | Sub-agent | Reviewer | Updated | Job |
+| --- | --- | --- | --- | --- | --- |
+| Keep only the project overview and job records on GitHub | Codex 1 | — | — | 2026-12-28 09:51 | studio/publication |
+| Verify all eight parts of the invitation-only Windows playtest | Codex 1 | — | — | 2026-12-28 09:51 | studio/delivery22 |
+| Publish the job board and check future handoffs | Codex 1 | — | — | 2026-12-28 09:51 | studio/board |
+
 ## Reviewed assignments
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Test guild stairs, diners and safe movement above reception | Codex 1 | copper104 | Codex 1 | 2026-12-28 10:00 | lanes21/twotier |
+| Check board privacy and reject paths to private work | Codex 1 | sail103 | Codex 1 | 2026-12-28 10:00 | lanes21/proofpub |
+| Verify all dependencies for the private development copy | Codex 1 | ferry90 | Codex 1 | 2026-12-28 10:00 | lanes21/drivetest |
+| Fit shop floors, front doors and counters to the market houses | Codex 1 | hearth101 | Codex 1 | 2026-12-28 10:00 | lanes21/doorframe |
+| Verify branch history and prevent accidental game uploads | Codex 1 | bastion89 | Codex 1 | 2026-12-28 10:00 | lanes21/cleanrepo |
+| Keep three forest clearings open and take out a stray lamp | Codex 1 | cairn102 | Codex 1 | 2026-12-28 10:00 | lanes21/canopy |
+| Check job ownership, links and sharing boundaries | Codex 1 | quill91 | Codex 1 | 2026-12-28 10:00 | lanes21/boardcheck |
+| Check the boundary between documentation and private work | Codex 1 | elm95 | Codex 1 | 2026-12-28 09:49 | lanes21/ward23 |
+| Plan movement and collisions in the enlarged guild | Codex 1 | reed96 | Codex 1 | 2026-12-28 09:49 | lanes21/walk23 |
+| Bring testing and release instructions up to date | Codex 1 | flint99 | Codex 1 | 2026-12-28 09:49 | lanes21/shipguide |
+| Give map collaborators a safe handoff and review path | Codex 1 | sage98 | Codex 1 | 2026-12-28 09:49 | lanes21/mapguide |
+| Audit how the new market buildings fit their streets | Codex 1 | rook97 | Codex 1 | 2026-12-28 09:49 | lanes21/goods23 |
+| Measure usable Guild area and verify reversible routes | Codex 1 | olive79 | Codex 1 | 2026-12-28 09:49 | lanes21/g1walk |
+| Describe the next field task without spoiling discoveries | Codex 1 | satchel92 | Codex 1 | 2026-12-28 09:49 | lanes21/farmlog |
+| Give adventurers a reason to gather around the map table | Codex 1 | sparrow94 | Codex 1 | 2026-12-28 09:49 | lanes21/deskboard |
+| Check cooking and shop captures on low and high graphics | Codex 1 | finch93 | Codex 1 | 2026-12-28 09:49 | lanes21/artwatch |
 | Check all nine cave openings and transfer points | Codex 1 | river72 | Codex 1 | 2026-12-28 09:05 | lanes21/tideplan |
 | Keep horses clear of the stairs and threshold | Codex 1 | oak75 | Codex 1 | 2026-12-28 09:05 | lanes21/ridetell |
 | Find safe places for enemies outside the road | Codex 1 | cedar73 | Codex 1 | 2026-12-28 09:05 | lanes21/meadowmobs |
