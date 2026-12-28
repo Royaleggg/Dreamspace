@@ -239,3 +239,38 @@ Append changes at the end. All times use UTC−03:00. Earlier releases use the d
 | 2026-12-28 11:01 | studio/tradeeye | Ideas for later | Codex 1 | — | — | Let a trained buyer discover potential in an ordinary purchase |
 | 2026-12-28 11:01 | studio/helpermagi | Ideas for later | Codex 1 | — | — | Develop utility magic and support skills outside combat |
 | 2026-12-28 11:01 | studio/townworks | Ideas for later | Codex 1 | — | — | Let everyday work change a neighborhood over time |
+| 2026-12-28 11:02 | lanes21/orepaths | Awaiting review | Codex 1 | ore119 | — | Trace materials from deposit and hunt to workshop |
+| 2026-12-28 11:03 | lanes21/cleartool | Awaiting review | Codex 1 | tip117 | — | Clarify the repair bench and explain tool choices |
+| 2026-12-28 11:03 | lanes21/seattool | Awaiting review | Codex 1 | grip118 | — | Make repair gestures reflect actual tool contact |
+| 2026-12-28 11:14 | lanes21/freshmint | Awaiting review | Codex 1 | mint122 | — | Bring copper and silver into work conversations |
+| 2026-12-28 11:14 | lanes21/streetwork | Reviewed assignments | Codex 1 | dock110 | Codex 1 | Update shop signs and opening hours |
+| 2026-12-28 11:14 | lanes21/trueguild | Reviewed assignments | Codex 1 | banner120 | Codex 1 | Review the difficulty of Guild promotions |
+| 2026-12-28 11:14 | lanes21/freepath | Reviewed assignments | Codex 1 | path120 | Codex 1 | Check how to start without a fixed class |
+| 2026-12-28 11:14 | lanes21/fullhouse | Reviewed assignments | Codex 1 | house123 | Codex 1 | Check the meaning of a land deed |
+| 2026-12-28 11:39 | lanes21/remnanttest | Awaiting review | Codex 1 | hunt125b | — | Rehearse dungeon finds and a Summoner echo |
+| 2026-12-28 11:45 | lanes21/cruciblecheck | Awaiting review | Codex 1 | seam124c | — | Check the mine and foundry from a new save |
+| 2026-12-28 11:46 | lanes21/stageturn | Awaiting review | Codex 1 | soil129 | — | Tighten sightlines for the turnip garden |
+| 2026-12-28 11:52 | lanes21/crossforge | Awaiting review | Codex 1 | soil129b | — | Exercise the longer personal forge at the two workshops |
+| 2026-12-28 11:52 | lanes21/isleboat | Awaiting review | Codex 1 | seam124d | — | Seat the helmsman and passenger on a working salt boat |
+| 2026-12-28 11:53 | lanes21/mintfix | Reviewed assignments | Codex 1 | mint122b | Codex 1 | Name the coins in each trade and service |
+| 2026-12-28 11:54 | lanes21/shopdirections | In progress | Codex 1 | soil129c | — | Help a smith source the missing component |
+| 2026-12-28 11:54 | lanes21/royalcoin | In progress | Codex 1 | seam124e | — | Keep the king’s heirlooms out of the purse |
+| 2026-12-28 11:57 | lanes21/corksail | Awaiting review | Codex 1 | hunt125e | — | Sail a complete round trip and deliver the letter |
+| 2026-12-28 11:58 | lanes21/bladesight | In progress | Codex 1 | hunt125f | — | Play a blade through the wheel and stone |
+| 2026-12-28 11:59 | lanes21/baycourse | Reviewed assignments | Codex 1 | sail113 | Codex 1 | Map the round trip from pier to island |
+| 2026-12-28 11:59 | lanes21/baytrade | Reviewed assignments | Codex 1 | cutter112 | Codex 1 | Build a playable coastal trading boat |
+| 2026-12-28 11:59 | lanes21/buystock | Reviewed assignments | Codex 1 | ore119b | Codex 1 | Count purchased materials once when a piece is forged |
+| 2026-12-28 11:59 | lanes21/corkpost | Reviewed assignments | Codex 1 | shell115 | Codex 1 | Keep island choices through a save and return |
+| 2026-12-28 11:59 | lanes21/corkwords | Reviewed assignments | Codex 1 | cork121 | Codex 1 | Write a conversation for the island merchant |
+| 2026-12-28 11:59 | lanes21/drawtrial | Reviewed assignments | Codex 1 | hunt125d | Codex 1 | Check hand assembly across materials and both anvils |
+| 2026-12-28 11:59 | lanes21/heattest | Reviewed assignments | Codex 1 | seam124b | Codex 1 | Test recovering an underheated piece without losing stock |
+| 2026-12-28 11:59 | lanes21/islepath | Reviewed assignments | Codex 1 | hunt125c | Codex 1 | Make the salt pier and island trading post walkable |
+| 2026-12-28 11:59 | lanes21/kilnkit | Reviewed assignments | Codex 1 | cast127 | Codex 1 | Make small foundry tools for pouring by hand |
+| 2026-12-28 11:59 | lanes21/landingchart | Reviewed assignments | Codex 1 | chart117 | Codex 1 | Distinguish the island passage from the town ferry on both maps |
+| 2026-12-28 11:59 | lanes21/picksteel | Reviewed assignments | Codex 1 | wedge126 | Codex 1 | Make a field pick and exposed metal seams |
+| 2026-12-28 11:59 | lanes21/ranksmith | Reviewed assignments | Codex 1 | banner120b | Codex 1 | Require a wider record for elite adventurer ranks |
+| 2026-12-28 11:59 | lanes21/reefshelter | Reviewed assignments | Codex 1 | quay114 | Codex 1 | Give the island a merchant landing |
+| 2026-12-28 11:59 | lanes21/reefterrain | Reviewed assignments | Codex 1 | chart113 | Codex 1 | Make the first island a walkable landfall |
+| 2026-12-28 11:59 | lanes21/seamwork | Reviewed assignments | Codex 1 | seam124 | Codex 1 | Mine iron and silver ore and smelt billets |
+| 2026-12-28 11:59 | lanes21/skinfield | Reviewed assignments | Codex 1 | hunt125 | Codex 1 | Harvest hides and magic stones from fallen foes |
+| 2026-12-28 11:59 | lanes21/stoneprize | Reviewed assignments | Codex 1 | ember128 | Codex 1 | Shape recoverable creature traces and their heartstones |

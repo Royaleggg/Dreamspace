@@ -2,22 +2,22 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-28 11:01 UTC−03:00**
+**Last recorded change · 2026-12-28 11:59 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**9** in progress](#in-progress)　·　[**26** awaiting review](#awaiting-review)　·　[**10** available](#available)　·　[**15** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
+[**9** in progress](#in-progress)　·　[**29** awaiting review](#awaiting-review)　·　[**5** available](#available)　·　[**15** ideas for later](#ideas-for-later)　·　[**2** paused](#paused)
 
-[**101** reviewed assignments](#reviewed-assignments)　·　[**6** integrated](#integrated)　·　[**19** playable builds](#playable-builds)　·　[**1** recorded decisions](#recorded-decisions)
+[**123** reviewed assignments](#reviewed-assignments)　·　[**6** integrated](#integrated)　·　[**19** playable builds](#playable-builds)　·　[**1** recorded decisions](#recorded-decisions)
 
 ## In progress
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Play a blade through the wheel and stone | Codex 1 | hunt125f | — | 2026-12-28 11:58 | lanes21/bladesight |
+| Help a smith source the missing component | Codex 1 | soil129c | — | 2026-12-28 11:54 | lanes21/shopdirections |
+| Keep the king’s heirlooms out of the purse | Codex 1 | seam124e | — | 2026-12-28 11:54 | lanes21/royalcoin |
 | Let a smith negotiate a price with a buyer at the home counter | Codex 1 | — | — | 2026-12-28 11:01 | studio/bidroom |
-| Trace materials from deposit and hunt to workshop | Codex 1 | ore119 | — | 2026-12-28 10:59 | lanes21/orepaths |
-| Make repair gestures reflect actual tool contact | Codex 1 | grip118 | — | 2026-12-28 10:55 | lanes21/seattool |
-| Clarify the repair bench and explain tool choices | Codex 1 | tip117 | — | 2026-12-28 10:54 | lanes21/cleartool |
 | Connect the expanded Guild and check the stairs with the kitchen and both shifts | Codex 1 | — | — | 2026-12-28 10:29 | studio/guildfloor |
 | Connect land deeds and planting to the village market | Codex 1 | — | — | 2026-12-28 10:29 | studio/cropplay |
 | Make the boat trip to a first island playable in both directions | Codex 1 | — | — | 2026-12-28 10:29 | studio/baypassage |
@@ -28,17 +28,20 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Distinguish the island passage from the town ferry on both maps | Codex 1 | chart117 | — | 2026-12-28 10:58 | lanes21/landingchart |
+| Sail a complete round trip and deliver the letter | Codex 1 | hunt125e | — | 2026-12-28 11:57 | lanes21/corksail |
+| Seat the helmsman and passenger on a working salt boat | Codex 1 | seam124d | — | 2026-12-28 11:52 | lanes21/isleboat |
+| Exercise the longer personal forge at the two workshops | Codex 1 | soil129b | — | 2026-12-28 11:52 | lanes21/crossforge |
+| Tighten sightlines for the turnip garden | Codex 1 | soil129 | — | 2026-12-28 11:46 | lanes21/stageturn |
+| Check the mine and foundry from a new save | Codex 1 | seam124c | — | 2026-12-28 11:45 | lanes21/cruciblecheck |
+| Rehearse dungeon finds and a Summoner echo | Codex 1 | hunt125b | — | 2026-12-28 11:39 | lanes21/remnanttest |
+| Bring copper and silver into work conversations | Codex 1 | mint122 | — | 2026-12-28 11:14 | lanes21/freshmint |
+| Make repair gestures reflect actual tool contact | Codex 1 | grip118 | — | 2026-12-28 11:03 | lanes21/seattool |
+| Clarify the repair bench and explain tool choices | Codex 1 | tip117 | — | 2026-12-28 11:03 | lanes21/cleartool |
+| Trace materials from deposit and hunt to workshop | Codex 1 | ore119 | — | 2026-12-28 11:02 | lanes21/orepaths |
 | Fit the reins to the moving bridle and measure slack | Codex 1 | bridle115fix | — | 2026-12-28 10:54 | lanes21/reinknot |
 | Follow a repair from the first prompt to payment | Codex 1 | scout116 | — | 2026-12-28 10:53 | lanes21/repairwalk |
-| Give the island a merchant landing | Codex 1 | quay114 | — | 2026-12-28 10:51 | lanes21/reefshelter |
-| Keep island choices through a save and return | Codex 1 | shell115 | — | 2026-12-28 10:44 | lanes21/corkpost |
-| Map the round trip from pier to island | Codex 1 | sail113 | — | 2026-12-28 10:38 | lanes21/baycourse |
-| Build a playable coastal trading boat | Codex 1 | cutter112 | — | 2026-12-28 10:37 | lanes21/baytrade |
-| Make the first island a walkable landfall | Codex 1 | chart113 | — | 2026-12-28 10:33 | lanes21/reefterrain |
 | Write the first clues to a hidden merfolk city | Codex 1 | salt111 | — | 2026-12-28 10:28 | lanes21/deepnames |
 | Test both indoor supply counters | Codex 1 | reed110 | — | 2026-12-28 10:20 | lanes21/marketcheck |
-| Update shop signs and opening hours | Codex 1 | dock110 | — | 2026-12-28 10:18 | lanes21/streetwork |
 | Keep party members on the same floor | Codex 1 | pike110 | — | 2026-12-28 10:17 | lanes21/floorwatch |
 | Guide a new grower from a field deed to next year’s seed | Codex 1 | spring106 | — | 2026-12-28 10:06 | lanes21/cropstory |
 | Plan a reward for wearing a matching armor set | Codex 1 | hickory88 | — | 2026-12-28 09:25 | lanes21/equipwear |
@@ -59,11 +62,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Review the difficulty of Guild promotions | Codex 1 | — | — | 2026-12-28 10:37 | lanes21/trueguild |
-| Check how to start without a fixed class | Codex 1 | — | — | 2026-12-28 10:37 | lanes21/freepath |
-| Write a conversation for the island merchant | Codex 1 | — | — | 2026-12-28 10:36 | lanes21/corkwords |
-| Check the meaning of a land deed | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/fullhouse |
-| Bring copper and silver into work conversations | Codex 1 | — | — | 2026-12-28 10:15 | lanes21/freshmint |
 | Try SteamVR and compare seated and standing controller poses | Codex 1 | — | — | 2026-12-28 10:00 | team/steamcheck |
 | Check a party across separate PCs with different microphones and graphics settings | Codex 1 | — | — | 2026-12-28 10:00 | team/partycheck |
 | Try the first guild hunt without hints and flag confusing quest steps | Codex 1 | — | — | 2026-12-28 10:00 | team/newcomer |
@@ -136,6 +134,28 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Shape recoverable creature traces and their heartstones | Codex 1 | ember128 | Codex 1 | 2026-12-28 11:59 | lanes21/stoneprize |
+| Harvest hides and magic stones from fallen foes | Codex 1 | hunt125 | Codex 1 | 2026-12-28 11:59 | lanes21/skinfield |
+| Mine iron and silver ore and smelt billets | Codex 1 | seam124 | Codex 1 | 2026-12-28 11:59 | lanes21/seamwork |
+| Make the first island a walkable landfall | Codex 1 | chart113 | Codex 1 | 2026-12-28 11:59 | lanes21/reefterrain |
+| Give the island a merchant landing | Codex 1 | quay114 | Codex 1 | 2026-12-28 11:59 | lanes21/reefshelter |
+| Require a wider record for elite adventurer ranks | Codex 1 | banner120b | Codex 1 | 2026-12-28 11:59 | lanes21/ranksmith |
+| Make a field pick and exposed metal seams | Codex 1 | wedge126 | Codex 1 | 2026-12-28 11:59 | lanes21/picksteel |
+| Distinguish the island passage from the town ferry on both maps | Codex 1 | chart117 | Codex 1 | 2026-12-28 11:59 | lanes21/landingchart |
+| Make small foundry tools for pouring by hand | Codex 1 | cast127 | Codex 1 | 2026-12-28 11:59 | lanes21/kilnkit |
+| Make the salt pier and island trading post walkable | Codex 1 | hunt125c | Codex 1 | 2026-12-28 11:59 | lanes21/islepath |
+| Test recovering an underheated piece without losing stock | Codex 1 | seam124b | Codex 1 | 2026-12-28 11:59 | lanes21/heattest |
+| Check hand assembly across materials and both anvils | Codex 1 | hunt125d | Codex 1 | 2026-12-28 11:59 | lanes21/drawtrial |
+| Write a conversation for the island merchant | Codex 1 | cork121 | Codex 1 | 2026-12-28 11:59 | lanes21/corkwords |
+| Keep island choices through a save and return | Codex 1 | shell115 | Codex 1 | 2026-12-28 11:59 | lanes21/corkpost |
+| Count purchased materials once when a piece is forged | Codex 1 | ore119b | Codex 1 | 2026-12-28 11:59 | lanes21/buystock |
+| Build a playable coastal trading boat | Codex 1 | cutter112 | Codex 1 | 2026-12-28 11:59 | lanes21/baytrade |
+| Map the round trip from pier to island | Codex 1 | sail113 | Codex 1 | 2026-12-28 11:59 | lanes21/baycourse |
+| Name the coins in each trade and service | Codex 1 | mint122b | Codex 1 | 2026-12-28 11:53 | lanes21/mintfix |
+| Review the difficulty of Guild promotions | Codex 1 | banner120 | Codex 1 | 2026-12-28 11:14 | lanes21/trueguild |
+| Update shop signs and opening hours | Codex 1 | dock110 | Codex 1 | 2026-12-28 11:14 | lanes21/streetwork |
+| Check the meaning of a land deed | Codex 1 | house123 | Codex 1 | 2026-12-28 11:14 | lanes21/fullhouse |
+| Check how to start without a fixed class | Codex 1 | path120 | Codex 1 | 2026-12-28 11:14 | lanes21/freepath |
 | Find the cause of raised reins on horseback | Codex 1 | bridle115 | Codex 1 | 2026-12-28 10:44 | lanes21/reinseat |
 | Seat four visiting adventurers at the upper guild tables | Codex 1 | dusk105 | Codex 1 | 2026-12-28 10:28 | lanes21/warmroom |
 | Separate merchant navigation and customer directions | Codex 1 | briar109 | Codex 1 | 2026-12-28 10:28 | lanes21/wardens |
