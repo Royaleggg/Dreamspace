@@ -274,3 +274,86 @@ Append changes at the end. All times use UTC−03:00. Earlier releases use the d
 | 2026-12-28 11:59 | lanes21/seamwork | Reviewed assignments | Codex 1 | seam124 | Codex 1 | Mine iron and silver ore and smelt billets |
 | 2026-12-28 11:59 | lanes21/skinfield | Reviewed assignments | Codex 1 | hunt125 | Codex 1 | Harvest hides and magic stones from fallen foes |
 | 2026-12-28 11:59 | lanes21/stoneprize | Reviewed assignments | Codex 1 | ember128 | Codex 1 | Shape recoverable creature traces and their heartstones |
+| 2026-12-28 12:18 | lanes21/rankgreet | Awaiting review | Codex 1 | hunt125i | — | Point new Guild members to their first hunt |
+| 2026-12-28 12:27 | lanes21/depthsound | Reviewed assignments | Codex 1 | soil129h | Codex 1 | Sound the water under the new trade boat |
+| 2026-12-28 12:27 | lanes21/shopdirections | Reviewed assignments | Codex 1 | soil129c | Codex 1 | Help a smith source the missing component |
+| 2026-12-28 12:27 | lanes21/bargaintrail | Reviewed assignments | Codex 1 | seam124h | Codex 1 | Trace both ways a smith gets paid |
+| 2026-12-28 12:27 | lanes21/lifewalk | Reviewed assignments | Codex 1 | seam124i | Codex 1 | Try to earn a living without a plot or combat quest |
+| 2026-12-28 12:27 | lanes21/rankroad | Reviewed assignments | Codex 1 | hunt125h | Codex 1 | Check a newcomer's first route to a real Guild hunt |
+| 2026-12-28 12:27 | lanes21/toolproof | Reviewed assignments | Codex 1 | seam124g | Codex 1 | Check physical work from a seated viewpoint |
+| 2026-12-28 12:35 | lanes21/rootpan | Reviewed assignments | Codex 1 | hunt125k | Codex 1 | Model a root in the hand and in the skillet |
+| 2026-12-28 12:35 | lanes21/routecard | Reviewed assignments | Codex 1 | soil129f | Codex 1 | Write the player route for gathering and work by hand |
+| 2026-12-28 12:35 | lanes21/seedchef | Reviewed assignments | Codex 1 | seam124j | Codex 1 | Test the journey from farm to supper |
+| 2026-12-28 12:35 | lanes21/fieldgate | Reviewed assignments | Codex 1 | hunt125l | Codex 1 | Audit barriers between the wilds and a working life |
+| 2026-12-28 12:35 | lanes21/keelproof | Reviewed assignments | Codex 1 | soil129i | Codex 1 | Keep the boat clearance test tied to its actual shape |
+| 2026-12-28 12:38 | lanes21/boattrack | Awaiting review | Codex 1 | soil129l | — | Guide a new arrival to the correct boat |
+| 2026-12-28 12:52 | lanes21/campread | Reviewed assignments | Codex 1 | soil129n | Codex 1 | Check hand and tool contact in first and third person |
+| 2026-12-28 12:52 | lanes21/dayoff | Reviewed assignments | Codex 1 | hunt125o | Codex 1 | Earn a living without following the main plot |
+| 2026-12-28 12:52 | lanes21/fieldmeal | Reviewed assignments | Codex 1 | seam124k | Codex 1 | Play a field harvest through to a hot supper |
+| 2026-12-28 12:55 | lanes21/birthchoice | Reviewed assignments | Codex 1 | seam124n | Codex 1 | Let the first hour belong to the player |
+| 2026-12-28 12:55 | lanes21/boatcheck | Reviewed assignments | Codex 1 | soil129d | Codex 1 | Review crossings and the wet edges of the two piers |
+| 2026-12-28 12:55 | lanes21/corksail | Reviewed assignments | Codex 1 | hunt125e | Codex 1 | Sail a complete round trip and deliver the letter |
+| 2026-12-28 12:55 | lanes21/shortshift | Reviewed assignments | Codex 1 | hunt125p | Codex 1 | Review the visual experience of traveling by sail |
+| 2026-12-28 13:03 | lanes21/bladesight | Reviewed assignments | Codex 1 | hunt125f | Codex 1 | Play a blade through the wheel and stone |
+| 2026-12-28 13:03 | lanes21/bootholder | Reviewed assignments | Codex 1 | rill40 | Codex 1 | Carve the herb and hammer signs for specialist shops |
+| 2026-12-28 13:03 | lanes21/cleartool | Reviewed assignments | Codex 1 | tip117 | Codex 1 | Clarify the repair bench and explain tool choices |
+| 2026-12-28 13:03 | lanes21/coppertrail | Reviewed assignments | Codex 1 | coda85 | Codex 1 | Check old currency names in dialogue and prices |
+| 2026-12-28 13:03 | lanes21/cropstory | Reviewed assignments | Codex 1 | spring106 | Codex 1 | Guide a new grower from a field deed to next year’s seed |
+| 2026-12-28 13:03 | lanes21/crossforge | Reviewed assignments | Codex 1 | soil129b | Codex 1 | Exercise the longer personal forge at the two workshops |
+| 2026-12-28 13:03 | lanes21/cruciblecheck | Reviewed assignments | Codex 1 | seam124c | Codex 1 | Check the mine and foundry from a new save |
+| 2026-12-28 13:03 | lanes21/deepnames | Reviewed assignments | Codex 1 | salt111 | Codex 1 | Write the first clues to a hidden merfolk city |
+| 2026-12-28 13:03 | lanes21/equipwear | Reviewed assignments | Codex 1 | hickory88 | Codex 1 | Plan a reward for wearing a matching armor set |
+| 2026-12-28 13:03 | lanes21/freshmint | Reviewed assignments | Codex 1 | mint122 | Codex 1 | Bring copper and silver into work conversations |
+| 2026-12-28 13:03 | lanes21/isleboat | Reviewed assignments | Codex 1 | seam124d | Codex 1 | Seat the helmsman and passenger on a working salt boat |
+| 2026-12-28 13:03 | lanes21/marketcheck | Reviewed assignments | Codex 1 | reed110 | Codex 1 | Test both indoor supply counters |
+| 2026-12-28 13:03 | lanes21/nightbloom | Reviewed assignments | Codex 1 | hunt125m | Codex 1 | Connect an unusual roadside herb to rune work |
+| 2026-12-28 13:03 | lanes21/oathpath | Reviewed assignments | Codex 1 | frost84 | Codex 1 | Find ways to earn a knighthood without a peerage |
+| 2026-12-28 13:03 | lanes21/offduty | Reviewed assignments | Codex 1 | seam124o | Codex 1 | Honor the choice to explore at the landing |
+| 2026-12-28 13:03 | lanes21/orepaths | Reviewed assignments | Codex 1 | ore119 | Codex 1 | Trace materials from deposit and hunt to workshop |
+| 2026-12-28 13:03 | lanes21/pastvoices | Reviewed assignments | Codex 1 | scribe80 | Codex 1 | Draft the king’s offer and the choice to refuse |
+| 2026-12-28 13:03 | lanes21/pathyields | Reviewed assignments | Codex 1 | cedar82 | Codex 1 | Separate class mastery from adventurer rank |
+| 2026-12-28 13:03 | lanes21/rawcheck | Reviewed assignments | Codex 1 | hunt125g | Codex 1 | Trace every supply path for ore after the new pouch |
+| 2026-12-28 13:03 | lanes21/realmclock | Reviewed assignments | Codex 1 | torch81 | Codex 1 | Check a shared midnight across time zones and saves |
+| 2026-12-28 13:03 | lanes21/reinknot | Reviewed assignments | Codex 1 | bridle115fix | Codex 1 | Fit the reins to the moving bridle and measure slack |
+| 2026-12-28 13:03 | lanes21/remnanttest | Reviewed assignments | Codex 1 | hunt125b | Codex 1 | Rehearse dungeon finds and a Summoner echo |
+| 2026-12-28 13:03 | lanes21/repairwalk | Reviewed assignments | Codex 1 | scout116 | Codex 1 | Follow a repair from the first prompt to payment |
+| 2026-12-28 13:03 | lanes21/rootshare | Reviewed assignments | Codex 1 | seam124l | Codex 1 | Verify farm sales and cooking cannot conflict |
+| 2026-12-28 13:03 | lanes21/safetrail | Reviewed assignments | Codex 1 | soil129k | Codex 1 | Trace continuity from an inland home to an island |
+| 2026-12-28 13:03 | lanes21/seerpath | Reviewed assignments | Codex 1 | dunlin83 | Codex 1 | Find an unmarked woodland meeting place |
+| 2026-12-28 13:03 | lanes21/smithartist | Reviewed assignments | Codex 1 | stone38 | Codex 1 | Enclose Borim’s working forge with accessible entrances |
+| 2026-12-28 13:03 | lanes21/smithprobe | Reviewed assignments | Codex 1 | mill48 | Codex 1 | Check smithy clearance against the actual mesh |
+| 2026-12-28 13:03 | lanes21/stageturn | Reviewed assignments | Codex 1 | soil129 | Codex 1 | Tighten sightlines for the turnip garden |
+| 2026-12-28 13:03 | lanes21/starcheck | Reviewed assignments | Codex 1 | seam124m | Codex 1 | Exercise the optional harvest on a working dial |
+| 2026-12-28 13:03 | lanes21/wheelchecks | Reviewed assignments | Codex 1 | seam124f | Codex 1 | Verify manual and assisted sharpening across frame rates |
+| 2026-12-28 13:11 | lanes21/plantfoot | Awaiting review | Codex 1 | hunt125s | — | Measure foot placement through the Guild walk |
+| 2026-12-28 13:13 | lanes21/treadreport | In progress | Codex 1 | hunt125t | — | Read foot samples without mistaking a deliberate step for sliding |
+| 2026-12-28 13:13 | lanes21/plainsetting | In progress | Codex 1 | seam124t | — | Test that settings preserve what each hand is doing |
+| 2026-12-28 13:13 | lanes21/stonescale | In progress | Codex 1 | soil129r | — | Find a cost-conscious way to relieve paving repetition |
+| 2026-12-28 13:14 | lanes21/campview | Reviewed assignments | Codex 1 | soil129o | Codex 1 | Inspect a moving skillet from a bystander’s viewpoint |
+| 2026-12-28 13:14 | lanes21/counterhelp | Reviewed assignments | Codex 1 | soil129j | Codex 1 | Make direct trade and commission choices clear |
+| 2026-12-28 13:14 | lanes21/honestpay | Reviewed assignments | Codex 1 | seam124q | Codex 1 | Check the link between a worked shift and the purse |
+| 2026-12-28 13:14 | lanes21/lightstudy | Reviewed assignments | Codex 1 | soil129q | Codex 1 | Identify a lighting change worth comparing in the same shot |
+| 2026-12-28 13:14 | lanes21/limbswing | Reviewed assignments | Codex 1 | seam124s | Codex 1 | Trace why the traveler carries tools so close while walking |
+| 2026-12-28 13:14 | lanes21/offdutyview | Reviewed assignments | Codex 1 | seam124p | Codex 1 | Play through the choice to leave the main story for later |
+| 2026-12-28 13:14 | lanes21/openhouse | Reviewed assignments | Codex 1 | hunt125j | Codex 1 | Keep an invited client available at the counter |
+| 2026-12-28 13:14 | lanes21/piergaze | Reviewed assignments | Codex 1 | hunt125q | Codex 1 | Keep a ferryman visible during a dockside conversation |
+| 2026-12-28 13:14 | lanes21/royalcoin | Reviewed assignments | Codex 1 | seam124e | Codex 1 | Keep the king’s heirlooms out of the purse |
+| 2026-12-28 13:14 | lanes21/saltjournal | Reviewed assignments | Codex 1 | soil129e | Codex 1 | Resume the island letter from the mission map |
+| 2026-12-28 13:14 | lanes21/stardrag | Reviewed assignments | Codex 1 | hunt125n | Codex 1 | Work a gathered flower across a tested dial |
+| 2026-12-28 13:14 | lanes21/starstage | Reviewed assignments | Codex 1 | soil129m | Codex 1 | Fit a wild sprig to the arcanist’s work surface |
+| 2026-12-28 13:14 | lanes21/starterreturn | Reviewed assignments | Codex 1 | hunt125r | Codex 1 | Recover the interrupted review of starting poses |
+| 2026-12-28 13:14 | lanes21/wagesafe | Reviewed assignments | Codex 1 | seam124r | Codex 1 | Protect an earned shift at the memory limit |
+| 2026-12-28 13:14 | lanes21/workinglife | Reviewed assignments | Codex 1 | soil129p | Codex 1 | Test if the workday is possible on foot |
+| 2026-12-28 13:19 | lanes21/boattrack | Reviewed assignments | Codex 1 | soil129l | Codex 1 | Guide a new arrival to the correct boat |
+| 2026-12-28 13:19 | lanes21/plainsetting | Reviewed assignments | Codex 1 | seam124t | Codex 1 | Test that settings preserve what each hand is doing |
+| 2026-12-28 13:19 | lanes21/plantfoot | Reviewed assignments | Codex 1 | hunt125s | Codex 1 | Measure foot placement through the Guild walk |
+| 2026-12-28 13:19 | lanes21/provopen | Reviewed assignments | Codex 1 | grove47 | Codex 1 | Open forest clearings without removing resources |
+| 2026-12-28 13:19 | lanes21/rankgreet | Reviewed assignments | Codex 1 | hunt125i | Codex 1 | Point new Guild members to their first hunt |
+| 2026-12-28 13:19 | lanes21/seattool | Reviewed assignments | Codex 1 | grip118 | Codex 1 | Make repair gestures reflect actual tool contact |
+| 2026-12-28 13:19 | lanes21/stonescale | Reviewed assignments | Codex 1 | soil129r | Codex 1 | Find a cost-conscious way to relieve paving repetition |
+| 2026-12-28 13:19 | lanes21/treadreport | Reviewed assignments | Codex 1 | hunt125t | Codex 1 | Read foot samples without mistaking a deliberate step for sliding |
+| 2026-12-28 13:21 | lanes21/fieldhands | Reviewed assignments | Codex 1 | hunt125u | Codex 1 | Review a complete day away from the main story |
+| 2026-12-28 13:21 | lanes21/releasepath | Reviewed assignments | Codex 1 | seam124u | Codex 1 | Check how new playtest versions are identified |
+| 2026-12-28 13:21 | lanes21/wallunits | Reviewed assignments | Codex 1 | soil129s | Codex 1 | Check the Guild wall scale and trim against the new surface study |
+| 2026-12-28 13:21 | studio/livelihood | Integrated | Codex 1 | — | — | Connect fields and workshop choices to a day without a story assignment |
+| 2026-12-28 13:21 | studio/harborstudy | Awaiting review | Codex 1 | Skydive | — | Compare the new stone and lime study at the Guild approach |
