@@ -14,10 +14,12 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Claude 1 | Direct | windows/build-10 | Windows 10 · Smith’s work orders, horses and a stable, goblins and cave bats | Playable builds | — | 2026-12-26 21:34 |
 | Codex 1 | Direct | studio/firstscreen | Adapt the journal and portrait advice to earlier introductions | Integrated | — | 2026-12-28 23:03 |
 | Codex 1 | Direct | studio/kitchenhours | Align posted kitchen hours with the overnight shift | Integrated | — | 2026-12-28 23:03 |
+| Codex 1 | Direct | studio/woodshader | Apply the tested timber finish to the editable project only | Integrated | — | 2026-12-28 23:59 |
 | Codex 1 | Direct | studio/privateroom | Check local and remote storage and flag space needs without trimming the game | Integrated | — | 2026-12-28 10:32 |
 | Codex 1 | Direct | studio/livelihood | Connect fields and workshop choices to a day without a story assignment | Integrated | — | 2026-12-28 13:21 |
 | Codex 1 | Direct | studio/cropplay | Connect land deeds and planting to the village market | Integrated | — | 2026-12-28 21:51 |
 | Codex 1 | Direct | studio/guildfloor | Connect the upstairs Guild floor to the kitchen and the staffed desks | Integrated | — | 2026-12-28 21:51 |
+| Codex 1 | Direct | studio/crowdselect | Cycle visible prompts in the test when a visitor stands near a board | Integrated | Codex 1 | 2026-12-29 00:11 |
 | Codex 1 | Direct | studio/deskarrival | Explain when the desk is staffed without spending another watch | Integrated | — | 2026-12-28 23:03 |
 | Codex 1 | Direct | studio/shops | Fit specialist premises around the people and their tools | Integrated | — | 2026-12-28 21:51 |
 | Codex 1 | Direct | studio/guardianbook | Give readers directions based on who they have met | Integrated | — | 2026-12-28 23:03 |
@@ -50,9 +52,9 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | Direct | windows/build-21 | Windows 21 · Mara’s sunleaf job, a shield for Della and Kit’s introduction | Playable builds | — | 2026-12-28 07:58 |
 | Codex 1 | Direct | windows/build-22 | Windows 22 · A welcome at the landing, music, the small pack, coins, gestures and key bindings | Playable builds | — | 2026-12-28 09:13 |
 | Codex 1 | Direct | windows/build-23 | Windows 23 · Working fields, an upper hall and island travel | Playable builds | — | 2026-12-28 13:57 |
+| Codex 1 | Skydive | studio/lamplighter | Await an update on the separate lamplighter and lantern study | Paused | — | 2026-12-29 00:03 |
 | Codex 1 | Skydive | studio/harborstudy | Compare the new stone and lime study at the Guild approach | Reviewed assignments | Codex 1 | 2026-12-28 13:48 |
 | Codex 1 | Skydive | studio/grainreview | Judge a second texture at street distance and at the base of the wall | Reviewed assignments | Codex 1 | 2026-12-28 13:48 |
-| Codex 1 | Skydive | studio/lamplighter | Study a new resident and a working lantern in isolation | In progress | — | 2026-12-28 21:44 |
 | Codex 1 | alder02 | lanes21/help | Find a way to hire a neighbor to bring in a buyer | Reviewed assignments | Codex 1 | 2026-12-28 06:53 |
 | Codex 1 | anise78 | lanes21/guildlay | Check the bake order and lot around the larger Guild | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | arc01 | lanes24/arc01 | Test proposal · Choosing a standing ally when another falls | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
@@ -78,26 +80,26 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | ash10 | lanes24/ash10 | Test proposal · Door clearance on each side of the smithy | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
 | Codex 1 | banner120 | lanes21/trueguild | Review the difficulty of Guild promotions | Reviewed assignments | Codex 1 | 2026-12-28 11:14 |
 | Codex 1 | banner120b | lanes21/ranksmith | Require a wider record for elite adventurer ranks | Reviewed assignments | Codex 1 | 2026-12-28 11:59 |
-| Codex 1 | barc01 | build24/arc01 | Test draft · Party signals when a teammate falls | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc02 | build24/arc02 | Test draft · Reward collection with limited storage | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc03 | build24/arc03 | Test draft · Resource limits after resetting skills | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc04 | build24/arc04 | Test draft · Swimming thresholds near the shore | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc05 | build24/arc05 | Test draft · Weapon behavior across class changes | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | barc06 | build24/arc06 | Test draft · Hand tracking after a gap | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | barc07 | build24/arc07 | Test draft · Swimming motion while casting | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc08 | build24/arc08 | Test draft · Enemy reactions during a frame delay | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc09 | build24/arc09 | Test draft · Travel confirmation after moving | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | barc10 | build24/arc10 | Test draft · Collision clearance when changing size | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bash01 | build24/ash01 | Test draft · Materials used in hand forging | Awaiting review | — | 2026-12-28 23:24 |
-| Codex 1 | bash02 | build24/ash02 | Test draft · Reaching the bellows from both sides | Awaiting review | — | 2026-12-28 23:24 |
-| Codex 1 | bash03 | build24/ash03 | Test draft · Edge progress after reheating | Awaiting review | — | 2026-12-28 23:24 |
-| Codex 1 | bash04 | build24/ash04 | Test draft · Contact with the grinding wheel | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bash05 | build24/ash05 | Test draft · Stall payments near the purse limit | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bash06 | build24/ash06 | Test draft · Stored blade flaws after a reload | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bash07 | build24/ash07 | Test draft · Lesson validity after moving a forge | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bash08 | build24/ash08 | Test draft · Order payment at a deadline | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bash09 | build24/ash09 | Test draft · Choosing another lesson during practice | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bash10 | build24/ash10 | Test draft · Passage through the smithy door | Awaiting review | — | 2026-12-28 23:27 |
+| Codex 1 | barc01 | build24/arc01 | Test · Party signals when a teammate falls | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc02 | build24/arc02 | Test · Reward collection with limited storage | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc03 | build24/arc03 | Test · Resource limits after resetting skills | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc04 | build24/arc04 | Test · Swimming thresholds near the shore | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc05 | build24/arc05 | Test · Weapon behavior across class changes | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc06 | build24/arc06 | Test · Hand tracking after a gap | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc07 | build24/arc07 | Test · Swimming motion while casting | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc08 | build24/arc08 | Test · Enemy reactions during a frame delay | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc09 | build24/arc09 | Test · Travel confirmation after moving | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | barc10 | build24/arc10 | Test · Collision clearance when changing size | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash01 | build24/ash01 | Test · Materials used in hand forging | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash02 | build24/ash02 | Check bellows reach at both benches | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bash03 | build24/ash03 | Test · Edge progress after reheating | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash04 | build24/ash04 | Test · Contact with the grinding wheel | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash05 | build24/ash05 | Test · Stall payments near the purse limit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash06 | build24/ash06 | Test · Stored blade flaws after a reload | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash07 | build24/ash07 | Test · Lesson validity after moving a forge | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash08 | build24/ash08 | Test · Order payment at a deadline | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash09 | build24/ash09 | Test · Choosing another lesson during practice | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bash10 | build24/ash10 | Check clearance on both sides of a smithy entrance | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | bastion89 | lanes21/cleanrepo | Verify branch history and prevent accidental game uploads | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
 | Codex 1 | bay01 | lanes24/bay01 | Test proposal · A return trip followed by another departure | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
 | Codex 1 | bay02 | lanes24/bay02 | Test proposal · Steering through a bend with reduced motion | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
@@ -109,113 +111,113 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | bay08 | lanes24/bay08 | Test proposal · Keeping hold of the reins during a jump | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
 | Codex 1 | bay09 | lanes24/bay09 | Test proposal · Enemy timing after a chance to talk expires | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
 | Codex 1 | bay10 | lanes24/bay10 | Test proposal · Reusing a local network port after closing a session | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
-| Codex 1 | bbay01 | build24/bay01 | Test draft · Arrival and departure on a return voyage | Awaiting review | — | 2026-12-28 23:24 |
+| Codex 1 | bbay01 | build24/bay01 | Test · Arrival and departure on a return voyage | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | bbay02 | build24/bay02 | Deferred test · Steering through a bend | Paused | — | 2026-12-28 23:24 |
-| Codex 1 | bbay03 | build24/bay03 | Test draft · Reins while the horse is at rest | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bbay04 | build24/bay04 | Test draft · Collecting caravan earnings | Awaiting review | — | 2026-12-28 23:25 |
+| Codex 1 | bbay03 | build24/bay03 | Test · Reins while the horse is at rest | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bbay04 | build24/bay04 | Test · Collecting caravan earnings | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | bbay05 | build24/bay05 | Deferred test · Escort work with limited space for records | Paused | — | 2026-12-28 23:24 |
-| Codex 1 | bbay06 | build24/bay06 | Test draft · Renewing a travel receipt | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bbay07 | build24/bay07 | Test draft · Receiving a reply after sending a letter | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bbay08 | build24/bay08 | Test draft · Holding reins through a jump | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bbay09 | build24/bay09 | Test draft · Recovery after a chance to talk | Awaiting review | — | 2026-12-28 23:27 |
+| Codex 1 | bbay06 | build24/bay06 | Test · Renewing a travel receipt | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bbay07 | build24/bay07 | Test · Receiving a reply after sending a letter | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bbay08 | build24/bay08 | Check both reins through a full gallop | Integrated | Codex 1 | 2026-12-28 23:45 |
+| Codex 1 | bbay09 | build24/bay09 | Test · Recovery after a chance to talk | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | bbay10 | build24/bay10 | Deferred test · Reusing a local network port | Paused | — | 2026-12-28 23:25 |
 | Codex 1 | beech87 | lanes21/farmguide | Check clerk locations, buying hours and the first buyer | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
-| Codex 1 | belm01 | build24/elm01 | Test draft · Carrying food away from a camp | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | belm02 | build24/elm02 | Test draft · Camera distance near a branch | Awaiting review | — | 2026-12-28 23:24 |
-| Codex 1 | belm03 | build24/elm03 | Test draft · Reaching a dropped hide | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | belm04 | build24/elm04 | Test draft · Trading with a companion | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | belm05 | build24/elm05 | Test draft · Reloading after a declined trade | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | belm06 | build24/elm06 | Test draft · Inventory changes during a crafting preview | Awaiting review | — | 2026-12-28 23:28 |
+| Codex 1 | belm01 | build24/elm01 | Test · Carrying food away from a camp | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm02 | build24/elm02 | Test · Camera distance near a branch | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm03 | build24/elm03 | Test · Reaching a dropped hide | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm04 | build24/elm04 | Test · Trading with a companion | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm05 | build24/elm05 | Test · Reloading after a declined trade | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm06 | build24/elm06 | Test · Inventory changes during a crafting preview | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | belm07 | build24/elm07 | Deferred test · Fishing near the bank | Paused | — | 2026-12-28 23:28 |
-| Codex 1 | belm08 | build24/elm08 | Test draft · Timber work with limited record space | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | belm09 | build24/elm09 | Test draft · Pet movement near a passing horse | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | belm10 | build24/elm10 | Test draft · Reporting a hunt after a reload | Awaiting review | — | 2026-12-28 23:33 |
+| Codex 1 | belm08 | build24/elm08 | Test · Timber work with limited record space | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm09 | build24/elm09 | Test · Pet movement near a passing horse | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | belm10 | build24/elm10 | Test · Reporting a hunt after a reload | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | berry29 | lanes21/bowlroute | Trace where the missing boot can be found and returned | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
-| Codex 1 | bfox01 | build24/fox01 | Test draft · Pressing and releasing during a pet handoff | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bfox02 | build24/fox02 | Test draft · Taking another order on a new day | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bfox03 | build24/fox03 | Test draft · Turning through a change of direction | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bfox04 | build24/fox04 | Test draft · An insect returning after a disturbance | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bfox05 | build24/fox05 | Test draft · Changing which pet follows | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bfox06 | build24/fox06 | Test draft · Pending drafts and spoken replies | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bfox07 | build24/fox07 | Test draft · Footstep volume and timing | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bfox08 | build24/fox08 | Test draft · Repeating a greeting after stepping away | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bfox09 | build24/fox09 | Test draft · Petting an animal while it sniffs | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bfox10 | build24/fox10 | Test draft · Recording a refund with limited memory space | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bhem01 | build24/hem01 | Test draft · Tracking near the shoulders | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bhem02 | build24/hem02 | Test draft · Sleeve contact while swimming | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bhem03 | build24/hem03 | Test draft · Hammer orientation at impact | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bhem04 | build24/hem04 | Test draft · Sword alignment and clearance at a turned wrist | Awaiting review | — | 2026-12-28 23:32 |
+| Codex 1 | bfox01 | build24/fox01 | Test · Pressing and releasing during a pet handoff | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox02 | build24/fox02 | Test · Taking another order on a new day | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox03 | build24/fox03 | Test · Turning through a change of direction | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox04 | build24/fox04 | Test · An insect returning after a disturbance | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox05 | build24/fox05 | Test · Changing which pet follows | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox06 | build24/fox06 | Revisit pending drafts and spoken replies after review | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bfox07 | build24/fox07 | Test · Footstep volume and timing | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox08 | build24/fox08 | Test · Repeating a greeting after stepping away | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox09 | build24/fox09 | Test · Petting an animal while it sniffs | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bfox10 | build24/fox10 | Test · Recording a refund with limited memory space | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bhem01 | build24/hem01 | Check both hands as they cross the shoulders | Integrated | Codex 1 | 2026-12-28 23:45 |
+| Codex 1 | bhem02 | build24/hem02 | Revisit sleeve geometry through a swimming stroke | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bhem03 | build24/hem03 | Check hammer orientation at impact | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bhem04 | build24/hem04 | Check sword alignment and clearance at a turned wrist | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | bhem05 | build24/hem05 | Deferred test · Finger contact with moving tongs | Paused | — | 2026-12-28 23:28 |
-| Codex 1 | bhem06 | build24/hem06 | Test draft · Thumb placement over an illustrated notice | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bhem07 | build24/hem07 | Test draft · Glove coverage during wrist movement | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bhem08 | build24/hem08 | Test draft · Face clearance at different viewing distances | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bhem09 | build24/hem09 | Test draft · Wrist clearance at the waterline | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bhem10 | build24/hem10 | Test draft · Eye closure at different detail levels | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bink01 | build24/ink01 | Test draft · Reading after older conversations expire | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bink02 | build24/ink02 | Test draft · Changing the order of visits | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bink03 | build24/ink03 | Test draft · Repeating a request after a reload | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bink04 | build24/ink04 | Test draft · Available choices at different balances | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bink05 | build24/ink05 | Test draft · Saving a long character name | Awaiting review | — | 2026-12-28 23:27 |
-| Codex 1 | bink06 | build24/ink06 | Test draft · Repeated hand contact with a chime | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bink07 | build24/ink07 | Test draft · Whisper range | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bink08 | build24/ink08 | Test draft · Dialogue near a trust threshold | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bink09 | build24/ink09 | Test draft · Conversations in different weather | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bink10 | build24/ink10 | Test draft · Reporting after an earlier correction | Awaiting review | — | 2026-12-28 23:26 |
+| Codex 1 | bhem06 | build24/hem06 | Revisit thumb placement over an illustrated notice after review | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bhem07 | build24/hem07 | Check cuff overlap as the wrist turns | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bhem08 | build24/hem08 | Recheck face clearance against the current animation reference | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bhem09 | build24/hem09 | Check wrist clearance at the waterline | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bhem10 | build24/hem10 | Check each eye during a blink at different viewing distances | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bink01 | build24/ink01 | Test · Reading after older conversations expire | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink02 | build24/ink02 | Test · Changing the order of visits | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink03 | build24/ink03 | Test · Repeating a request after a reload | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink04 | build24/ink04 | Test · Available choices at different balances | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink05 | build24/ink05 | Test · Saving a long character name | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink06 | build24/ink06 | Test · Repeated hand contact with a chime | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink07 | build24/ink07 | Test · Whisper range | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink08 | build24/ink08 | Test · Dialogue near a trust threshold | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink09 | build24/ink09 | Test · Conversations in different weather | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bink10 | build24/ink10 | Test · Reporting after an earlier correction | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | birch05 | lanes21/cart | Fit a shield to Della’s cart and let it change a trip | Reviewed assignments | Codex 1 | 2026-12-28 06:59 |
-| Codex 1 | bnet01 | build24/net01 | Test draft · Delayed requests from a connected guest | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bnet02 | build24/net02 | Test draft · Comparing matching and adjacent local endpoints | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bnet03 | build24/net03 | Test draft · Party assistance when a target changes sides | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bnet04 | build24/net04 | Test draft · Voice chat after a microphone disconnects | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bnet05 | build24/net05 | Test draft · Checking each player in a shared wardrobe test | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bnet06 | build24/net06 | Test draft · Weapon visibility across a party | Awaiting review | — | 2026-12-28 23:31 |
-| Codex 1 | bnet07 | build24/net07 | Test draft · Local party routes and network prefixes | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bnet08 | build24/net08 | Test draft · Map consent during voice chat | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bnet09 | build24/net09 | Test draft · Buffered speech after changing audio channels | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | bnet10 | build24/net10 | Test draft · Detecting an old local party test | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | boak01 | build24/oak01 | Test draft · Repeating a conversation with a choice pending | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | boak02 | build24/oak02 | Test draft · Starting a guild below the required balance | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | boak03 | build24/oak03 | Test draft · Selecting the floor on reload | Awaiting review | — | 2026-12-28 23:27 |
-| Codex 1 | boak04 | build24/oak04 | Test draft · Healing near full health during a visit | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | boak05 | build24/oak05 | Test draft · Foot support across a gallery | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | boak06 | build24/oak06 | Test draft · Timing at a staffed desk | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | boak07 | build24/oak07 | Test draft · Available actions with an incomplete report | Awaiting review | — | 2026-12-28 23:34 |
-| Codex 1 | boak08 | build24/oak08 | Test draft · Scheduling a visit | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | boak09 | build24/oak09 | Test draft · Selling goods near the purse limit | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | boak10 | build24/oak10 | Test draft · Buyer position when accepting an offer | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | boardreview | studio/boardreview | Check the status pages for accuracy and privacy | In progress | — | 2026-12-28 23:40 |
-| Codex 1 | bore01 | build24/ore01 | Test draft · Keeping directions after collecting a find | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | bore02 | build24/ore02 | Test draft · Accepting an offer near the purse limit | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore03 | build24/ore03 | Test draft · Stock after a purchase and reload | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore04 | build24/ore04 | Test draft · Displaying a range of coin values | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore05 | build24/ore05 | Test draft · Health recovery during a change in pace | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | bore06 | build24/ore06 | Test draft · Withdrawals near the pack limit | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bore07 | build24/ore07 | Test draft · Reopening an order after payment | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore08 | build24/ore08 | Test draft · Sharing a large find between bag and pack | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore09 | build24/ore09 | Test draft · Changing material counts before finishing work | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bore10 | build24/ore10 | Test draft · Reusing an old proposal after a plan changes | Awaiting review | — | 2026-12-28 23:33 |
+| Codex 1 | bnet01 | build24/net01 | Test · Delayed requests from a connected guest | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bnet02 | build24/net02 | Compare local network endpoints for equality | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bnet03 | build24/net03 | Check friendly target assistance in an offline simulation | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bnet04 | build24/net04 | Test · Selecting a voice input when the microphone list is empty | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bnet05 | build24/net05 | Check each party member in a simulated equipment transcript | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bnet06 | build24/net06 | Check shared weapon visibility in a combined party trial | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bnet07 | build24/net07 | Test · Local party routes on a simulated network | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bnet08 | build24/net08 | Check map consent and voice in a combined party trial | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | bnet09 | build24/net09 | Test · Buffered speech after changing audio channels | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bnet10 | build24/net10 | Check the build used for a combined party trial | Paused | — | 2026-12-28 23:57 |
+| Codex 1 | boak01 | build24/oak01 | Test · Repeating a conversation with a choice pending | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak02 | build24/oak02 | Test · Starting a guild below the required balance | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak03 | build24/oak03 | Test · Selecting the floor on reload | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak04 | build24/oak04 | Test · Healing near full health during a visit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak05 | build24/oak05 | Check foot support across a gallery | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | boak06 | build24/oak06 | Test · Timing at a staffed desk | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak07 | build24/oak07 | Test · Available actions with an incomplete report | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak08 | build24/oak08 | Test · Scheduling a visit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak09 | build24/oak09 | Test · Selling goods near the purse limit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boak10 | build24/oak10 | Test · Buyer position when accepting an offer | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | boardreview | studio/boardreview | Check the status pages for accuracy and privacy | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
+| Codex 1 | bore01 | build24/ore01 | Test · Keeping directions after collecting a find | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore02 | build24/ore02 | Test · Accepting an offer near the purse limit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore03 | build24/ore03 | Test · Stock after a purchase and reload | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore04 | build24/ore04 | Test · Displaying a range of coin values | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore05 | build24/ore05 | Test · Health recovery during a change in pace | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore06 | build24/ore06 | Test · Withdrawals near the pack limit | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore07 | build24/ore07 | Test · Reopening an order after payment | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore08 | build24/ore08 | Test · Sharing a large find between bag and pack | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore09 | build24/ore09 | Test · Changing material counts before finishing work | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bore10 | build24/ore10 | Test · Reusing an old proposal after a plan changes | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | briar109 | lanes21/wardens | Separate merchant navigation and customer directions | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | bridle115 | lanes21/reinseat | Find the cause of raised reins on horseback | Reviewed assignments | Codex 1 | 2026-12-28 10:44 |
 | Codex 1 | bridle115fix | lanes21/reinknot | Fit the reins to the moving bridle and measure slack | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | brook30 | lanes21/smithsite | Survey the smithy work area and routes to Borim | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
-| Codex 1 | brye01 | build24/rye01 | Test draft · Using a remedy near full protection | Awaiting review | — | 2026-12-28 23:24 |
-| Codex 1 | brye02 | build24/rye02 | Test draft · Fishing bites during a frame delay | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | brye03 | build24/rye03 | Test draft · Serving food while carrying a meal | Awaiting review | — | 2026-12-28 23:25 |
-| Codex 1 | brye04 | build24/rye04 | Test draft · Planting the last root after a sale | Awaiting review | — | 2026-12-28 23:26 |
-| Codex 1 | brye05 | build24/rye05 | Test draft · Eating with little stamina missing | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | brye06 | build24/rye06 | Test draft · Asking for lodging after taking damage | Awaiting review | — | 2026-12-28 23:27 |
-| Codex 1 | brye07 | build24/rye07 | Test draft · Conversation after different work shifts | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | brye08 | build24/rye08 | Test draft · Basting after food is cooked | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | brye09 | build24/rye09 | Test draft · A second delivery attempt after payment | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | brye10 | build24/rye10 | Test draft · Tailoring delivery after a missed drop | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bsky01 | build24/sky01 | Test draft · Texture filtering along mirrored edges | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bsky02 | build24/sky02 | Test draft · Boot clearance while walking diagonally | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bsky03 | build24/sky03 | Test draft · Staff placement during a strike | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bsky04 | build24/sky04 | Test draft · Support under a treatment counter | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bsky05 | build24/sky05 | Test draft · Shared damage during immunity | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bsky06 | build24/sky06 | Test draft · Rotation through a stair crossing | Awaiting review | — | 2026-12-28 23:33 |
-| Codex 1 | bsky07 | build24/sky07 | Test draft · Frame order through recorded stair climbs | Awaiting review | — | 2026-12-28 23:28 |
-| Codex 1 | bsky08 | build24/sky08 | Test draft · Heel contact while walking backwards | Awaiting review | — | 2026-12-28 23:32 |
-| Codex 1 | bsky09 | build24/sky09 | Test draft · Boot contact through repeated sidesteps | Awaiting review | — | 2026-12-28 23:28 |
+| Codex 1 | brye01 | build24/rye01 | Test · Using a remedy near full protection | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye02 | build24/rye02 | Test · Fishing bites during a frame delay | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye03 | build24/rye03 | Test · Serving food while carrying a meal | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye04 | build24/rye04 | Test · Planting the last root after a sale | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye05 | build24/rye05 | Test · Eating with little stamina missing | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye06 | build24/rye06 | Test · Asking for lodging after taking damage | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye07 | build24/rye07 | Test · Conversation after different work shifts | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye08 | build24/rye08 | Test · Basting after food is cooked | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye09 | build24/rye09 | Test · A second delivery attempt after payment | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | brye10 | build24/rye10 | Test · Tailoring delivery after a missed drop | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bsky01 | build24/sky01 | Check texture filtering along mirrored edges | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky02 | build24/sky02 | Check boot clearance while walking diagonally | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky03 | build24/sky03 | Check staff placement during a strike | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky04 | build24/sky04 | Check surface support beneath a treatment counter | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky05 | build24/sky05 | Test · Discarding shared damage during immunity | Integrated | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | bsky06 | build24/sky06 | Check ankle rotation across a step in the stair test suite | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky07 | build24/sky07 | Check the order of recorded frames in the stair test suite | Integrated | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | bsky08 | build24/sky08 | Check heel stability while walking diagonally backwards | Integrated | Codex 1 | 2026-12-28 23:45 |
+| Codex 1 | bsky09 | build24/sky09 | Test · Boot contact through repeated sidesteps | Integrated | Codex 1 | 2026-12-28 23:58 |
 | Codex 1 | bsky10 | build24/sky10 | Deferred test · Party timeout checks in the shared test runner | Paused | — | 2026-12-28 23:32 |
 | Codex 1 | bunting61 | lanes21/townlook | Write a visual checklist for entering a shop | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | cairn102 | lanes21/canopy | Keep three forest clearings open and take out a stray lamp | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
@@ -223,6 +225,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | casehouse | prep24/casehouse | Planning review · Indoor workbench placement and shop access | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | cast127 | lanes21/kilnkit | Make small foundry tools for pouring by hand | Reviewed assignments | Codex 1 | 2026-12-28 11:59 |
 | Codex 1 | castlecheck | studio/finalroutes | Check 13 desktop routes and both stair contact tests | Reviewed assignments | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | castlecheck | studio/coldbargain | Check both saved bargaining outcomes in fresh standalone processes | Reviewed assignments | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | cedar73 | lanes21/meadowmobs | Find safe places for enemies outside the road | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | cedar82 | lanes21/pathyields | Separate class mastery from adventurer rank | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | charactercheck | studio/lampfit | Check boot contact and the lantern grip in a separate character study | Reviewed assignments | Codex 1 | 2026-12-28 23:03 |
@@ -242,7 +245,8 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | coda85 | lanes21/coppertrail | Check old currency names in dialogue and prices | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | copper104 | lanes21/twotier | Test guild stairs, diners and safe movement above reception | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
 | Codex 1 | cork121 | lanes21/corkwords | Write a conversation for the island merchant | Reviewed assignments | Codex 1 | 2026-12-28 11:59 |
-| Codex 1 | counterwall | studio/counterwall | Adjust camera clearance and staff positions at the counter | Integrated | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | counterwall | studio/counterwall | Adjust the counter camera and keep the visiting buyer’s hands clear | Integrated | Codex 1 | 2026-12-28 23:48 |
+| Codex 1 | counterwall | studio/shopcompare | Review the local shop camera comparison in a browser | Reviewed assignments | Codex 1 | 2026-12-29 00:01 |
 | Codex 1 | crewpassage | prep24/crewpassage | Planning review · Keeping a party together on a return voyage | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | crystalhunt | prep24/crystalhunt | Planning review · Choices when collecting hunting materials | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | cutter112 | lanes21/baytrade | Build a playable coastal trading boat | Reviewed assignments | Codex 1 | 2026-12-28 11:59 |
@@ -257,6 +261,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | dew49 | lanes21/tillplan | Trace field ownership and the market sale | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | dock110 | lanes21/streetwork | Update shop signs and opening hours | Reviewed assignments | Codex 1 | 2026-12-28 11:14 |
 | Codex 1 | dogreach | draft24/dogreach | Bring a companion within reach when the player stops | Integrated | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | dogreach | fix24/stable | Guide a following companion around a stable divider | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | dove18 | lanes21/reachcsv | Measure work poses against hand targets | Reviewed assignments | Codex 1 | 2026-12-28 07:23 |
 | Codex 1 | dunlin83 | lanes21/seerpath | Find an unmarked woodland meeting place | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | dusk105 | lanes21/warmroom | Seat four visiting adventurers at the upper guild tables | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
@@ -310,16 +315,17 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | fox10 | lanes24/fox10 | Test proposal · Recording a refund with one memory slot left | Reviewed assignments | Codex 1 | 2026-12-28 23:21 |
 | Codex 1 | fox21 | lanes21/worktops | Make two counters for produce and glassware | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | frost84 | lanes21/oathpath | Find ways to earn a knighthood without a peerage | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
-| Codex 1 | gamebuild | studio/gamebuild | Run focused tests on the combined gameplay changes | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | gamebuild | studio/huntreplay | Reproduce an unresolved hunt test after changing the approach | Reviewed assignments | Codex 1 | 2026-12-29 00:11 |
+| Codex 1 | gamebuild | studio/gamebuild | Verify seven gameplay routes and record the crowded board failure | Reviewed assignments | Codex 1 | 2026-12-29 00:11 |
 | Codex 1 | gatehint | draft24/gatehint | Match meeting directions to the map | Integrated | Codex 1 | 2026-12-28 23:40 |
 | Codex 1 | gavin57 | lanes21/greetproof | Test gestures, interruption and unsent text | Reviewed assignments | Codex 1 | 2026-12-28 08:57 |
 | Codex 1 | gild56 | lanes21/skyprice | Verify market quotes, storage and purse payments in game | Reviewed assignments | Codex 1 | 2026-12-28 08:53 |
 | Codex 1 | gradeterms | draft24/gradeterms | Show the minimum grade on offered orders | Integrated | Codex 1 | 2026-12-28 23:40 |
 | Codex 1 | gravepath | prep24/gravepath | Planning review · Consequences of a magical calling | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | grip118 | lanes21/seattool | Make repair gestures reflect actual tool contact | Reviewed assignments | Codex 1 | 2026-12-28 13:19 |
-| Codex 1 | groundplan | studio/guildground | Measure usable ground floor space for the Guildhall expansion | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | groundplan | studio/guildground | Measure about 144 square metres of usable ground floor space in Windows 23 | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | grove47 | lanes21/provopen | Open forest clearings without removing resources | Reviewed assignments | Codex 1 | 2026-12-28 13:19 |
-| Codex 1 | halllayout | studio/halllayout | Plan a connected hall with tables and clear routes downstairs | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | halllayout | studio/halllayout | Review a proposed connected ground floor of about 292 square metres | Reviewed assignments | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | harbourwalk | prep24/harbourwalk | Planning review · Harbor access by day and night | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | harp45 | lanes21/controlsproof | Test a live rebind, conflict, cancel, restore and roll | Reviewed assignments | Codex 1 | 2026-12-28 08:53 |
 | Codex 1 | harvest100 | lanes21/fieldproof | Rehearse a deed, planting, watering, harvest, sale and reload | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
@@ -381,8 +387,8 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | interface | prep24/c5 | Planning review · Choosing skills and reading the skill tree | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | ivy06 | lanes21/roster | Let Kit introduce a customer at the player’s counter | Reviewed assignments | Codex 1 | 2026-12-28 06:59 |
 | Codex 1 | juniper68 | lanes21/g1proof | Test the actual Guild mesh, stairs, doors, beams and lamps | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
-| Codex 1 | keepcatch | studio/catchreload | Check the fishing decision after reloading a save | Awaiting review | — | 2026-12-28 23:40 |
 | Codex 1 | keepcatch | draft24/keepcatch | Keep a landed catch until the angler decides | Integrated | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | keepcatch | studio/catchreload | Verify the fishing decision after reloading a save | Reviewed assignments | Codex 1 | 2026-12-28 23:43 |
 | Codex 1 | kelp54 | lanes21/coastproof | Test the shore cue, skip, conversations and reload | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | kite16 | lanes21/footcsv | Measure foot contact through a stride | Reviewed assignments | Codex 1 | 2026-12-28 07:23 |
 | Codex 1 | knighthood | prep24/knighthood | Planning review · Recognition for service across trades | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
@@ -407,7 +413,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | maple65 | lanes21/guildtables | Build a supper table, map table and eight chairs | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | marsh33 | lanes21/bootproof | Test missing boot choices, saved evidence and refusal | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | mastery | prep24/mastery | Planning review · Class milestones and party roles | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
-| Codex 1 | materialcheck | studio/woodcompare | Compare timber surfaces once the checked setup is staged | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | materialcheck | studio/woodcompare | Compare matched renders of the original and revised timber finish | Reviewed assignments | Codex 1 | 2026-12-28 23:59 |
 | Codex 1 | merlin14 | lanes21/meadows | Survey the east and Crown road clearings | Reviewed assignments | Codex 1 | 2026-12-28 07:18 |
 | Codex 1 | mill48 | lanes21/smithprobe | Check smithy clearance against the actual mesh | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | mint122 | lanes21/freshmint | Bring copper and silver into work conversations | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
@@ -459,23 +465,34 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | p13 | prep24/p13 | Planning review · Key assignments and separate movement controls | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | p14 | prep24/p14 | Planning review · Inventory access and coin displays | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | partycheck | prep24/partycheck | Planning review · A party playtest across separate computers | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
+| Codex 1 | partyproof | studio/partyproof | Review offline party checks with simulated players and messages | Reviewed assignments | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | path120 | lanes21/freepath | Check how to start without a fixed class | Reviewed assignments | Codex 1 | 2026-12-28 11:14 |
+| Codex 1 | pcamproll | probe24/camproll | Review remapped dodge controls during camp placement | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
+| Codex 1 | pdogreach | probe24/dogreach | Review how a companion approaches when walking stops | Reviewed assignments | Codex 1 | 2026-12-28 23:45 |
+| Codex 1 | pgatehint | probe24/gatehint | Compare meeting directions with the map | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
+| Codex 1 | pgradeterms | probe24/gradeterms | Review minimum grades shown on order offers | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
 | Codex 1 | pike110 | lanes21/floorwatch | Keep party members on the same floor | Reviewed assignments | Codex 1 | 2026-12-28 13:35 |
 | Codex 1 | pine71 | lanes21/g1camera | Check camera collision at the stairs and desks | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
+| Codex 1 | pkeepcatch | probe24/keepcatch | Review choices after landing a fish | Reviewed assignments | Codex 1 | 2026-12-28 23:45 |
 | Codex 1 | plum108 | lanes21/stairproof | Walk from the registry to both tables and back in one continuous route | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | plum63 | lanes21/guildinner | Build the Guild floor, gallery, screens and light fixtures | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
 | Codex 1 | pole27 | lanes21/porchcheck | Walk both shop entrances against their mesh geometry | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
-| Codex 1 | privatepack | studio/devrestore | Verify a clean restore from the next private development package | In progress | — | 2026-12-28 23:30 |
-| Codex 1 | proofaudit | studio/armfixture | Check the arm tracking setup for the new test | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | ppursevalue | probe24/pursevalue | Review the amount available to spend from the pack | Reviewed assignments | Codex 1 | 2026-12-28 23:45 |
+| Codex 1 | privatepack | studio/devrestore | Rehearse restoring the baseline and revised materials before packaging | Reviewed assignments | Codex 1 | 2026-12-29 00:01 |
+| Codex 1 | prollhint | probe24/rollhint | Review combat prompts while jumping | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
+| Codex 1 | proofaudit | studio/armfixture | Revise hand, rein and heel tests and verify that incorrect positions fail | Integrated | Codex 1 | 2026-12-28 23:45 |
 | Codex 1 | proofaudit | studio/draftscreen | Screen the proposed test changes before combining them | Reviewed assignments | Codex 1 | 2026-12-28 23:40 |
-| Codex 1 | proofpython | studio/proofpython | Validate the new Python tests | In progress | — | 2026-12-28 23:40 |
+| Codex 1 | proofpython | studio/proofpython | Verify the selected Python tests offline | Reviewed assignments | Codex 1 | 2026-12-28 23:57 |
+| Codex 1 | pturnlock | probe24/turnlock | Review turning controls across a tracking interruption | Reviewed assignments | Codex 1 | 2026-12-28 23:44 |
 | Codex 1 | pursevalue | draft24/pursevalue | Match the amount shown in the pack to available funds | Integrated | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | pursevalue | fix24/balance | Show the available balance for the chosen payment settings | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | quay114 | lanes21/reefshelter | Give the island a merchant landing | Reviewed assignments | Codex 1 | 2026-12-28 11:59 |
 | Codex 1 | quill91 | lanes21/boardcheck | Check job ownership, links and sharing boundaries | Reviewed assignments | Codex 1 | 2026-12-28 10:00 |
 | Codex 1 | rain51 | lanes21/tillmap | Locate a clear piece of land for the first bed | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | reed110 | lanes21/marketcheck | Test both indoor supply counters | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | reed26 | lanes21/schools | Audit class distinctions and shared spell problems | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | reed96 | lanes21/walk23 | Plan movement and collisions in the enlarged guild | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
+| Codex 1 | registrar | studio/boardprivacy | Protect helper names and simplify titles on the status pages | Integrated | Codex 1 | 2026-12-28 23:44 |
 | Codex 1 | registrar | studio/worklog | Reconcile assignment history and organize the proposed tests | Reviewed assignments | Codex 1 | 2026-12-28 23:40 |
 | Codex 1 | rill40 | lanes21/bootholder | Carve the herb and hammer signs for specialist shops | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | river72 | lanes21/tideplan | Check all nine cave openings and transfer points | Reviewed assignments | Codex 1 | 2026-12-28 09:05 |
@@ -509,7 +526,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | salt111 | lanes21/deepnames | Write the first clues to a hidden merfolk city | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
 | Codex 1 | satchel92 | lanes21/farmlog | Describe the next field task without spoiling discoveries | Reviewed assignments | Codex 1 | 2026-12-28 09:49 |
 | Codex 1 | scout116 | lanes21/repairwalk | Follow a repair from the first prompt to payment | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
-| Codex 1 | scribe | studio/reviewnote | Document the review and remaining checks for the next session | In progress | — | 2026-12-28 23:30 |
+| Codex 1 | scribe | studio/reviewnote | Record the private handoff and all deferred checks for the next team | Reviewed assignments | Codex 1 | 2026-12-29 00:11 |
 | Codex 1 | scribe22 | lanes21/storyvoice | Write the first draft of The Empty Bowl | Reviewed assignments | Codex 1 | 2026-12-28 07:46 |
 | Codex 1 | scribe22b | lanes21/streetvoice | Revise the clues and consequences in The Empty Bowl | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
 | Codex 1 | scribe22c | lanes21/prologue | Write the first welcome and two ways to help | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
@@ -597,7 +614,8 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | storynames | studio/libraryreview | Verify discoveries in both orders and check earlier journal entries | Reviewed assignments | Codex 1 | 2026-12-28 23:03 |
 | Codex 1 | streets | prep24/w1 | Planning review · Capital districts and city walls | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | sweep60 | lanes21/cavewalk | Check the approach to the next dungeon floor | Reviewed assignments | Codex 1 | 2026-12-28 08:45 |
-| Codex 1 | testbench | studio/checkorder | Check the order of steps in a fresh build of the test suite | In progress | — | 2026-12-28 23:30 |
+| Codex 1 | testbench | studio/checkorder | Confirm all 80 test programs pass a clean baseline build | Reviewed assignments | Codex 1 | 2026-12-28 23:58 |
+| Codex 1 | testbench | studio/portabletrial | Verify all 80 candidate programs in stages after correcting the smithing test | Reviewed assignments | Codex 1 | 2026-12-28 23:59 |
 | Codex 1 | testdesk | studio/testdrafts | Prepare individual test assignments and check the returned drafts | Reviewed assignments | Codex 1 | 2026-12-28 23:40 |
 | Codex 1 | tide111 | lanes21/bluewater | Chart playable passages across the sea | Reviewed assignments | Codex 1 | 2026-12-28 10:28 |
 | Codex 1 | tip117 | lanes21/cleartool | Clarify the repair bench and explain tool choices | Reviewed assignments | Codex 1 | 2026-12-28 13:03 |
@@ -605,6 +623,7 @@ A named sub-agent works for the lead in the same row. Direct work belongs to the
 | Codex 1 | townworks | prep24/townworks | Planning review · The impact of daily work on a neighborhood | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | tradeeye | prep24/tradeeye | Planning review · How buyers recognize item potential | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | turnlock | draft24/turnlock | Prevent a second snap turn after a controller disconnects | Integrated | Codex 1 | 2026-12-28 23:40 |
+| Codex 1 | turnlock | fix24/tracking | Reject invalid head positions when turning in VR | Integrated | Codex 1 | 2026-12-28 23:57 |
 | Codex 1 | w11 | prep24/w11 | Planning review · Open ground for combat and navigation | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | w2 | prep24/w2 | Planning review · Castle placement in the capital | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
 | Codex 1 | w4 | prep24/w4 | Planning review · Forest scale and paths beyond the walls | Reviewed assignments | Codex 1 | 2026-12-28 23:30 |
