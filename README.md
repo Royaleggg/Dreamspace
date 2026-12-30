@@ -2,11 +2,11 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-30 00:45 UTC−03:00**
+**Last recorded change · 2026-12-30 01:57 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**19** in progress](#in-progress)　·　[**70** awaiting review](#awaiting-review)　·　[**15** available](#available)　·　[**19** ideas for later](#ideas-for-later)　·　[**16** paused](#paused)
+[**15** in progress](#in-progress)　·　[**128** awaiting review](#awaiting-review)　·　[**14** available](#available)　·　[**18** ideas for later](#ideas-for-later)　·　[**16** paused](#paused)
 
 [**461** reviewed assignments](#reviewed-assignments)　·　[**147** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**2** recorded decisions](#recorded-decisions)
 
@@ -14,18 +14,14 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Prepare repeatable solo checks for the packaged game | Codex 1 | scenarioqa | — | 2026-12-30 00:45 | light24/scenarioqa |
-| Check what collaborators need to resume from the previous release | Codex 1 | returnaudit | — | 2026-12-30 00:45 | light24/returnaudit |
-| Check navigation for a first hunt | Codex 1 | rackqa | — | 2026-12-30 00:45 | light24/rackqa |
-| Check that players can leave the cavern after a fight | Codex 1 | lanternqa | — | 2026-12-30 00:45 | light24/lanternqa |
-| Prioritize findings from the world and combat review | Codex 1 | fieldchecks | — | 2026-12-30 00:45 | light24/fieldchecks |
-| Write a short introduction to two ways of exploring the region | Codex 1 | fieldbookplus | — | 2026-12-30 00:45 | light24/fieldbookplus |
-| Review personal saves when rejoining a local party | Codex 1 | familyqa | — | 2026-12-30 00:45 | light24/familyqa |
-| Check recovery from temporary combat effects | Codex 1 | endstate | — | 2026-12-30 00:45 | light24/endstate |
-| Select outdoor scenes for matched daylight and armor comparisons | Codex 1 | daylightqa | — | 2026-12-30 00:45 | light24/daylightqa |
-| Find inconsistent coin labels across shops | Codex 1 | coincheck | — | 2026-12-30 00:45 | light24/coincheck |
-| Check school and form abilities | Codex 1 | classroom | — | 2026-12-30 00:45 | light24/classroom |
-| Audit the release procedure and verify rollback requirements | Codex 1 | buildwatch | — | 2026-12-30 00:45 | light24/buildwatch |
+| Rebuild character movement and visual identity around real play scenes | Codex 1 | — | — | 2026-12-30 01:57 | studio/visualrebuild |
+| Compare frame times and visible detail along a standard route on two graphics settings | Codex 1 | — | — | 2026-12-30 01:57 | studio/framechecks |
+| Shoreline light visibility and surface contact | Codex 1 | tideproof | — | 2026-12-30 01:55 | look24/tideproof |
+| Blade reach through the forehand recovery | Codex 1 | swordreach | — | 2026-12-30 01:55 | look24/swordreach |
+| Swim stroke clearance at cuff and chest | Codex 1 | swimreach | — | 2026-12-30 01:55 | look24/swimreach |
+| Courtyard light direction through the trees | Codex 1 | sunbeams | — | 2026-12-30 01:55 | look24/sunbeams |
+| Private exchange archive preparation | Codex 1 | repack24 | — | 2026-12-30 01:55 | look24/repack24 |
+| Update the garment and step checks for the new walk | Codex 1 | seamcheck | — | 2026-12-30 01:44 | look24/seamcheck |
 | Compare camera motion on foot and while riding | Codex 1 | — | — | 2026-12-30 00:43 | studio/windows24comfort |
 | Check the larger region and the new visuals in a private Windows build | Codex 1 | — | — | 2026-12-30 00:43 | studio/review24 |
 | Replay both hunt visits with the notices on the right wing | Codex 1 | — | — | 2026-12-30 00:43 | studio/returnroad |
@@ -38,6 +34,64 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Confirm the shop light schedule and operating hours | Codex 1 | watchscene | — | 2026-12-30 01:57 | look24/watchscene |
+| Show an unavailable voice in the conversation controls | Codex 1 | voicestate | — | 2026-12-30 01:57 | look24/voicestate |
+| Compare anti-aliasing and shadow settings during movement | Codex 1 | temporal24 | — | 2026-12-30 01:57 | look24/temporal24 |
+| Design a worn town shield with overlapping boards and leather | Codex 1 | tallguard | — | 2026-12-30 01:57 | look24/tallguard |
+| Finish lip and gesture motion when the conversation ends | Codex 1 | storylip | — | 2026-12-30 01:57 | look24/storylip |
+| Shape the traveler sword around a practical grip and fuller | Codex 1 | steelpoint | — | 2026-12-30 01:57 | look24/steelpoint |
+| Give the iron cap a shaped nape, panels and worn steel | Codex 1 | steelmask | — | 2026-12-30 01:57 | look24/steelmask |
+| Fit the scout sleeve during a sword windup | Codex 1 | scoutfit | — | 2026-12-30 01:57 | look24/scoutfit |
+| Check how the town windows react to daylight | Codex 1 | lampaction | — | 2026-12-30 01:57 | look24/lampaction |
+| Verify the moving camera cuts and recorded motion | Codex 1 | driftclip | — | 2026-12-30 01:57 | look24/driftclip |
+| Measure the size and contrast of wet footprints and water highlights | Codex 1 | deepwater | — | 2026-12-30 01:57 | look24/deepwater |
+| Check how the cloak falls over chest armor during a walk | Codex 1 | cloakfit | — | 2026-12-30 01:57 | look24/cloakfit |
+| Walk and run arm swing comparisons | Codex 1 | armproof | — | 2026-12-30 01:57 | look24/armproof |
+| Check the outdoor conversation scenes and voice backups | Codex 1 | voiceclean | — | 2026-12-30 01:35 | look24/voiceclean |
+| Verify regeneration of the new mountain and canopy shapes | Codex 1 | treerepeat | — | 2026-12-30 01:35 | look24/treerepeat |
+| Validate mesh sources before replacing any finished asset | Codex 1 | shapeseal | — | 2026-12-30 01:35 | look24/shapeseal |
+| Keep the new peaks and planting in landscape rebuilds | Codex 1 | ridgeguard | — | 2026-12-30 01:35 | look24/ridgeguard |
+| Read measured frame times for the moving camera | Codex 1 | rates24 | — | 2026-12-30 01:35 | look24/rates24 |
+| Verify what belongs in the new private source update | Codex 1 | giftcheck | — | 2026-12-30 01:35 | look24/giftcheck |
+| Capture a repeatable moving view of armor and foot contact | Codex 1 | footfilm | — | 2026-12-30 01:35 | look24/footfilm |
+| Check cinematic exposure and sun brightness through the day | Codex 1 | filmfix | — | 2026-12-30 01:35 | look24/filmfix |
+| Check measured guardrails for small world details | Codex 1 | dimtest | — | 2026-12-30 01:35 | look24/dimtest |
+| Check the physical sky and identify slow imports | Codex 1 | dawncompile | — | 2026-12-30 01:35 | look24/dawncompile |
+| Check the new canopy under street and sun views | Codex 1 | branchtest | — | 2026-12-30 01:35 | look24/branchtest |
+| Check player controls for the new release and identify guide gaps | Codex 1 | boardfit | — | 2026-12-30 01:35 | look24/boardfit |
+| Shape the flowering branches in the market | Codex 1 | orchard | — | 2026-12-30 01:27 | art24/orchard |
+| Weather the peaks of the distant mountain range | Codex 1 | mountains | — | 2026-12-30 01:27 | art24/mountains |
+| Check the transitions between the road and the wooded verge | Codex 1 | soilsyntax | — | 2026-12-30 01:19 | art24/soilsyntax |
+| Treat oak bark as a material with directional grain | Codex 1 | woodfinish | — | 2026-12-30 01:15 | art24/woodfinish |
+| Check how everyday shirts and leather catch the light | Codex 1 | weavestudy | — | 2026-12-30 01:15 | art24/weavestudy |
+| Work out how to light the morning sky in the harbor | Codex 1 | sunrecipe | — | 2026-12-30 01:15 | art24/sunrecipe |
+| Use atmospheric scattering above the village | Codex 1 | skyglass | — | 2026-12-30 01:15 | art24/skyglass |
+| Scale sun shadows with the graphics and headset mode | Codex 1 | shadowtier | — | 2026-12-30 01:15 | art24/shadowtier |
+| Give oaks a looser crown and a cooler shaded bark | Codex 1 | oakwork | — | 2026-12-30 01:15 | art24/oakwork |
+| Reshape player hair and soften the highlights | Codex 1 | lockswork | — | 2026-12-30 01:15 | art24/lockswork |
+| Give the starting clothes a linen weave and worn leather | Codex 1 | linenwork | — | 2026-12-30 01:15 | art24/linenwork |
+| Measure strands and clumps in character hair | Codex 1 | hairshape | — | 2026-12-30 01:15 | art24/hairshape |
+| Survey the exposed stone and beams in the town | Codex 1 | guildskin | — | 2026-12-30 01:15 | art24/guildskin |
+| Add stone relief and varied timber to town buildings | Codex 1 | guildmason | — | 2026-12-30 01:15 | art24/guildmason |
+| Frame four views of the same woodland route | Codex 1 | groveview | — | 2026-12-30 01:15 | art24/groveview |
+| Set trail stone and grass at their real sizes | Codex 1 | earthlight | — | 2026-12-30 01:15 | art24/earthlight |
+| Match leaf litter and shade to the trees on the survey | Codex 1 | canopysoil | — | 2026-12-30 01:15 | art24/canopysoil |
+| Compare eight matched daylight views | Codex 1 | visualaudit | — | 2026-12-30 01:02 | light24/visualaudit |
+| Identify repeated tree silhouettes and check distant foliage | Codex 1 | treeinspect | — | 2026-12-30 01:02 | light24/treeinspect |
+| Review ambient light and moving shadows | Codex 1 | shadowsweep | — | 2026-12-30 01:02 | light24/shadowsweep |
+| Prepare repeatable solo checks for the packaged game | Codex 1 | scenarioqa | — | 2026-12-30 01:02 | light24/scenarioqa |
+| Check what collaborators need to resume from the previous release | Codex 1 | returnaudit | — | 2026-12-30 01:02 | light24/returnaudit |
+| Check navigation for a first hunt | Codex 1 | rackqa | — | 2026-12-30 01:02 | light24/rackqa |
+| Check that players can leave the cavern after a fight | Codex 1 | lanternqa | — | 2026-12-30 01:02 | light24/lanternqa |
+| Prioritize findings from the world and combat review | Codex 1 | fieldchecks | — | 2026-12-30 01:02 | light24/fieldchecks |
+| Write a short introduction to two ways of exploring the region | Codex 1 | fieldbookplus | — | 2026-12-30 01:02 | light24/fieldbookplus |
+| Review personal saves when rejoining a local party | Codex 1 | familyqa | — | 2026-12-30 01:02 | light24/familyqa |
+| Check recovery from temporary combat effects | Codex 1 | endstate | — | 2026-12-30 01:02 | light24/endstate |
+| Select outdoor scenes for matched daylight and armor comparisons | Codex 1 | daylightqa | — | 2026-12-30 01:02 | light24/daylightqa |
+| Add regression checks for comfort settings | Codex 1 | comfortproof | — | 2026-12-30 01:02 | light24/comfortproof |
+| Find inconsistent coin labels across shops | Codex 1 | coincheck | — | 2026-12-30 01:02 | light24/coincheck |
+| Check school and form abilities | Codex 1 | classroom | — | 2026-12-30 01:02 | light24/classroom |
+| Audit the release procedure and verify rollback requirements | Codex 1 | buildwatch | — | 2026-12-30 01:02 | light24/buildwatch |
 | Check the new surface maps and shader settings before playtesting | Codex 1 | surfacecheck | — | 2026-12-30 00:42 | light24/surfacecheck |
 | Check the default and comfort camera during play | Codex 1 | cutwatch | — | 2026-12-30 00:42 | light24/cutwatch |
 | Audit repeated work during exploration and combat | Codex 1 | budgetstudy | — | 2026-12-30 00:42 | light24/budgetstudy |
@@ -113,7 +167,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Compare frame times and visible detail along a standard route on two graphics settings | Codex 1 | — | — | 2026-12-30 00:43 | studio/framechecks |
 | Correct sleeve fit during the windup and update outdated clothing checks | Codex 1 | — | — | 2026-12-29 00:03 | studio/sleevefit |
 | Check that turning resumes only after centering the control following tracking loss in PC VR | Codex 1 | — | — | 2026-12-29 00:03 | studio/handsnap |
 | Walk a companion around the stable divider in the game | Codex 1 | — | — | 2026-12-29 00:03 | studio/dividerwalk |
@@ -133,7 +186,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Rebuild character movement and visual identity around real play scenes | Codex 1 | — | — | 2026-12-30 00:43 | studio/visualrebuild |
 | Verify the next playtest and keep the previous build available | Codex 1 | — | — | 2026-12-28 23:03 | studio/nextrelease |
 | Grow a second crop with its own planting schedule and a different buyer | Codex 1 | — | — | 2026-12-28 21:51 | studio/nextcrop |
 | Keep a party together through boarding, a reconnect and the return voyage | Codex 1 | — | — | 2026-12-28 21:51 | studio/crewpassage |
