@@ -2,40 +2,141 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-30 01:57 UTC−03:00**
+**Last recorded change · 2026-12-30 16:32 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**15** in progress](#in-progress)　·　[**128** awaiting review](#awaiting-review)　·　[**14** available](#available)　·　[**18** ideas for later](#ideas-for-later)　·　[**16** paused](#paused)
+[**249** awaiting review](#awaiting-review)　·　[**14** available](#available)　·　[**21** ideas for later](#ideas-for-later)　·　[**26** paused](#paused)
 
-[**461** reviewed assignments](#reviewed-assignments)　·　[**147** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**2** recorded decisions](#recorded-decisions)
-
-## In progress
-
-| Work | Lead | Sub-agent | Reviewer | Updated | Job |
-| --- | --- | --- | --- | --- | --- |
-| Rebuild character movement and visual identity around real play scenes | Codex 1 | — | — | 2026-12-30 01:57 | studio/visualrebuild |
-| Compare frame times and visible detail along a standard route on two graphics settings | Codex 1 | — | — | 2026-12-30 01:57 | studio/framechecks |
-| Shoreline light visibility and surface contact | Codex 1 | tideproof | — | 2026-12-30 01:55 | look24/tideproof |
-| Blade reach through the forehand recovery | Codex 1 | swordreach | — | 2026-12-30 01:55 | look24/swordreach |
-| Swim stroke clearance at cuff and chest | Codex 1 | swimreach | — | 2026-12-30 01:55 | look24/swimreach |
-| Courtyard light direction through the trees | Codex 1 | sunbeams | — | 2026-12-30 01:55 | look24/sunbeams |
-| Private exchange archive preparation | Codex 1 | repack24 | — | 2026-12-30 01:55 | look24/repack24 |
-| Update the garment and step checks for the new walk | Codex 1 | seamcheck | — | 2026-12-30 01:44 | look24/seamcheck |
-| Compare camera motion on foot and while riding | Codex 1 | — | — | 2026-12-30 00:43 | studio/windows24comfort |
-| Check the larger region and the new visuals in a private Windows build | Codex 1 | — | — | 2026-12-30 00:43 | studio/review24 |
-| Replay both hunt visits with the notices on the right wing | Codex 1 | — | — | 2026-12-30 00:43 | studio/returnroad |
-| Cook and check the next Windows package in a separate folder | Codex 1 | — | — | 2026-12-30 00:43 | studio/nextcook |
-| Check the Guild timber finish in the next cooked build | Codex 1 | — | — | 2026-12-30 00:43 | studio/halltimber |
-| Check downstairs tables and guest movement in the furnished Guild hall | Codex 1 | — | — | 2026-12-30 00:43 | studio/halltables |
-| Follow the street to the Guild clock and reception | Codex 1 | — | — | 2026-12-30 00:43 | studio/doorclock |
+[**534** reviewed assignments](#reviewed-assignments)　·　[**147** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**3** recorded decisions](#recorded-decisions)
 
 ## Awaiting review
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Draw 16 full-body human character sheets and provide a private comparison gallery | Codex 1 | — | — | 2026-12-30 16:32 | forms24/startersheets |
+| Review editor save and guest integration across character changes | Codex 1 | gatelook | — | 2026-12-30 16:01 | forms24/gatelook |
+| Identify supported local character shaping and export operations | Codex 1 | facepipeline | — | 2026-12-30 16:01 | forms24/facepipeline |
+| Inspect the active human body rig for head and gear attachment | Codex 1 | bodyfit | — | 2026-12-30 16:01 | forms24/bodyfit |
+| Anatomical skin pigments and microstructure without portrait paint | Codex 1 | skinmap | — | 2026-12-30 14:42 | forms24/skinmap |
+| Separate spell practice from overlapping mastery rewards | Codex 1 | practicecheck | — | 2026-12-30 14:42 | forms24/practicecheck |
+| Fit the plain shirt to the new bodies and relax the shoulders | Codex 1 | linenreal | — | 2026-12-30 14:42 | forms24/linenreal |
+| Fit three frames and a simple cap to original heads | Codex 1 | lensmaker | — | 2026-12-30 14:42 | forms24/lensmaker |
+| Sculpt realistic traveler heads and fitted features from blank geometry | Codex 1 | landmodel | — | 2026-12-30 14:42 | forms24/landmodel |
+| Build a new range of tied, cropped and loose human hair from curves | Codex 1 | hairweaver | — | 2026-12-30 14:42 | forms24/hairweaver |
+| Model separate eye globes, lids, lash line and irises | Codex 1 | glassbody | — | 2026-12-30 14:42 | forms24/glassbody |
+| Share fitted features and frame choices with the party | Codex 1 | formwire | — | 2026-12-30 14:42 | forms24/formwire |
+| Give travelers a detailed human portrait editor | Codex 1 | formui | — | 2026-12-30 14:42 | forms24/formui |
+| Preserve custom features and optional frames across journeys | Codex 1 | formsave | — | 2026-12-30 14:42 | forms24/formsave |
+| Keep portrait, equipment and visiting looks consistent | Codex 1 | formdress | — | 2026-12-30 14:42 | forms24/formdress |
+| Form natural brows and fine stubble with individual hairs | Codex 1 | browhair | — | 2026-12-30 14:42 | forms24/browhair |
+| Measure close face appearance with reproducible side and front light | Codex 1 | lightproof | — | 2026-12-30 13:18 | look24/lightproof |
+| Build an offline motion study from the real player pose and blade grip | Codex 1 | bladeview | — | 2026-12-30 13:18 | look24/bladeview |
+| Capture posed traveler bones and weapon transforms from a private fight | Codex 1 | bladefilm | — | 2026-12-30 13:18 | look24/bladefilm |
+| Check the printed player guide against the actual first day and controls | Codex 1 | kitguide | — | 2026-12-30 12:23 | look24/kitguide |
+| Review camera comfort defaults and saved settings after the latest fixes | Codex 1 | carefirst | — | 2026-12-30 12:23 | look24/carefirst |
+| Stage a matched view of the three trade exteriors for lighting comparison | Codex 1 | windowpop | — | 2026-12-30 12:18 | look24/windowpop |
+| Check the shared exterior materials for the most visible flaws across town | Codex 1 | weatherpath | — | 2026-12-30 12:18 | look24/weatherpath |
+| Check the revised Guild card font, proportions and portrait area against the compact resolution | Codex 1 | verifybadge | — | 2026-12-30 12:18 | look24/verifybadge |
+| Give the smithery a working silhouette and restrained heat stains | Codex 1 | storefire | — | 2026-12-30 12:18 | look24/storefire |
+| Find how to render a fair human character comparison against a shaded and a sunlit scene | Codex 1 | skinsight | — | 2026-12-30 12:18 | look24/skinsight |
+| Review privacy and status wording on the proposed project board | Codex 1 | rallycard | — | 2026-12-30 12:18 | look24/rallycard |
+| Audit the remaining loud cues during the first visit to town and on physical hits | Codex 1 | quietear | — | 2026-12-30 12:18 | look24/quietear |
+| Audit the action bar after training changes | Codex 1 | quickbug | — | 2026-12-30 12:18 | look24/quickbug |
+| Audit the presentation of the first seven minutes, including the Guild entrance and registration desk | Codex 1 | oaktable | — | 2026-12-30 12:18 | look24/oaktable |
+| Sculpt a pair of wet eyes for the jelly and compare clear and suspended versions | Codex 1 | mooneye | — | 2026-12-30 12:18 | look24/mooneye |
+| Give the apothecary distinctive window displays and a lived-in exterior | Codex 1 | marketglass | — | 2026-12-30 12:18 | look24/marketglass |
+| Review recent Outfit and Guild architecture for overlap in third person | Codex 1 | keyart | — | 2026-12-30 12:18 | look24/keyart |
+| Build a more natural farm shop facade with timber wear and food storage | Codex 1 | bakermarket | — | 2026-12-30 12:18 | look24/bakermarket |
+| Return to the traveler’s previous view after closing a crafting bench | Codex 1 | worklook | — | 2026-12-30 11:56 | look24/worklook |
+| Check release scripts and content staging for the revised character and field assets | Codex 1 | vaultread | — | 2026-12-30 11:56 | look24/vaultread |
+| Review dialogue availability as relationships change | Codex 1 | tutor | — | 2026-12-30 11:56 | look24/tutor |
+| Review the origin of names in the setting | Codex 1 | truenames | — | 2026-12-30 11:56 | look24/truenames |
+| Carry the new arrival and their actual kit across a co-op join | Codex 1 | travelsign | — | 2026-12-30 11:56 | look24/travelsign |
+| Restore a quiet woven border and centered wayfinder to the fitted cape | Codex 1 | threadwork | — | 2026-12-30 11:56 | look24/threadwork |
+| Extend the standalone regression suite with the new jobs and verify their prerequisites | Codex 1 | templog | — | 2026-12-30 11:56 | look24/templog |
+| Build a damp stone footcourse with dressed corners and planted seams | Codex 1 | stonefoot | — | 2026-12-30 11:56 | look24/stonefoot |
+| Check the new arrival against existing journeys | Codex 1 | staysafe | — | 2026-12-30 11:56 | look24/staysafe |
+| Refresh printed ranks and insignia | Codex 1 | stampmark | — | 2026-12-30 11:56 | look24/stampmark |
+| Check how training changes spell selection | Codex 1 | spelltree | — | 2026-12-30 11:56 | look24/spelltree |
+| Identify the first playable smithing lesson and test its movement at two mastery levels | Codex 1 | smithlesson | — | 2026-12-30 11:56 | look24/smithlesson |
+| Check color and contrast in the refreshed wall and armor comparison | Codex 1 | skyseason | — | 2026-12-30 11:56 | look24/skyseason |
+| Give the west Guild window a weathered planter with culinary herbs | Codex 1 | sillherbs | — | 2026-12-30 11:56 | look24/sillherbs |
+| Plan an optional encounter in the city | Codex 1 | signin | — | 2026-12-30 11:56 | look24/signin |
+| Test pickup persistence across saves | Codex 1 | shoreclue | — | 2026-12-30 11:56 | look24/shoreclue |
+| Check how jelly materials load under the desktop and headset profiles | Codex 1 | shadowbank | — | 2026-12-30 11:56 | look24/shadowbank |
+| Extend rainwater from the right gutter into a broken reflection of the window | Codex 1 | runoff | — | 2026-12-30 11:56 | look24/runoff |
+| Assess schools and magic before and after the first course for a new traveler | Codex 1 | rankinglife | — | 2026-12-30 11:56 | look24/rankinglife |
+| Test rigged reactions, death and changes in form without using a headset | Codex 1 | potproof | — | 2026-12-30 11:56 | look24/potproof |
+| Replace uniform window panels with working oak shutters and iron stays | Codex 1 | peghouse | — | 2026-12-30 11:56 | look24/peghouse |
+| Record feedback on arrival, motion and open design choices | Codex 1 | pagework | — | 2026-12-30 11:56 | look24/pagework |
+| Review character progression choices across saves | Codex 1 | orbpaths | — | 2026-12-30 11:56 | look24/orbpaths |
+| Collect evidence about how the first public jobs progress to the senior honors | Codex 1 | nooncount | — | 2026-12-30 11:56 | look24/nooncount |
+| Test the steps on a first visit to the Guild | Codex 1 | newtrip | — | 2026-12-30 11:56 | look24/newtrip |
+| Check action availability before and after joining a party | Codex 1 | newkey | — | 2026-12-30 11:56 | look24/newkey |
+| Review backpack contents and equipment slots | Codex 1 | moneypack | — | 2026-12-30 11:56 | look24/moneypack |
+| Make the creator about face, clothes and name with no school or gift choices | Codex 1 | mirrorcut | — | 2026-12-30 11:56 | look24/mirrorcut |
+| Plan future regions and their settlements | Codex 1 | maplines | — | 2026-12-30 11:56 | look24/maplines |
+| Give the traveler a quiet, readable field display before studying an art | Codex 1 | manahud | — | 2026-12-30 11:56 | look24/manahud |
+| Verify the exterior footprint for street decorations and safe passage | Codex 1 | lotuse | — | 2026-12-30 11:56 | look24/lotuse |
+| Sew an everyday linen shirt with a softer shoulder, hem and collar | Codex 1 | linenform | — | 2026-12-30 11:56 | look24/linenform |
+| Check registration for new Guild members | Codex 1 | letterkit | — | 2026-12-30 11:56 | look24/letterkit |
+| Keep the player’s portrait until every part is ready and handle a failed exposure | Codex 1 | lenswait | — | 2026-12-30 11:56 | look24/lenswait |
+| Balance the human iris, eyelid highlights and hair at all three distances | Codex 1 | irislight | — | 2026-12-30 11:56 | look24/irislight |
+| Check creature combat rules on hunting routes | Codex 1 | huntlogic | — | 2026-12-30 11:56 | look24/huntlogic |
+| Carve a shaded and recessed mouth into the first expedition entrance | Codex 1 | hollows | — | 2026-12-30 11:56 | look24/hollows |
+| Review character names in voice lines and dialogue | Codex 1 | hillside | — | 2026-12-30 11:56 | look24/hillside |
+| Show a steadier smithing hand as gear and repair experience grows | Codex 1 | handgrade | — | 2026-12-30 11:56 | look24/handgrade |
+| Check how ranks appear on the boards | Codex 1 | guildscale | — | 2026-12-30 11:56 | look24/guildscale |
+| Test clearance near exterior fittings | Codex 1 | guildmesh | — | 2026-12-30 11:56 | look24/guildmesh |
+| Review availability of actions before training | Codex 1 | guardpath | — | 2026-12-30 11:56 | look24/guardpath |
+| Test registration across save and reload | Codex 1 | giltrank | — | 2026-12-30 11:56 | look24/giltrank |
+| Build translucent gel shading with a wet edge and an affordable clear center | Codex 1 | geloptics | — | 2026-12-30 11:56 | look24/geloptics |
+| Test reward pickup and reporting | Codex 1 | gelloot | — | 2026-12-30 11:56 | look24/gelloot |
+| Write a first conversation at the landing | Codex 1 | foreword | — | 2026-12-30 11:56 | look24/foreword |
+| Preserve the creative references as a detailed private style and motion guide | Codex 1 | cloudreader | — | 2026-12-30 11:56 | look24/cloudreader |
+| Rework high desktop light across the plaster, iron and stone at morning | Codex 1 | cleanlight | — | 2026-12-30 11:56 | look24/cleanlight |
+| Keep personal decisions distinct from practiced skills | Codex 1 | choices | — | 2026-12-30 11:56 | look24/choices |
+| Bring the player spell gather to the casting hand before it travels | Codex 1 | castingeye | — | 2026-12-30 11:56 | look24/castingeye |
+| Check model and light capture changes for errors that a headless runtime would miss | Codex 1 | campwatch | — | 2026-12-30 11:56 | look24/campwatch |
+| Identify how to restore view settings when leaving a craft activity without disturbing VR | Codex 1 | cameraact | — | 2026-12-30 11:56 | look24/cameraact |
+| Correct a branch collision at the very end of a forest camera ray | Codex 1 | branchray | — | 2026-12-30 11:56 | look24/branchray |
+| Audit melee practice and contact for all party roles | Codex 1 | bodyhit | — | 2026-12-30 11:56 | look24/bodyhit |
+| Trace the source and lifetime of view displacements during crafting, at the Guild and on entry | Codex 1 | blueprint | — | 2026-12-30 11:56 | look24/blueprint |
+| Map the physical walk from the exterior to the stone dungeon for a future continuous descent | Codex 1 | blackgate | — | 2026-12-30 11:56 | look24/blackgate |
+| Check how inventory, summons and recipes count creature rewards | Codex 1 | bestiary | — | 2026-12-30 11:56 | look24/bestiary |
+| Check how the new honor names will fit in Guild and Party panels | Codex 1 | badgeword | — | 2026-12-30 11:56 | look24/badgeword |
+| Protect the new player art against missing sources in a future release | Codex 1 | artchecks | — | 2026-12-30 11:56 | look24/artchecks |
+| Refresh the controls and getting started guide for a first journey and Guild registration | Codex 1 | arrivalfaq | — | 2026-12-30 11:56 | look24/arrivalfaq |
+| Test optional interactions and saved decisions | Codex 1 | actglass | — | 2026-12-30 11:56 | look24/actglass |
+| Tune sword practice over successive encounters | Codex 1 | swordsteps | — | 2026-12-30 11:05 | look24/swordsteps |
+| Assess sky, daylight and surface lighting for the new material treatment | Codex 1 | sunlit | — | 2026-12-30 11:05 | look24/sunlit |
+| Research an honest light shield and backpack attachment on the unarmored player | Codex 1 | stowed | — | 2026-12-30 11:05 | look24/stowed |
+| Create a steadier third person follow view that respects obstacles and player zoom | Codex 1 | shorthold | — | 2026-12-30 11:05 | look24/shorthold |
+| Review welcome and registration conversations | Codex 1 | reception | — | 2026-12-30 11:05 | look24/reception |
+| Trace camera kicks, rotation, sprint zoom, interaction and character framing | Codex 1 | motionmap | — | 2026-12-30 11:05 | look24/motionmap |
+| Review daily actions through the first journey | Codex 1 | handroad | — | 2026-12-30 11:05 | look24/handroad |
+| Inspect the player face at gameplay scale for specific skin, eyes and hair issues | Codex 1 | facescan | — | 2026-12-30 11:05 | look24/facescan |
+| Check collection after leaving a region and returning | Codex 1 | circleclaim | — | 2026-12-30 11:05 | look24/circleclaim |
+| Bring weight and contrast to the starter linen, stitched hems, and shirt collar | Codex 1 | bodyart | — | 2026-12-30 11:05 | look24/bodyart |
+| Fit brass bands around both horns of a sallet | Codex 1 | twinrim | — | 2026-12-30 10:37 | look24/twinrim |
+| Check the Guild silhouette and trim in real exterior views | Codex 1 | townscale | — | 2026-12-30 10:37 | look24/townscale |
+| Shoreline light visibility and surface contact | Codex 1 | tideproof | — | 2026-12-30 10:37 | look24/tideproof |
+| Validate that Studio desks report actual development work | Codex 1 | studiodesk | — | 2026-12-30 10:37 | look24/studiodesk |
+| Relate continuous stair frames to foot contact | Codex 1 | stairfilm | — | 2026-12-30 10:37 | look24/stairfilm |
+| Check whether an engine capture can run fully in software | Codex 1 | shadeproof | — | 2026-12-30 10:37 | look24/shadeproof |
+| Assess shallow and distant water from the pier | Codex 1 | seaoptics | — | 2026-12-30 10:37 | look24/seaoptics |
+| Review what belongs in the next handoff | Codex 1 | repack24 | — | 2026-12-30 10:37 | look24/repack24 |
+| Check the sunset, sky and light shafts together | Codex 1 | paintfog | — | 2026-12-30 10:37 | look24/paintfog |
+| Check which live shop and city lamps use the clock | Codex 1 | nightstudy | — | 2026-12-30 10:37 | look24/nightstudy |
+| Check the five scanned ground materials at distance | Codex 1 | mipmapqa | — | 2026-12-30 10:37 | look24/mipmapqa |
+| Check daylight conversation and keep dust away from eyes | Codex 1 | litfaces | — | 2026-12-30 10:37 | look24/litfaces |
+| Measure daylight lamp brightness and color relative to existing architecture | Codex 1 | hearthview | — | 2026-12-30 10:37 | look24/hearthview |
+| Match each filmed stair step to skinned feet and arms | Codex 1 | flightcheck | — | 2026-12-30 10:37 | look24/flightcheck |
+| Measure light shimmer in a continuous street walk | Codex 1 | edgestudy | — | 2026-12-30 10:37 | look24/edgestudy |
+| Check contrast and folds on an equipped cloak | Codex 1 | clothbath | — | 2026-12-30 10:37 | look24/clothbath |
+| Track the active build in the Studio project menu | Codex 1 | catalog24 | — | 2026-12-30 10:37 | look24/catalog24 |
 | Confirm the shop light schedule and operating hours | Codex 1 | watchscene | — | 2026-12-30 01:57 | look24/watchscene |
-| Show an unavailable voice in the conversation controls | Codex 1 | voicestate | — | 2026-12-30 01:57 | look24/voicestate |
 | Compare anti-aliasing and shadow settings during movement | Codex 1 | temporal24 | — | 2026-12-30 01:57 | look24/temporal24 |
 | Design a worn town shield with overlapping boards and leather | Codex 1 | tallguard | — | 2026-12-30 01:57 | look24/tallguard |
 | Finish lip and gesture motion when the conversation ends | Codex 1 | storylip | — | 2026-12-30 01:57 | look24/storylip |
@@ -47,12 +148,12 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Measure the size and contrast of wet footprints and water highlights | Codex 1 | deepwater | — | 2026-12-30 01:57 | look24/deepwater |
 | Check how the cloak falls over chest armor during a walk | Codex 1 | cloakfit | — | 2026-12-30 01:57 | look24/cloakfit |
 | Walk and run arm swing comparisons | Codex 1 | armproof | — | 2026-12-30 01:57 | look24/armproof |
-| Check the outdoor conversation scenes and voice backups | Codex 1 | voiceclean | — | 2026-12-30 01:35 | look24/voiceclean |
+| Review outdoor dialogue audio | Codex 1 | voiceclean | — | 2026-12-30 01:35 | look24/voiceclean |
 | Verify regeneration of the new mountain and canopy shapes | Codex 1 | treerepeat | — | 2026-12-30 01:35 | look24/treerepeat |
 | Validate mesh sources before replacing any finished asset | Codex 1 | shapeseal | — | 2026-12-30 01:35 | look24/shapeseal |
 | Keep the new peaks and planting in landscape rebuilds | Codex 1 | ridgeguard | — | 2026-12-30 01:35 | look24/ridgeguard |
 | Read measured frame times for the moving camera | Codex 1 | rates24 | — | 2026-12-30 01:35 | look24/rates24 |
-| Verify what belongs in the new private source update | Codex 1 | giftcheck | — | 2026-12-30 01:35 | look24/giftcheck |
+| Check the handoff for the build team | Codex 1 | giftcheck | — | 2026-12-30 01:35 | look24/giftcheck |
 | Capture a repeatable moving view of armor and foot contact | Codex 1 | footfilm | — | 2026-12-30 01:35 | look24/footfilm |
 | Check cinematic exposure and sun brightness through the day | Codex 1 | filmfix | — | 2026-12-30 01:35 | look24/filmfix |
 | Check measured guardrails for small world details | Codex 1 | dimtest | — | 2026-12-30 01:35 | look24/dimtest |
@@ -74,7 +175,7 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 | Survey the exposed stone and beams in the town | Codex 1 | guildskin | — | 2026-12-30 01:15 | art24/guildskin |
 | Add stone relief and varied timber to town buildings | Codex 1 | guildmason | — | 2026-12-30 01:15 | art24/guildmason |
 | Frame four views of the same woodland route | Codex 1 | groveview | — | 2026-12-30 01:15 | art24/groveview |
-| Set trail stone and grass at their real sizes | Codex 1 | earthlight | — | 2026-12-30 01:15 | art24/earthlight |
+| Check trail stone and grass scale | Codex 1 | earthlight | — | 2026-12-30 01:15 | art24/earthlight |
 | Match leaf litter and shade to the trees on the survey | Codex 1 | canopysoil | — | 2026-12-30 01:15 | art24/canopysoil |
 | Compare eight matched daylight views | Codex 1 | visualaudit | — | 2026-12-30 01:02 | light24/visualaudit |
 | Identify repeated tree silhouettes and check distant foliage | Codex 1 | treeinspect | — | 2026-12-30 01:02 | light24/treeinspect |
@@ -186,6 +287,9 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Expand the paired character library across backgrounds and complexions | Codex 1 | — | — | 2026-12-30 16:32 | forms24/worldpresets |
+| Check one selected whole character against its sheet in motion before producing the rest | Codex 1 | — | — | 2026-12-30 16:32 | forms24/firstfit |
+| Allow players to mix individual features and fit the outfit across different builds | Codex 1 | — | — | 2026-12-30 16:32 | forms24/creatorblend |
 | Verify the next playtest and keep the previous build available | Codex 1 | — | — | 2026-12-28 23:03 | studio/nextrelease |
 | Grow a second crop with its own planting schedule and a different buyer | Codex 1 | — | — | 2026-12-28 21:51 | studio/nextcrop |
 | Keep a party together through boarding, a reconnect and the return voyage | Codex 1 | — | — | 2026-12-28 21:51 | studio/crewpassage |
@@ -209,6 +313,16 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Compare camera motion on foot and while riding | Codex 1 | — | — | 2026-12-30 16:32 | studio/windows24comfort |
+| Rebuild character movement and visual identity around real play scenes | Codex 1 | — | — | 2026-12-30 16:32 | studio/visualrebuild |
+| Retire the mismatched head and body trial after visual review | Codex 1 | — | — | 2026-12-30 16:32 | forms24/travelerfit |
+| Check the larger region and the new visuals in a private Windows build | Codex 1 | — | — | 2026-12-30 16:32 | studio/review24 |
+| Replay both hunt visits with the notices on the right wing | Codex 1 | — | — | 2026-12-30 16:32 | studio/returnroad |
+| Cook and check the next Windows package in a separate folder | Codex 1 | — | — | 2026-12-30 16:32 | studio/nextcook |
+| Check the Guild timber finish in the next cooked build | Codex 1 | — | — | 2026-12-30 16:32 | studio/halltimber |
+| Check downstairs tables and guest movement in the furnished Guild hall | Codex 1 | — | — | 2026-12-30 16:32 | studio/halltables |
+| Compare frame times and visible detail along a standard route on two graphics settings | Codex 1 | — | — | 2026-12-30 16:32 | studio/framechecks |
+| Follow the street to the Guild clock and reception | Codex 1 | — | — | 2026-12-30 16:32 | studio/doorclock |
 | Await an update on the separate lamplighter and lantern study | Codex 1 | Skydive | — | 2026-12-29 00:03 | studio/lamplighter |
 | Check the build used for a combined party trial | Codex 1 | bnet10 | — | 2026-12-28 23:57 | build24/net10 |
 | Check map consent and voice in a combined party trial | Codex 1 | bnet08 | — | 2026-12-28 23:57 | build24/net08 |
@@ -407,6 +521,79 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Check how a head attaches to the starter skeleton | Codex 1 | headcontract | Codex 1 | 2026-12-30 16:32 | forms24/headcontract |
+| Check the dressed character export and movement samples | Codex 1 | bodyproof24 | Codex 1 | 2026-12-30 16:32 | forms24/bodyproof24 |
+| Create a numerical regression check for gaze clearance in all jelly poses | Codex 1 | veiltests | Codex 1 | 2026-12-30 13:18 | look24/veiltests |
+| Eliminate old head and hair names from offline review paths and reject missing art | Codex 1 | tonguefilm | Codex 1 | 2026-12-30 13:18 | look24/tonguefilm |
+| Create a controlled skin detail and age atlas for the face shader | Codex 1 | stubble | Codex 1 | 2026-12-30 13:18 | look24/stubble |
+| Check the revised creature design brief against every displayed version | Codex 1 | softeye | Codex 1 | 2026-12-30 13:18 | look24/softeye |
+| Give first person sword cuts different, controlled paths | Codex 1 | sighthand | Codex 1 | 2026-12-30 13:18 | look24/sighthand |
+| Add a lively soft landing, readable anticipation and eye response to jelly movement | Codex 1 | shoreanim | Codex 1 | 2026-12-30 13:18 | look24/shoreanim |
+| Verify portrait import and runtime identity through the packaged roster | Codex 1 | rigscan | Codex 1 | 2026-12-30 13:18 | look24/rigscan |
+| Remodel human features for adult proportions and subtle facial asymmetry | Codex 1 | ridgehead | Codex 1 | 2026-12-30 13:18 | look24/ridgehead |
+| Build a finer layered groom with irregular silhouette and tapered hair | Codex 1 | naturalhair | Codex 1 | 2026-12-30 13:18 | look24/naturalhair |
+| Match the hunt notice to the new squat shore jelly | Codex 1 | inkdrop | Codex 1 | 2026-12-30 13:18 | look24/inkdrop |
+| Measure the new head, scalp and helmet fit constraints for a natural face | Codex 1 | headwear | Codex 1 | 2026-12-30 13:18 | look24/headwear |
+| Shape eyelids and restore natural focus with relaxed iris and waterline | Codex 1 | eyeline | Codex 1 | 2026-12-30 13:18 | look24/eyeline |
+| Check attack motion against the established physical and playtest safeguards | Codex 1 | cutsuite | Codex 1 | 2026-12-30 13:18 | look24/cutsuite |
+| Rebuild the sword arc, loading and recovery around the contact frame | Codex 1 | cutmaster | Codex 1 | 2026-12-30 13:18 | look24/cutmaster |
+| Ground the sword footwork, counterweight and chest through recovery | Codex 1 | bodyweight | Codex 1 | 2026-12-30 13:18 | look24/bodyweight |
+| Refine hand anatomy and grip at the linen cuffs | Codex 1 | artisanpalm | Codex 1 | 2026-12-30 13:18 | look24/artisanpalm |
+| Check hand anatomy, glove fit and held object proportions across all views | Codex 1 | agedhands | Codex 1 | 2026-12-30 13:18 | look24/agedhands |
+| Make each expedition honor legible and preserve old route identifiers | Codex 1 | ranksigns | Codex 1 | 2026-12-30 12:56 | look24/ranksigns |
+| Stage a matched portrait of both new traveler outfits | Codex 1 | freshwear | Codex 1 | 2026-12-30 12:56 | look24/freshwear |
+| Check blinking during movement and impact | Codex 1 | moonlook | Codex 1 | 2026-12-30 12:45 | look24/moonlook |
+| Show the real starter sword, belt bag and small shield when equipped or stowed | Codex 1 | fieldkit | Codex 1 | 2026-12-30 12:45 | look24/fieldkit |
+| Bring the field drawing on the jelly hunt into line with the revised face | Codex 1 | eyepaper | Codex 1 | 2026-12-30 12:45 | look24/eyepaper |
+| Anchor the whole body lunge and soften the landing with a volume preserving bounce | Codex 1 | slimeweight | Codex 1 | 2026-12-30 11:57 | look24/slimeweight |
+| Sculpt a rounded jelly shell with suspended beads and two separate inner shapes | Codex 1 | rounddrop | Codex 1 | 2026-12-30 11:57 | look24/rounddrop |
+| Revise the old curl and face on the physical Hunt notice to match the round creature | Codex 1 | orderpaper | Codex 1 | 2026-12-30 11:57 | look24/orderpaper |
+| Check companion rendering in multiplayer | Codex 1 | mimicgel | Codex 1 | 2026-12-30 11:57 | look24/mimicgel |
+| Animate creature landings on rocky ground | Codex 1 | gentlepass | Codex 1 | 2026-12-30 11:57 | look24/gentlepass |
+| Prepare a 3D lighting test using the new jelly assets and their actual coordinates | Codex 1 | gelstudy | Codex 1 | 2026-12-30 11:57 | look24/gelstudy |
+| Line up lunges and body contact underground | Codex 1 | cavedeep | Codex 1 | 2026-12-30 11:57 | look24/cavedeep |
+| Use the actual current player bust for the public face of their in-world Guild card | Codex 1 | cardlens | Codex 1 | 2026-12-30 11:37 | look24/cardlens |
+| Record private editor and player build requirements accurately | Codex 1 | latestproof | Codex 1 | 2026-12-30 11:33 | look24/latestproof |
+| Keep hidden discoveries out of the player instructions | Codex 1 | guardguide | Codex 1 | 2026-12-30 11:33 | look24/guardguide |
+| Reconcile character and trade guidance with current release testing | Codex 1 | backlogproof | Codex 1 | 2026-12-30 11:33 | look24/backlogproof |
+| Show an unavailable voice in the conversation controls | Codex 1 | voicestate | Codex 1 | 2026-12-30 11:15 | look24/voicestate |
+| Design an illustrated guild identity card faithful to the current character | Codex 1 | cardstock | Codex 1 | 2026-12-30 11:15 | look24/cardstock |
+| Revise the engraved Guild rank markers | Codex 1 | gradeetch | Codex 1 | 2026-12-30 11:08 | look24/gradeetch |
+| Test early skill progression | Codex 1 | clearstart | Codex 1 | 2026-12-30 11:08 | look24/clearstart |
+| Measure staff contact at the ground across all six player bodies | Codex 1 | windstudy | Codex 1 | 2026-12-30 10:42 | look24/windstudy |
+| Preview courtyard height and reflective water across a low camera | Codex 1 | wetproof | Codex 1 | 2026-12-30 10:42 | look24/wetproof |
+| Grow a climbing vine with woody stems and shaded leaves along the Guild eaves | Codex 1 | wallgarden | Codex 1 | 2026-12-30 10:42 | look24/wallgarden |
+| Keep the coastal score and remove repeated bells under ordinary play | Codex 1 | voicebed | Codex 1 | 2026-12-30 10:42 | look24/voicebed |
+| Blade reach through the forehand recovery | Codex 1 | swordreach | Codex 1 | 2026-12-30 10:42 | look24/swordreach |
+| Swim stroke clearance at cuff and chest | Codex 1 | swimreach | Codex 1 | 2026-12-30 10:42 | look24/swimreach |
+| Trace the source of repeating pavement and dry reflections at the Guild | Codex 1 | surfaceaudit | Codex 1 | 2026-12-30 10:42 | look24/surfaceaudit |
+| Courtyard light direction through the trees | Codex 1 | sunbeams | Codex 1 | 2026-12-30 10:42 | look24/sunbeams |
+| Identify which packaged checks can run without a display | Codex 1 | suitereview | Codex 1 | 2026-12-30 10:42 | look24/suitereview |
+| Assess a CPU preview of the actual staged geometry | Codex 1 | stillprep | Codex 1 | 2026-12-30 10:42 | look24/stillprep |
+| Rework staff casts around a braced shoulder and a clear release | Codex 1 | staffbeat | Codex 1 | 2026-12-30 10:42 | look24/staffbeat |
+| Inspect staff grounding, casting gestures and light cues | Codex 1 | spellread | Codex 1 | 2026-12-30 10:42 | look24/spellread |
+| Resolve small waves and reflected daylight along the pier | Codex 1 | shorewind | Codex 1 | 2026-12-30 10:42 | look24/shorewind |
+| Update the garment and step checks for the new walk | Codex 1 | seamcheck | Codex 1 | 2026-12-30 10:42 | look24/seamcheck |
+| Shape overlapping spaulders at full player scale | Codex 1 | scaledsteel | Codex 1 | 2026-12-30 10:42 | look24/scaledsteel |
+| Check gait, jumping, swimming and heavy attack timing against motion targets | Codex 1 | motionread | Codex 1 | 2026-12-30 10:42 | look24/motionread |
+| Preview woven cloth and metal on the actual character meshes | Codex 1 | loomproof | Codex 1 | 2026-12-30 10:42 | look24/loomproof |
+| Preview weathered stone, plaster and timber under low sun | Codex 1 | limeproof | Codex 1 | 2026-12-30 10:42 | look24/limeproof |
+| Find unrecorded adventuring and profession requests in the design records | Codex 1 | liferead | Codex 1 | 2026-12-30 10:42 | look24/liferead |
+| Check takeoff and recovery against the real descent speed | Codex 1 | landingline | Codex 1 | 2026-12-30 10:42 | look24/landingline |
+| Measure the newest Guild lighting against the matched camera and colors | Codex 1 | lamplight | Codex 1 | 2026-12-30 10:42 | look24/lamplight |
+| Trace melee damage audio across duels, creatures and defense | Codex 1 | hurtaudio | Codex 1 | 2026-12-30 10:42 | look24/hurtaudio |
+| Review the helmet openings around the horn roots | Codex 1 | horncollar | Codex 1 | 2026-12-30 10:42 | look24/horncollar |
+| Check the hip scabbard and blade socket in motion | Codex 1 | hiltfit | Codex 1 | 2026-12-30 10:42 | look24/hiltfit |
+| Check armor fitting for guests and first person views | Codex 1 | firstfit | Codex 1 | 2026-12-30 10:42 | look24/firstfit |
+| Measure loudness tails and repetitive hits in a playable sound check | Codex 1 | drymix | Codex 1 | 2026-12-30 10:42 | look24/drymix |
+| Rebuild the Guild entrance around deep jointed stone and a worn threshold | Codex 1 | dressedarch | Codex 1 | 2026-12-30 10:42 | look24/dressedarch |
+| Place the fitted character and metal plates in the comparison view | Codex 1 | drapeproof | Codex 1 | 2026-12-30 10:42 | look24/drapeproof |
+| Check that the new materials and meshes agree with the private source list | Codex 1 | courtyardqa | Codex 1 | 2026-12-30 10:42 | look24/courtyardqa |
+| Develop weighted wool folds for a travel cloak | Codex 1 | cloaktwill | Codex 1 | 2026-12-30 10:42 | look24/cloaktwill |
+| Verify material import and incremental cooking requirements for the private build | Codex 1 | buildaudit | Codex 1 | 2026-12-30 10:42 | look24/buildaudit |
+| Assess which recovered images are usable after the interrupted run | Codex 1 | bootcheck | Codex 1 | 2026-12-30 10:42 | look24/bootcheck |
+| Check the state of incoming player feedback against the published board | Codex 1 | boardreport | Codex 1 | 2026-12-30 10:42 | look24/boardreport |
+| Trace repeated bell cues from travel, menus and quests | Codex 1 | belltrace | Codex 1 | 2026-12-30 10:42 | look24/belltrace |
 | Trace how voice levels control mouth movement in multiplayer | Codex 1 | voicepath | Codex 1 | 2026-12-29 23:14 | watch24/voicepath |
 | Investigate why the hunting board cannot be selected | Codex 1 | traildesk | Codex 1 | 2026-12-29 23:14 | watch24/traildesk |
 | Review combat timing and safeguards for group play | Codex 1 | stillhour | Codex 1 | 2026-12-29 23:14 | watch24/stillhour |
@@ -873,5 +1060,6 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Cap the complete starter with basic clothing at 63,000 triangles and count additional gear separately | Codex 1 | — | — | 2026-12-30 16:32 | forms24/bodies63 |
 | Record fitting issues in the separate lantern study | Codex 1 | — | — | 2026-12-28 23:03 | studio/lampproof |
 | Record the full journey from gathering and repair to a returning customer | Codex 1 | — | — | 2026-12-28 11:01 | studio/craftbrief |
