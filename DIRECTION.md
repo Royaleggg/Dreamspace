@@ -15,6 +15,12 @@ A tailor can put someone to work. A guard can make a delivery safer. A cook can 
 - Build lasting relationships with people and animals. Recognize shared milestones only when a common record can prove them fairly. Keep private identities private.
 - Let a player give feedback through a resident or a menu, with a private preview and control over what they send. This is a proposal. No automatic reporting service is running.
 
+## The next visual pass
+
+Start on a road in the shade. Walk into the light, speak to someone and follow a trail out of town. You should be able to see which stones are wet, where a sword has been sharpened and when a person catches your eye. Judge movement and the view from inside the character as carefully as a still picture. The present look can change.
+
+Keep the street readable on a modest computer. Higher settings can add softer light, finer surface detail and reflections. Check them along the same route. Offer a steady view and keep headset comfort separate from desktop effects.
+
 ## How we judge a feature
 
 Play it in an ordinary save. Try something unexpected. Come back another day. Check what changed, who noticed and whether the player can see the difference. Verify on modest hardware as well as higher settings. Only put a feature in release notes once it has passed its relevant checks.
