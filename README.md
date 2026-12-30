@@ -24,6 +24,10 @@ This playtest also revisits stonework, cloth and the way a walk comes to a stop.
 
 Shared world history, other kingdoms and a public online service are longer-term goals. [See the direction](DIRECTION.md).
 
+## In development
+
+The next private build brings more space to the Guild and the roads beyond town. We’re testing whether a newcomer can find a hunt, follow the trail and bring back proof without a guide. The same walk gives us a way to compare camera movement, faces, armor and the way light catches a wet street. Follow the [work in progress](JOBS.md#in-progress).
+
 ## Join a playtest
 
 [Ask the owner for a place](https://github.com/Royaleggg/Dreamspace/issues/new?title=Playtest%20request). Tell [@Royaleggg](https://github.com/Royaleggg) whether you’d like to try solo play, a party or PC VR. Requests may be public. Keep email addresses, invitations, friend codes and other personal details out of them.

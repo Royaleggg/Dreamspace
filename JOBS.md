@@ -2,23 +2,120 @@
 
 [Jobs](JOBS.md) · [People](WORKERS.md) · [History](HISTORY.md) · [Direction](DIRECTION.md) · [Team rules](AGENTS.md)
 
-**Last recorded change · 2026-12-29 00:11 UTC−03:00**
+**Last recorded change · 2026-12-30 00:45 UTC−03:00**
 
 This page is a snapshot. An assigned helper may have returned since the last update. The lead integrates the work. Reviewed research or artwork can precede a playable feature.
 
-[**17** available](#available)　·　[**21** ideas for later](#ideas-for-later)　·　[**16** paused](#paused)
+[**19** in progress](#in-progress)　·　[**70** awaiting review](#awaiting-review)　·　[**15** available](#available)　·　[**19** ideas for later](#ideas-for-later)　·　[**16** paused](#paused)
 
-[**447** reviewed assignments](#reviewed-assignments)　·　[**146** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**2** recorded decisions](#recorded-decisions)
+[**461** reviewed assignments](#reviewed-assignments)　·　[**147** integrated](#integrated)　·　[**20** playable builds](#playable-builds)　·　[**2** recorded decisions](#recorded-decisions)
+
+## In progress
+
+| Work | Lead | Sub-agent | Reviewer | Updated | Job |
+| --- | --- | --- | --- | --- | --- |
+| Prepare repeatable solo checks for the packaged game | Codex 1 | scenarioqa | — | 2026-12-30 00:45 | light24/scenarioqa |
+| Check what collaborators need to resume from the previous release | Codex 1 | returnaudit | — | 2026-12-30 00:45 | light24/returnaudit |
+| Check navigation for a first hunt | Codex 1 | rackqa | — | 2026-12-30 00:45 | light24/rackqa |
+| Check that players can leave the cavern after a fight | Codex 1 | lanternqa | — | 2026-12-30 00:45 | light24/lanternqa |
+| Prioritize findings from the world and combat review | Codex 1 | fieldchecks | — | 2026-12-30 00:45 | light24/fieldchecks |
+| Write a short introduction to two ways of exploring the region | Codex 1 | fieldbookplus | — | 2026-12-30 00:45 | light24/fieldbookplus |
+| Review personal saves when rejoining a local party | Codex 1 | familyqa | — | 2026-12-30 00:45 | light24/familyqa |
+| Check recovery from temporary combat effects | Codex 1 | endstate | — | 2026-12-30 00:45 | light24/endstate |
+| Select outdoor scenes for matched daylight and armor comparisons | Codex 1 | daylightqa | — | 2026-12-30 00:45 | light24/daylightqa |
+| Find inconsistent coin labels across shops | Codex 1 | coincheck | — | 2026-12-30 00:45 | light24/coincheck |
+| Check school and form abilities | Codex 1 | classroom | — | 2026-12-30 00:45 | light24/classroom |
+| Audit the release procedure and verify rollback requirements | Codex 1 | buildwatch | — | 2026-12-30 00:45 | light24/buildwatch |
+| Compare camera motion on foot and while riding | Codex 1 | — | — | 2026-12-30 00:43 | studio/windows24comfort |
+| Check the larger region and the new visuals in a private Windows build | Codex 1 | — | — | 2026-12-30 00:43 | studio/review24 |
+| Replay both hunt visits with the notices on the right wing | Codex 1 | — | — | 2026-12-30 00:43 | studio/returnroad |
+| Cook and check the next Windows package in a separate folder | Codex 1 | — | — | 2026-12-30 00:43 | studio/nextcook |
+| Check the Guild timber finish in the next cooked build | Codex 1 | — | — | 2026-12-30 00:43 | studio/halltimber |
+| Check downstairs tables and guest movement in the furnished Guild hall | Codex 1 | — | — | 2026-12-30 00:43 | studio/halltables |
+| Follow the street to the Guild clock and reception | Codex 1 | — | — | 2026-12-30 00:43 | studio/doorclock |
+
+## Awaiting review
+
+| Work | Lead | Sub-agent | Reviewer | Updated | Job |
+| --- | --- | --- | --- | --- | --- |
+| Check the new surface maps and shader settings before playtesting | Codex 1 | surfacecheck | — | 2026-12-30 00:42 | light24/surfacecheck |
+| Check the default and comfort camera during play | Codex 1 | cutwatch | — | 2026-12-30 00:42 | light24/cutwatch |
+| Audit repeated work during exploration and combat | Codex 1 | budgetstudy | — | 2026-12-30 00:42 | light24/budgetstudy |
+| Test a shallow water light pattern and keep dry land unaffected | Codex 1 | tidelight | — | 2026-12-30 00:39 | light24/tidelight |
+| Review skin, hair and eye shading across character choices | Codex 1 | portraitlight | — | 2026-12-30 00:39 | light24/portraitlight |
+| Measure arm motion in the same frames as stair contact | Codex 1 | armwalk | — | 2026-12-30 00:39 | light24/armwalk |
+| Distinguish polished metal from matte leather on armour | Codex 1 | smithlight | — | 2026-12-30 00:25 | light24/smithlight |
+| Tune afternoon light and reflections across graphics settings | Codex 1 | goldenhour | — | 2026-12-30 00:25 | light24/goldenhour |
+| Create worn stone paving with damp joints | Codex 1 | courtyard | — | 2026-12-30 00:25 | light24/courtyard |
+| Plan a comparison route for visuals and animation | Codex 1 | immersive_guide | — | 2026-12-30 00:13 | light24/immersive_guide |
+| Check field guides against current controls and locations | Codex 1 | showcase | — | 2026-12-30 00:08 | field24/showcase |
+| Set up a playable encounter along a mountain route | Codex 1 | cavestage | — | 2026-12-30 00:08 | route24/cavestage |
+| Test encounters and rewards from both cave approaches | Codex 1 | cavereview | — | 2026-12-30 00:08 | route24/cavereview |
+| Check camera settings and on-screen labels in the desktop interface | Codex 1 | workaudit | — | 2026-12-29 23:49 | read24/workaudit |
+| Check weapon effects per character and mana use before attacks | Codex 1 | wirecheck | — | 2026-12-29 23:49 | fix24/wirecheck |
+| Measure accessible terrain and test the full walking route | Codex 1 | wilderness | — | 2026-12-29 23:49 | terrain24/wilderness |
+| Check tracked input and mute voice when the game loses focus | Codex 1 | voicegate | — | 2026-12-29 23:49 | route24/voicegate |
+| Check voice levels, privacy and fade-outs during scene changes | Codex 1 | voicecheck | — | 2026-12-29 23:49 | field24/voicecheck |
+| Independently check offline tests and older save compatibility | Codex 1 | uppercheck | — | 2026-12-29 23:49 | fix24/uppercheck |
+| Review rank progression across different activities | Codex 1 | timingcheck | — | 2026-12-29 23:49 | route24/timingcheck |
+| Plan tests for combat, notices, camera movement and speech animation | Codex 1 | testguide | — | 2026-12-29 23:49 | read24/testguide |
+| Test notice placement and clearance on the hunting board | Codex 1 | targetqa | — | 2026-12-29 23:49 | field24/targetqa |
+| Test both camera views aboard a ship | Codex 1 | steadytest | — | 2026-12-29 23:49 | fix24/steadytest |
+| Test combat, puzzles and group play in the revised dungeon layout | Codex 1 | soundcheck | — | 2026-12-29 23:49 | terrain24/soundcheck |
+| Build a continuous cave entrance and interior | Codex 1 | rockroof | — | 2026-12-29 23:49 | terrain24/rockroof |
+| Match the combat timer display to the remaining duration | Codex 1 | ringwork | — | 2026-12-29 23:49 | route24/ringwork |
+| Review the material import plan for streets and hills | Codex 1 | relieflab | — | 2026-12-29 23:49 | route24/relieflab |
+| Move starter hunts to the board and keep completion at the desk | Codex 1 | redrack | — | 2026-12-29 23:49 | fix24/redrack |
+| Reroute the lane behind the expanded guild hall | Codex 1 | rearpath | — | 2026-12-29 23:49 | terrain24/rearpath |
+| Fit the two starter notices on the right wing of the hunting board | Codex 1 | printer | — | 2026-12-29 23:49 | field24/printer |
+| Place starter notices and test the routes to their targets | Codex 1 | pinpaper | — | 2026-12-29 23:49 | fix24/pinpaper |
+| Plan encounters and rewards along a continuous route | Codex 1 | passageplan | — | 2026-12-29 23:49 | fix24/passageplan |
+| Test group visits and save separation in the expanded region | Codex 1 | partycheck | — | 2026-12-29 23:49 | route24/partycheck |
+| Distinguish walking routes on the regional map | Codex 1 | mapfeature | — | 2026-12-29 23:49 | fix24/mapfeature |
+| Summarize playtest feedback and goals for the expanded region | Codex 1 | livememo | — | 2026-12-29 23:49 | read24/livememo |
+| Review job availability and how players accept work at the desk | Codex 1 | jobgate | — | 2026-12-29 23:49 | read24/jobgate |
+| Check solo rewards for duplication and save compatibility | Codex 1 | historyqa | — | 2026-12-29 23:49 | read24/historyqa |
+| Connect new walking paths while preserving existing landmarks | Codex 1 | highlands | — | 2026-12-29 23:49 | terrain24/highlands |
+| Check terrain preparation and packaged assets before rebuilding | Codex 1 | harbormemory | — | 2026-12-29 23:49 | fix24/harbormemory |
+| Add optional vibration for tracked controller contact | Codex 1 | haptics | — | 2026-12-29 23:49 | terrain24/haptics |
+| Test early progression through hunts and mixed activities | Codex 1 | handoff | — | 2026-12-29 23:49 | field24/handoff |
+| Extend the guild hall roof and arrange downstairs seating | Codex 1 | hallwright | — | 2026-12-29 23:49 | terrain24/hallwright |
+| Document rank progression and dungeon route tests | Codex 1 | guildnote | — | 2026-12-29 23:49 | read24/guildnote |
+| Update navigation and collision across the countryside and hall | Codex 1 | groundgrid | — | 2026-12-29 23:49 | terrain24/groundgrid |
+| Check camp boundaries and saves in the expanded region | Codex 1 | fieldsize | — | 2026-12-29 23:49 | terrain24/fieldsize |
+| Explain camera stability and manual views in settings and help | Codex 1 | fieldkeys | — | 2026-12-29 23:49 | route24/fieldkeys |
+| Explain the controls and where new players can find work | Codex 1 | fieldbook | — | 2026-12-29 23:49 | read24/fieldbook |
+| Test access to seating, aisles and the terrace | Codex 1 | dinnertest | — | 2026-12-29 23:49 | terrain24/dinnertest |
+| Update developer guidance on risks, limits and recovery | Codex 1 | corerules | — | 2026-12-29 23:49 | read24/corerules |
+| Test accepting multiple hunts and returning to the desk | Codex 1 | claimdemo | — | 2026-12-29 23:49 | fix24/claimdemo |
+| Expand the regional map and keep player and location markers aligned | Codex 1 | chartgrid | — | 2026-12-29 23:49 | terrain24/chartgrid |
+| Design a cave combat area and return route | Codex 1 | cavecover | — | 2026-12-29 23:49 | fix24/cavecover |
+| Test optional equipment effects and combat abilities on a new character | Codex 1 | borrowed | — | 2026-12-29 23:49 | field24/borrowed |
+| Animate speech from existing voice levels and handle silence | Codex 1 | voicepath | — | 2026-12-29 23:16 | forge24/voicepath |
+| Align the hunting board prompt with the notices and test repeat visits | Codex 1 | traildesk | — | 2026-12-29 23:16 | forge24/traildesk |
+| Add a timed combat ability and limit its effects to eligible targets | Codex 1 | stillhour | — | 2026-12-29 23:16 | forge24/stillhour |
+| Steady the combat camera and keep the selected view when zooming | Codex 1 | steadylens | — | 2026-12-29 23:16 | forge24/steadylens |
+| Identify duplicate test builds and preserve recovery options | Codex 1 | stages | — | 2026-12-29 23:16 | terrain24/stages |
+| List accepted jobs in the journal and mark the hunting board on the map | Codex 1 | sheetcheck | — | 2026-12-29 23:16 | forge24/sheetcheck |
+| Test older character saves with the new progression rules | Codex 1 | saveaudit | — | 2026-12-29 23:16 | forge24/saveaudit |
+| Revise promotion requirements and preserve earned ranks | Codex 1 | rungcheck | — | 2026-12-29 23:16 | forge24/rungcheck |
+| Adjust ground floor seating and collision in the guild hall | Codex 1 | roomfit | — | 2026-12-29 23:16 | forge24/roomfit |
+| Give separate characters distinct names | Codex 1 | nameaudit | — | 2026-12-29 23:16 | forge24/nameaudit |
+| Keep the hand aligned with a moving pet | Codex 1 | kindhand | — | 2026-12-29 23:16 | forge24/kindhand |
+| Align sword swings with contact and smooth consecutive strikes | Codex 1 | gripstudy | — | 2026-12-29 23:16 | forge24/gripstudy |
+| Add optional equipment effects that players can reverse | Codex 1 | gearpath | — | 2026-12-29 23:16 | forge24/gearpath |
+| Separate combat and puzzle routes in dungeons | Codex 1 | floorfind | — | 2026-12-29 23:16 | forge24/floorfind |
+| Plan an expanded region with a continuous walking route | Codex 1 | cavemap | — | 2026-12-29 23:16 | forge24/cavemap |
+| Add character compatibility and skill checks to offline tests | Codex 1 | carryover | — | 2026-12-29 23:16 | terrain24/carryover |
+| Assess lossless storage options for visual test records | Codex 1 | captureaudit | — | 2026-12-29 23:16 | terrain24/captureaudit |
 
 ## Available
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Resolve the remaining hunt test failure and retry both visits | Codex 1 | — | — | 2026-12-29 00:11 | studio/returnroad |
+| Compare frame times and visible detail along a standard route on two graphics settings | Codex 1 | — | — | 2026-12-30 00:43 | studio/framechecks |
 | Correct sleeve fit during the windup and update outdated clothing checks | Codex 1 | — | — | 2026-12-29 00:03 | studio/sleevefit |
 | Check that turning resumes only after centering the control following tracking loss in PC VR | Codex 1 | — | — | 2026-12-29 00:03 | studio/handsnap |
-| Check the Guild timber finish in the next cooked build | Codex 1 | — | — | 2026-12-29 00:03 | studio/halltimber |
-| Expand the connected Guild ground floor and fit the terrain and rear path around it | Codex 1 | — | — | 2026-12-29 00:03 | studio/groundroute |
 | Walk a companion around the stable divider in the game | Codex 1 | — | — | 2026-12-29 00:03 | studio/dividerwalk |
 | Restart the full game and return to the shop after each bargaining outcome | Codex 1 | — | — | 2026-12-28 23:57 | studio/restartsale |
 | Check the kitchen grip and tracking recovery with a physical controller in VR | Codex 1 | — | — | 2026-12-28 23:03 | studio/vrgrip |
@@ -36,10 +133,8 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
-| Move tables and diners downstairs once the Guild floor and rear path are ready | Codex 1 | — | — | 2026-12-29 00:03 | studio/halltables |
-| After the expansion, follow the street route to the interior clock and reception | Codex 1 | — | — | 2026-12-29 00:03 | studio/doorclock |
+| Rebuild character movement and visual identity around real play scenes | Codex 1 | — | — | 2026-12-30 00:43 | studio/visualrebuild |
 | Verify the next playtest and keep the previous build available | Codex 1 | — | — | 2026-12-28 23:03 | studio/nextrelease |
-| Cook and check the next Windows package in a separate folder | Codex 1 | — | — | 2026-12-28 23:03 | studio/nextcook |
 | Grow a second crop with its own planting schedule and a different buyer | Codex 1 | — | — | 2026-12-28 21:51 | studio/nextcrop |
 | Keep a party together through boarding, a reconnect and the return voyage | Codex 1 | — | — | 2026-12-28 21:51 | studio/crewpassage |
 | Let a trained buyer discover potential in an ordinary purchase | Codex 1 | — | — | 2026-12-28 11:01 | studio/tradeeye |
@@ -108,6 +203,7 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Expand the Guild ground floor and fit the rear street to the new walls | Codex 1 | — | Codex 1 | 2026-12-30 00:43 | studio/groundroute |
 | Cycle visible prompts in the test when a visitor stands near a board | Codex 1 | — | Codex 1 | 2026-12-29 00:11 | studio/crowdselect |
 | Apply the tested timber finish to the editable project only | Codex 1 | — | — | 2026-12-28 23:59 | studio/woodshader |
 | Test · Boot contact through repeated sidesteps | Codex 1 | bsky09 | Codex 1 | 2026-12-28 23:58 | build24/sky09 |
@@ -259,6 +355,20 @@ This page is a snapshot. An assigned helper may have returned since the last upd
 
 | Work | Lead | Sub-agent | Reviewer | Updated | Job |
 | --- | --- | --- | --- | --- | --- |
+| Trace how voice levels control mouth movement in multiplayer | Codex 1 | voicepath | Codex 1 | 2026-12-29 23:14 | watch24/voicepath |
+| Investigate why the hunting board cannot be selected | Codex 1 | traildesk | Codex 1 | 2026-12-29 23:14 | watch24/traildesk |
+| Review combat timing and safeguards for group play | Codex 1 | stillhour | Codex 1 | 2026-12-29 23:14 | watch24/stillhour |
+| Check camera movement and comfort settings on desktop and in VR | Codex 1 | steadylens | Codex 1 | 2026-12-29 23:14 | watch24/steadylens |
+| Review how new players find jobs and use the journal | Codex 1 | sheetcheck | Codex 1 | 2026-12-29 23:14 | watch24/sheetcheck |
+| Review save and multiplayer compatibility | Codex 1 | saveaudit | Codex 1 | 2026-12-29 23:14 | watch24/saveaudit |
+| Investigate skipped ranks for new adventurers | Codex 1 | rungcheck | Codex 1 | 2026-12-29 23:14 | watch24/rungcheck |
+| Check hall dimensions and walking routes | Codex 1 | roomfit | Codex 1 | 2026-12-29 23:14 | watch24/roomfit |
+| Check for conflicting character identities | Codex 1 | nameaudit | Codex 1 | 2026-12-29 23:14 | watch24/nameaudit |
+| Investigate hand placement when petting animals | Codex 1 | kindhand | Codex 1 | 2026-12-29 23:14 | watch24/kindhand |
+| Inspect sword grips and swings in both camera views | Codex 1 | gripstudy | Codex 1 | 2026-12-29 23:14 | watch24/gripstudy |
+| Review how players can reverse equipment effects | Codex 1 | gearpath | Codex 1 | 2026-12-29 23:14 | watch24/gearpath |
+| Review encounters and rewards across dungeon floors | Codex 1 | floorfind | Codex 1 | 2026-12-29 23:14 | watch24/floorfind |
+| Survey cave locations and map boundaries | Codex 1 | cavemap | Codex 1 | 2026-12-29 23:14 | watch24/cavemap |
 | Record the private handoff and all deferred checks for the next team | Codex 1 | scribe | Codex 1 | 2026-12-29 00:11 | studio/reviewnote |
 | Reproduce an unresolved hunt test after changing the approach | Codex 1 | gamebuild | Codex 1 | 2026-12-29 00:11 | studio/huntreplay |
 | Verify seven gameplay routes and record the crowded board failure | Codex 1 | gamebuild | Codex 1 | 2026-12-29 00:11 | studio/gamebuild |
