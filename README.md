@@ -26,7 +26,9 @@ Shared world history, other kingdoms and a public online service are longer-term
 
 ## In development
 
-The next private build brings more space to the Guild and the roads beyond town. We’re testing whether a newcomer can find a hunt, follow the trail and bring back proof without a guide. The same walk gives us a way to compare camera movement, faces, armor and the way light catches a wet street. Follow the [work in progress](JOBS.md#in-progress).
+The next private build brings more space to the Guild and the roads beyond town. We’re testing whether a newcomer can find a hunt, follow the trail and bring back proof without a guide. The same walk gives us a way to compare camera movement, faces, armor and the way light catches a wet street. Follow the [job board](JOBS.md).
+
+We’ve started a new character study with 16 original people in everyday work clothes. We’re looking at the same person from every side before building their playable model. These designs are still under review. [Read about the new starters](DIRECTION.md#first-arrivals).
 
 ## Join a playtest
 
